@@ -1,8 +1,19 @@
 import argparse
+import sys
 
 from .classify import classify
+from .execute import execute
 from .plan import plan
 from .scan import scan
+
+
+def _configure_stdio():
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
 
 
 def build_parser():
@@ -26,6 +37,27 @@ def build_parser():
         "classify", help="tartalomkinyerés és kategóriabesorolás"
     )
     add_paths(classify_parser)
+
+    execute_parser = subparsers.add_parser(
+        "execute", help="a jóváhagyott terv végrehajtása mozgatással és másolással"
+    )
+    add_paths(execute_parser)
+    execute_parser.add_argument(
+        "--limit", type=int, default=0, help="legfeljebb ennyi sor feldolgozása (0 = mind)"
+    )
+    execute_parser.add_argument(
+        "--batch-size",
+        dest="batch_size",
+        type=int,
+        default=50,
+        help="manifest-írás és git checkpoint sorszámköze",
+    )
+    execute_parser.add_argument(
+        "--git-commit",
+        dest="git_commit",
+        action="store_true",
+        help="git checkpoint commit készítése kötegenként",
+    )
     return parser
 
 
@@ -40,6 +72,7 @@ def add_paths(parser):
 
 
 def main(argv=None):
+    _configure_stdio()
     args = build_parser().parse_args(argv)
     if args.command == "scan":
         count = scan(args.source, args.dest, args.manifest)
@@ -55,6 +88,24 @@ def main(argv=None):
             "Besorolva: {total} fájl, besorolatlan: {unclassified}, "
             "olvashatatlan: {unreadable}. Manifest: {manifest}".format(
                 manifest=args.manifest, **summary
+            )
+        )
+        return 0
+    if args.command == "execute":
+        summary = execute(
+            args.source,
+            args.dest,
+            args.manifest,
+            limit=args.limit,
+            batch_size=args.batch_size,
+            git_checkpoint=args.git_commit,
+        )
+        interrupted = summary.pop("interrupted")
+        print(
+            "Végrehajtás: {processed}/{total} sor, mozgatva: {moved}, "
+            "másolva: {copied}, hibás: {failed}{interrupted}.".format(
+                interrupted=" (megszakítva, folytatható)" if interrupted else "",
+                **summary,
             )
         )
         return 0
