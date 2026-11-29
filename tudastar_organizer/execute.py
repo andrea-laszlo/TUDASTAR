@@ -5,6 +5,7 @@ import subprocess
 
 from .longpath import extended
 from .manifest import read_manifest, write_manifest
+from .report import refresh_all_readmes
 from .state import DONE_STATES, STATE_NAME, load_state, row_key, save_state
 
 
@@ -148,6 +149,7 @@ def execute(
 
     write_manifest(manifest_path, rows)
     save_state(state_path, state)
+    refresh_all_readmes(dest, manifest_path)
     if git_checkpoint:
         _git_checkpoint("TUDASTAR checkpoint: execute befejezve")
 

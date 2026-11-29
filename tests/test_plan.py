@@ -27,16 +27,19 @@ CATEGORIES = [
 README = "_OLVASD_EL.txt"
 
 
-def run_plan(dest):
+def run_plan(dest, manifest=None):
+    args = [
+        sys.executable,
+        "-m",
+        "tudastar_organizer",
+        "plan",
+        "--dest",
+        str(dest),
+    ]
+    if manifest is not None:
+        args.extend(["--manifest", str(manifest)])
     return subprocess.run(
-        [
-            sys.executable,
-            "-m",
-            "tudastar_organizer",
-            "plan",
-            "--dest",
-            str(dest),
-        ],
+        args,
         cwd=REPO_ROOT,
         capture_output=True,
         text=True,
@@ -101,3 +104,30 @@ def test_plan_is_idempotent_and_keeps_existing_content(tmp_path):
 
     readme = read_readme(existing.parent / README)
     assert "Ide jelenleg nem került fájl." not in readme
+
+
+def test_plan_reports_expected_extra_copy_size(tmp_path):
+    source = tmp_path / "forras"
+    source.mkdir()
+    content = "Palyazati koltsegvetes eloiranyzat"
+    (source / "palyazat_koltsegvetes.txt").write_text(content, encoding="utf-8")
+    dest = tmp_path / "TUDASTAR_CATEGORIZED"
+    manifest = dest / "_MANIFEST.csv"
+
+    for args in (
+        ("scan", "--source", str(source), "--dest", str(dest), "--manifest", str(manifest)),
+        ("classify", "--source", str(source), "--dest", str(dest), "--manifest", str(manifest)),
+    ):
+        result = subprocess.run(
+            [sys.executable, "-m", "tudastar_organizer", *args],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        assert result.returncode == 0, result.stderr
+
+    result = run_plan(dest, manifest)
+    assert result.returncode == 0, result.stderr
+    assert f"{len(content.encode('utf-8'))} bájt" in result.stdout

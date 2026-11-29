@@ -8,6 +8,7 @@ CONTROL_NAMES = {
     "_manifest.csv",
     "_jovahagyando.csv",
     "_tartalomjegyzek.md",
+    "_allapot.json",
 }
 
 

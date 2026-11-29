@@ -1,9 +1,11 @@
 import argparse
+import os
 import sys
 
 from .classify import classify
 from .execute import execute
 from .plan import plan
+from .report import apply_answers, generate
 from .scan import scan
 from .verify import verify
 
@@ -33,6 +35,7 @@ def build_parser():
         "plan", help="kategóriafa és _OLVASD_EL.txt fájlok létrehozása"
     )
     add_dest(plan_parser)
+    plan_parser.add_argument("--manifest", dest="manifest", default=None)
 
     classify_parser = subparsers.add_parser(
         "classify", help="tartalomkinyerés és kategóriabesorolás"
@@ -64,7 +67,23 @@ def build_parser():
         "verify", help="SHA-256 és darabszám ellenőrzés"
     )
     add_paths(verify_parser)
+
+    report_parser = subparsers.add_parser(
+        "report", help="_JOVAHAGYANDO.csv és _TARTALOMJEGYZEK.md előállítása"
+    )
+    add_dest_and_manifest(report_parser)
+
+    apply_parser = subparsers.add_parser(
+        "apply", help="a magyar válaszok alkalmazása és a fájlok áthelyezése"
+    )
+    add_dest_and_manifest(apply_parser)
+    apply_parser.add_argument("--answers", dest="answers", default=None)
     return parser
+
+
+def add_dest_and_manifest(parser):
+    add_dest(parser)
+    parser.add_argument("--manifest", dest="manifest", default=None)
 
 
 def add_dest(parser):
@@ -85,8 +104,12 @@ def main(argv=None):
         print(f"Beolvasva: {count} fájl. Manifest: {args.manifest}")
         return 0
     if args.command == "plan":
-        folders = plan(args.dest)
-        print(f"Kategóriafa létrehozva: {folders} mappa. Cél: {args.dest}")
+        folders, extra = plan(args.dest, args.manifest)
+        print(
+            f"Kategóriafa létrehozva: {folders} mappa. "
+            f"Várható extra másolat: {extra} bájt ({extra / 1024 ** 2:.1f} MB). "
+            f"Cél: {args.dest}"
+        )
         return 0
     if args.command == "classify":
         summary = classify(args.source, args.dest, args.manifest)
@@ -117,4 +140,17 @@ def main(argv=None):
         return 0
     if args.command == "verify":
         return verify(args.source, args.dest, args.manifest)
+    if args.command == "report":
+        manifest = args.manifest or os.path.join(args.dest, "_MANIFEST.csv")
+        generate(args.dest, manifest)
+        print(f"Jóváhagyási lista és tartalomjegyzék elkészült: {args.dest}")
+        return 0
+    if args.command == "apply":
+        manifest = args.manifest or os.path.join(args.dest, "_MANIFEST.csv")
+        answers = args.answers or os.path.join(args.dest, "_JOVAHAGYANDO.csv")
+        summary = apply_answers(None, args.dest, manifest, answers)
+        print(
+            "Válaszok alkalmazva: {applied}, kihagyva: {skipped}.".format(**summary)
+        )
+        return 0
     return 2
