@@ -140,6 +140,28 @@ def _plain(path):
     return _decode(_read_bytes(path))
 
 
+def _eps(path):
+    executable = shutil.which("gswin64c") or shutil.which("gs")
+    if not executable:
+        raise RuntimeError("a Ghostscript nem található")
+    completed = subprocess.run(
+        [
+            executable,
+            "-q",
+            "-dNOPAUSE",
+            "-dBATCH",
+            "-sDEVICE=txtwrite",
+            "-sOutputFile=-",
+            native(path),
+        ],
+        capture_output=True,
+        timeout=180,
+    )
+    if completed.returncode != 0:
+        raise RuntimeError("az EPS tartalma nem nyitható meg")
+    return completed.stdout.decode("utf-8", errors="replace")
+
+
 def _read_bytes(path):
     with open(extended(path), "rb") as handle:
         return handle.read()
@@ -240,6 +262,8 @@ def extract_text(path):
             return _msg(path), None
         if suffix == ".rtf":
             return _rtf(path), None
+        if suffix == ".eps":
+            return _eps(path), None
         if suffix in PLAIN_EXTENSIONS:
             return _plain(path), None
         return "", None

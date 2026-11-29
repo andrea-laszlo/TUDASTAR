@@ -74,8 +74,8 @@ def build_fixture(source):
         ["Szamla", "Osszeg: 1000 Ft", "Utalasi bizonylat", "Befizetes"],
     )
     make_pdf(
-        source / "arculat.ai",
-        ["Arculati kezikonyv", "Logo es szinvilag", "Tipografia"],
+        source / "sajto_kozlemeny.pdf",
+        ["Sajtokozlemeny", "Interju", "Rendezvény"],
     )
     make_docx(
         source / "munkaszerzodes.docx",
@@ -127,8 +127,8 @@ def test_classify_fills_category_and_planned_target(tmp_path):
 
     assert by_name["szamla_2024.pdf"]["kategoria"] == "02_PENZUGY_ES_ELSZAMOLAS"
     assert by_name["szamla_2024.pdf"]["alkategoria"] == "Számlák"
-    assert by_name["arculat.ai"]["kategoria"] == "08_INTEZMENYI_ADATOK_ES_ARCULAT"
-    assert by_name["arculat.ai"]["alkategoria"] == "Arculati anyagok"
+    assert by_name["sajto_kozlemeny.pdf"]["kategoria"] == "10_KOMMUNIKACIO_ES_RENDEZVENYEK"
+    assert by_name["sajto_kozlemeny.pdf"]["alkategoria"] == "Sajtó"
     assert by_name["munkaszerzodes.docx"]["kategoria"] == "03_HR_ES_SZEMELYI"
     assert by_name["munkaszerzodes.docx"]["alkategoria"] == "Személyi iratok"
     assert by_name["palyazat.docx"]["kategoria"] == "01_PALYAZATOK_ES_PROJEKTEK"

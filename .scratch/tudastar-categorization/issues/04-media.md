@@ -6,9 +6,15 @@
 
 **Status:** ready-for-agent
 
-- [ ] A médiafájlok a `13_MEDIA/<téma>/` alá kerülnek, nem laposan.
-- [ ] Az OCR csak bizonytalan név/útvonal esetén fut.
-- [ ] A `.mp4`/`.mp3` metaadat-alapú besorolást kap, átirat nélkül.
-- [ ] Az arculati fájlok másolatot kapnak a `08_…_ARCULAT` alatt, `TOBB_KATEGORIA` jelzővel.
-- [ ] A `_OLVASD_EL.txt` a `13_MEDIA` alkönyvtáraiban is megjelenik.
-- [ ] A fixture médiafájljai a várt témakör-mappákba kerülnek.
+- [x] A médiafájlok a `13_MEDIA/<téma>/` alá kerülnek, nem laposan.
+- [x] Az OCR csak bizonytalan név/útvonal esetén fut.
+- [x] A `.mp4`/`.mp3` metaadat-alapú besorolást kap, átirat nélkül.
+- [x] Az arculati fájlok másolatot kapnak a `08_…_ARCULAT` alatt, `TOBB_KATEGORIA` jelzővel.
+- [x] A `_OLVASD_EL.txt` a `13_MEDIA` alkönyvtáraiban is megjelenik.
+- [x] A fixture médiafájljai a várt témakör-mappákba kerülnek.
+
+## Comments
+
+- Implemented: média (kép/videó/hang/grafika) a `13_MEDIA/<téma>/` alá, OCR csak névből nem eldönthető képnél, ffprobe/ffmpeg metaadat videó/hang esetén.
+- `.ai`/`.svg`/`.eps` design-fájlokból `TOBB_KATEGORIA` másolat a `08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok` alá.
+- Tests: `tests/test_media.py` (2 passed).
