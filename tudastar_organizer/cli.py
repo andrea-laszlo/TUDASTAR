@@ -5,6 +5,7 @@ from .classify import classify
 from .execute import execute
 from .plan import plan
 from .scan import scan
+from .verify import verify
 
 
 def _configure_stdio():
@@ -58,6 +59,11 @@ def build_parser():
         action="store_true",
         help="git checkpoint commit készítése kötegenként",
     )
+
+    verify_parser = subparsers.add_parser(
+        "verify", help="SHA-256 és darabszám ellenőrzés"
+    )
+    add_paths(verify_parser)
     return parser
 
 
@@ -109,4 +115,6 @@ def main(argv=None):
             )
         )
         return 0
+    if args.command == "verify":
+        return verify(args.source, args.dest, args.manifest)
     return 2

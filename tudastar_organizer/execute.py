@@ -1,14 +1,23 @@
+import hashlib
 import os
 import shutil
 import subprocess
 
 from .longpath import extended
 from .manifest import read_manifest, write_manifest
-from .state import DONE_STATES, STATE_NAME, load_state, save_state
+from .state import DONE_STATES, STATE_NAME, load_state, row_key, save_state
+
+
+def _sha256(path):
+    digest = hashlib.sha256()
+    with open(extended(path), "rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
 def _row_key(row):
-    return row.get("forras_utvonal", "") + "|" + row.get("cel_utvonal", "")
+    return row_key(row)
 
 
 def _ensure_parent(path):
@@ -122,6 +131,7 @@ def execute(
                 row["allapot"] = "masolva"
                 copied += 1
             state[state_key] = row["allapot"]
+            state[state_key + "#sha256"] = _sha256(target)
         except Exception:
             row["allapot"] = "hibas"
             state[state_key] = "hibas"

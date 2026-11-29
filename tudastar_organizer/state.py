@@ -7,6 +7,10 @@ STATE_NAME = "_ALLAPOT.json"
 DONE_STATES = {"mozgatva", "masolva"}
 
 
+def row_key(row):
+    return row.get("forras_utvonal", "") + "|" + row.get("cel_utvonal", "")
+
+
 def load_state(path):
     if not os.path.exists(extended(path)):
         return {}
