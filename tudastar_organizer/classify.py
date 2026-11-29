@@ -2,6 +2,7 @@ import os
 import re
 import unicodedata
 
+from .archive import archive_text, is_archive
 from .extract import extract_text
 from .manifest import read_manifest, write_manifest
 from .media import is_audio_video, is_design, is_image, is_media, media_metadata, ocr_text
@@ -186,8 +187,52 @@ def _branding_copy(row, dest_root):
     return extra
 
 
+def _name_category_candidates(name_text):
+    candidates = []
+    for category, keywords in CATEGORY_KEYWORDS.items():
+        if category == UNCLASSIFIED:
+            continue
+        hits = matching_keywords(keywords, name_text)
+        if hits:
+            candidates.append((3 * len(hits), category))
+    candidates.sort(key=lambda item: item[0], reverse=True)
+    return candidates
+
+
+def _extra_categories(row, name_text, content_text, dest_root):
+    extras = []
+    categories = {row["kategoria"]}
+    for _score, category in _name_category_candidates(name_text):
+        if category in categories or category == MEDIA_CATEGORY:
+            continue
+        subcategory = choose_subcategory(category, name_text, content_text)
+        extra = dict(row)
+        extra["tobb_kategoria"] = "igen"
+        extra["allapot"] = ""
+        extra["indoklas"] = (
+            "Többkategóriás kanonikus dokumentum: a név több kategóriára utal. "
+            + row["indoklas"]
+        )
+        extra["zaszlo"] = _merge_flags(
+            extra["zaszlo"].split(","), ["TOBB_KATEGORIA"]
+        )
+        _set_target(extra, dest_root, category, subcategory)
+        extras.append(extra)
+        categories.add(category)
+    if extras:
+        row["tobb_kategoria"] = "igen"
+        row["zaszlo"] = _merge_flags(row["zaszlo"].split(","), ["TOBB_KATEGORIA"])
+    return extras
+
+
 def _classify_textual(row, name_text, dest_root):
-    text, error = extract_text(row["forras_utvonal"])
+    evidence = []
+    if is_archive(row["forras_utvonal"]):
+        text = archive_text(row["forras_utvonal"])
+        error = None
+        evidence.append("archívum tartalma (ideiglenes kibontás)")
+    else:
+        text, error = extract_text(row["forras_utvonal"])
     content_text = fold(text or "")[:60000]
 
     category, _score, name_hits, content_hits = choose_category(
@@ -205,11 +250,18 @@ def _classify_textual(row, name_text, dest_root):
         )
     else:
         row["megjegyzes"] = ""
+    if evidence:
+        row["megjegyzes"] = (
+            "Archívum: a besorolás ideiglenes kibontás alapján készült; "
+            "a fájl egy egységként mozog. " + row["megjegyzes"]
+        ).strip()
 
-    row["indoklas"] = _indoklas(name_hits, content_hits, error)
+    row["indoklas"] = _indoklas(name_hits, content_hits, error, evidence)
     row["zaszlo"] = _merge_flags(_flags(category, content_hits, error))
     _set_target(row, dest_root, category, subcategory)
-    return []
+    if category == UNCLASSIFIED:
+        return []
+    return _extra_categories(row, name_text, content_text, dest_root)
 
 
 def _media_topic(name_text, content_text):
@@ -286,14 +338,47 @@ def classify_file(row, source_root, dest_root):
     return _classify_textual(row, name_text, dest_root)
 
 
+def _resolve_collisions(rows):
+    seen = set()
+    for row in rows:
+        target = row.get("cel_utvonal")
+        if not target:
+            continue
+        key = os.path.normcase(os.path.abspath(target))
+        if key not in seen:
+            seen.add(key)
+            continue
+        source_parent = os.path.basename(
+            os.path.dirname(row.get("forras_utvonal", ""))
+        ) or "forras"
+        directory = os.path.dirname(target)
+        stem, suffix = os.path.splitext(os.path.basename(target))
+        counter = 1
+        while True:
+            if counter == 1:
+                candidate_name = f"{stem} ({source_parent}){suffix}"
+            else:
+                candidate_name = f"{stem} ({source_parent} {counter}){suffix}"
+            candidate = os.path.join(directory, candidate_name)
+            candidate_key = os.path.normcase(os.path.abspath(candidate))
+            if candidate_key not in seen:
+                break
+            counter += 1
+        row["cel_utvonal"] = candidate
+        row["zaszlo"] = _merge_flags(row["zaszlo"].split(","), ["UTKOZES"])
+        seen.add(candidate_key)
+
+
 def classify(source, dest, manifest_path):
     rows = read_manifest(manifest_path)
     source_root = os.path.abspath(source)
     dest_root = os.path.abspath(dest)
     output = []
     for row in rows:
+        row["tobb_kategoria"] = ""
         output.append(row)
         output.extend(classify_file(row, source_root, dest_root))
+    _resolve_collisions(output)
     for number, row in enumerate(output, start=1):
         row["sorszam"] = number
     write_manifest(manifest_path, output)

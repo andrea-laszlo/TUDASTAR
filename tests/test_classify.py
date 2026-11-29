@@ -117,9 +117,11 @@ def classify_fixture(tmp_path):
 def test_classify_fills_category_and_planned_target(tmp_path):
     source, dest, manifest = classify_fixture(tmp_path)
     rows = read_rows(manifest)
-    assert len(rows) == 9
+    assert len({row["forras_utvonal"] for row in rows}) == 9
 
-    by_name = {os.path.basename(row["forras_utvonal"]): row for row in rows}
+    by_name = {}
+    for row in rows:
+        by_name.setdefault(os.path.basename(row["forras_utvonal"]), row)
 
     for row in rows:
         assert row["kategoria"], row["forras_utvonal"]
@@ -160,4 +162,4 @@ def test_classify_does_not_stop_on_unreadable_file(tmp_path):
     unreadable = [row for row in rows if "OLVASHATATLAN" in row["zaszlo"]]
     assert len(unreadable) == 1
     assert unreadable[0]["kategoria"] == "06_JOG_SZABALYZATOK_ES_MEGFELELES"
-    assert len(rows) == 9
+    assert len({row["forras_utvonal"] for row in rows}) == 9

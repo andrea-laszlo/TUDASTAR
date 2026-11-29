@@ -4,7 +4,6 @@ import os
 import shutil
 import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -104,7 +103,7 @@ def test_scan_writes_bom_header_and_skips_os_noise(tmp_path):
 
 
 def test_scan_reads_paths_longer_than_max_path(tmp_path):
-    deep_root = Path(tempfile.mkdtemp(prefix="tudastar-deep-"))
+    deep_root = tmp_path / "deep"
     manifest = tmp_path / "_MANIFEST.csv"
     try:
         deep_dir = deep_root

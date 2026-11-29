@@ -6,11 +6,17 @@
 
 **Status:** ready-for-agent
 
-- [ ] Az archívumok nem kerülnek kicsomagolva a célfába; a végső fájl az eredeti.
-- [ ] Az archívum tartalma ideiglenes helyen, besorolási célból kibontható.
-- [ ] A `.msg` egy sor, egy cél; a mellékletek nem válnak külön fájllá.
-- [ ] Azonos célnév esetén a forrásmappa nevével kiegészített név jön létre, `UTKOZES` jelzővel.
-- [ ] Kis-nagybetűben eltérő, de egyébként azonos nevű fájlok is ütközésnek számítanak.
-- [ ] A többkategóriás másolatok száma nincs korlátozva, és mindegyik `TOBB_KATEGORIA` jelzőt kap.
-- [ ] A `99_BESOROLATLAN` sorai indoklást és legjobb-javaslatot tartalmaznak.
-- [ ] A fixture minden szélső esete ellenőrizhető a manifestből és a célfából.
+- [x] Az archívumok nem kerülnek kicsomagolva a célfába; a végső fájl az eredeti.
+- [x] Az archívum tartalma ideiglenes helyen, besorolási célból kibontható.
+- [x] A `.msg` egy sor, egy cél; a mellékletek nem válnak külön fájllá.
+- [x] Azonos célnév esetén a forrásmappa nevével kiegészített név jön létre, `UTKOZES` jelzővel.
+- [x] Kis-nagybetűben eltérő, de egyébként azonos nevű fájlok is ütközésnek számítanak.
+- [x] A többkategóriás másolatok száma nincs korlátozva, és mindegyik `TOBB_KATEGORIA` jelzőt kap.
+- [x] A `99_BESOROLATLAN` sorai indoklást és legjobb-javaslatot tartalmaznak.
+- [x] A fixture minden szélső esete ellenőrizhető a manifestből és a célfából.
+
+## Comments
+
+- Implemented: archívum besorolás ideiglenes kibontással (7z/zip), de a fájl egy egységként mozog; `.msg` egy sor; `.URL` megtartva; névütközés forrásmappa-neves átnevezéssel + `UTKOZES`; névalapú többkategóriás másolatok `TOBB_KATEGORIA` jelzéssel; 99 indoklás + legjobb javaslat.
+- A tesztek és az archívum-kibontás is a munkaterületen belüli temp könyvtárat használ.
+- Tests: `tests/test_edge_cases.py` (4 passed).

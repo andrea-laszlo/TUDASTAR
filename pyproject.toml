@@ -9,3 +9,4 @@ tudastar_organizer = "tudastar_organizer.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--basetemp=.scratch/pytest-tmp"
