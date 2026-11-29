@@ -1,7 +1,7 @@
 import csv
 import os
 
-from .longpath import extended
+from .longpath import atomic_replace, extended
 
 HEADER = [
     "sorszam",
@@ -29,8 +29,10 @@ def write_manifest(path, rows):
     parent = os.path.dirname(target)
     if parent:
         os.makedirs(parent, exist_ok=True)
-    with open(target, "w", encoding="utf-8-sig", newline="") as handle:
+    temporary = target + ".tmp"
+    with open(temporary, "w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.writer(handle, delimiter=";", lineterminator="\r\n")
         writer.writerow(HEADER)
         for row in rows:
             writer.writerow([row.get(column, "") for column in HEADER])
+    atomic_replace(temporary, target)

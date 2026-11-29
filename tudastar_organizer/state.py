@@ -1,7 +1,7 @@
 import json
 import os
 
-from .longpath import extended
+from .longpath import atomic_replace, extended
 
 STATE_NAME = "_ALLAPOT.json"
 DONE_STATES = {"mozgatva", "masolva"}
@@ -29,4 +29,4 @@ def save_state(path, state):
     temporary = path + ".tmp"
     with open(extended(temporary), "w", encoding="utf-8") as handle:
         json.dump(state, handle, ensure_ascii=False, indent=0)
-    os.replace(extended(temporary), extended(path))
+    atomic_replace(temporary, path)
