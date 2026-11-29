@@ -112,6 +112,7 @@ def execute(
         try:
             if is_primary:
                 if os.path.exists(extended(source_path)):
+                    source_hash = _sha256(source_path)
                     _move(source_path, target)
                     moved_to[source_path] = target
                     row["allapot"] = "mozgatva"
@@ -119,6 +120,7 @@ def execute(
                 elif os.path.exists(extended(target)):
                     moved_to[source_path] = target
                     row["allapot"] = "mozgatva"
+                    source_hash = state.get(state_key + "#sha256") or _sha256(target)
                 else:
                     raise FileNotFoundError(source_path)
             else:
@@ -128,11 +130,12 @@ def execute(
                         copy_source = source_path
                     else:
                         raise FileNotFoundError(source_path)
+                source_hash = _sha256(copy_source)
                 _copy(copy_source, target)
                 row["allapot"] = "masolva"
                 copied += 1
             state[state_key] = row["allapot"]
-            state[state_key + "#sha256"] = _sha256(target)
+            state[state_key + "#sha256"] = source_hash
         except Exception:
             row["allapot"] = "hibas"
             state[state_key] = "hibas"
