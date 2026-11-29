@@ -6,11 +6,16 @@
 
 **Status:** ready-for-agent
 
-- [ ] A top-level kategóriák pontosan a jóváhagyott 16 névvel jönnek létre.
-- [ ] `02_PENZUGY` nem jön létre; a `02_PENZUGY_ES_ELSZAMOLAS` igen.
-- [ ] `03_HR` nem jön létre; a `03_HR_ES_SZEMELYI` igen.
-- [ ] A két `08_*` kategória külön létezik.
-- [ ] Az alkönyvtárak magyar, ékezetes nevet kapnak, legfeljebb két szinten.
-- [ ] Minden mappában van `_OLVASD_EL.txt`, benne a saját és a gyerekmappák hatóköre.
-- [ ] Az üres mappák szövege tartalmazza: „Ide jelenleg nem került fájl.”
-- [ ] A teszt a létrejött fát és a README-k tartalmát ellenőrzi.
+- [x] A top-level kategóriák pontosan a jóváhagyott 16 névvel jönnek létre.
+- [x] `02_PENZUGY` nem jön létre; a `02_PENZUGY_ES_ELSZAMOLAS` igen.
+- [x] `03_HR` nem jön létre; a `03_HR_ES_SZEMELYI` igen.
+- [x] A két `08_*` kategória külön létezik.
+- [x] Az alkönyvtárak magyar, ékezetes nevet kapnak, legfeljebb két szinten.
+- [x] Minden mappában van `_OLVASD_EL.txt`, benne a saját és a gyerekmappák hatóköre.
+- [x] Az üres mappák szövege tartalmazza: „Ide jelenleg nem került fájl.”
+- [x] A teszt a létrejött fát és a README-k tartalmát ellenőrzi.
+
+## Comments
+
+- Implemented: 16 kategória + alkönyvtárak + minden mappában `_OLVASD_EL.txt` (hatókör, gyerekmappák, duplikátum-hely, üres szöveg).
+- Tests: `tests/test_plan.py` (2 passed, idempotens).
