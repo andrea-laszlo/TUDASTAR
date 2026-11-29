@@ -6,10 +6,16 @@
 
 **Status:** ready-for-agent
 
-- [ ] Minden támogatott irodai/PDF kiterjesztésből kinyerhető a szöveg.
-- [ ] A `.doc`, `.xls`, `.rtf` fájlok Word/Excel COM-mal olvashatók.
-- [ ] A szabályalapú jelölt és a tartalom-alapú megerősítés egyaránt nyomot hagy az indoklásban.
-- [ ] A bizonytalan döntések `ALACSONY_BIZONYOSSAG` jelzőt kapnak.
-- [ ] Az olvashatatlan fájlok `OLVASHATATLAN` jelzőt kapnak, és nem állnak meg tőlük a folyamat.
-- [ ] A fixture minden fájlja kap kategóriát és alkategóriát.
-- [ ] A teszt a CLI-t hívja, majd a manifest és a tervezett célfa alapján ellenőriz.
+- [x] Minden támogatott irodai/PDF kiterjesztésből kinyerhető a szöveg.
+- [x] A `.doc`, `.xls`, `.rtf` fájlok Word/Excel COM-mal olvashatók.
+- [x] A szabályalapú jelölt és a tartalom-alapú megerősítés egyaránt nyomot hagy az indoklásban.
+- [x] A bizonytalan döntések `ALACSONY_BIZONYOSSAG` jelzőt kapnak.
+- [x] Az olvashatatlan fájlok `OLVASHATATLAN` jelzőt kapnak, és nem állnak meg tőlük a folyamat.
+- [x] A fixture minden fájlja kap kategóriát és alkategóriát.
+- [x] A teszt a CLI-t hívja, majd a manifest és a tervezett célfa alapján ellenőriz.
+
+## Comments
+
+- Implemented: `classify` + `extract` (PDF/.ai, docx, doc COM, xlsx, xls, pptx, msg, rtf, txt/svg/html), szabály + tartalom indoklással.
+- `ALACSONY_BIZONYOSSAG` és `OLVASHATATLAN` jelzések; a feldolgozás nem áll meg hibás fájlnál.
+- Tests: `tests/test_classify.py` (2 passed).

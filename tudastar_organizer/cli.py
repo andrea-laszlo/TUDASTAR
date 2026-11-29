@@ -1,5 +1,6 @@
 import argparse
 
+from .classify import classify
 from .plan import plan
 from .scan import scan
 
@@ -20,6 +21,11 @@ def build_parser():
         "plan", help="kategóriafa és _OLVASD_EL.txt fájlok létrehozása"
     )
     add_dest(plan_parser)
+
+    classify_parser = subparsers.add_parser(
+        "classify", help="tartalomkinyerés és kategóriabesorolás"
+    )
+    add_paths(classify_parser)
     return parser
 
 
@@ -42,5 +48,14 @@ def main(argv=None):
     if args.command == "plan":
         folders = plan(args.dest)
         print(f"Kategóriafa létrehozva: {folders} mappa. Cél: {args.dest}")
+        return 0
+    if args.command == "classify":
+        summary = classify(args.source, args.dest, args.manifest)
+        print(
+            "Besorolva: {total} fájl, besorolatlan: {unclassified}, "
+            "olvashatatlan: {unreadable}. Manifest: {manifest}".format(
+                manifest=args.manifest, **summary
+            )
+        )
         return 0
     return 2

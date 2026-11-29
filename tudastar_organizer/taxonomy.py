@@ -14,7 +14,7 @@ class Category:
     children: tuple = ()
 
 
-CATEGORIES = (
+_BASE_CATEGORIES = (
     Category(
         "00_INDEX_ES_IRANYITAS",
         "Szervezeti alapdokumentumok, áttekintések, beszámolók és tervek.",
@@ -242,3 +242,12 @@ CATEGORIES = (
         (),
     ),
 )
+
+
+def _with_general(category):
+    if not category.children or category.name == '13_MEDIA':
+        return category
+    general = Subcategory('Általános', 'A kategória általános dokumentumai.')
+    return Category(category.name, category.scope, (general,) + category.children)
+
+CATEGORIES = tuple(_with_general(category) for category in _BASE_CATEGORIES)

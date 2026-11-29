@@ -19,6 +19,11 @@ HEADER = [
 ]
 
 
+def read_manifest(path):
+    with open(extended(path), "r", encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter=";"))
+
+
 def write_manifest(path, rows):
     target = extended(path)
     parent = os.path.dirname(target)
