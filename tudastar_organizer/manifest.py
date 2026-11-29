@@ -1,0 +1,31 @@
+import csv
+import os
+
+from .longpath import extended
+
+HEADER = [
+    "sorszam",
+    "forras_utvonal",
+    "cel_utvonal",
+    "kategoria",
+    "alkategoria",
+    "tobb_kategoria",
+    "indoklas",
+    "megjegyzes",
+    "meret_bajt",
+    "modositas_datum",
+    "allapot",
+    "zaszlo",
+]
+
+
+def write_manifest(path, rows):
+    target = extended(path)
+    parent = os.path.dirname(target)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    with open(target, "w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.writer(handle, delimiter=";", lineterminator="\r\n")
+        writer.writerow(HEADER)
+        for row in rows:
+            writer.writerow([row.get(column, "") for column in HEADER])

@@ -6,11 +6,16 @@
 
 **Status:** ready-for-agent
 
-- [ ] A `scan` alparancs a forrás-, cél- és manifest-útvonalat paraméterként fogadja.
-- [ ] A manifest fejléce pontosan: `sorszam;forras_utvonal;cel_utvonal;kategoria;alkategoria;tobb_kategoria;indoklas;megjegyzes;meret_bajt;modositas_datum;allapot;zaszlo`.
-- [ ] A kimenet UTF-8 BOM, `;` elválasztó, magyar értékek.
-- [ ] `.DS_Store`, `Thumbs.db`, `.db` fájlok kimaradnak; minden más fájl bekerül.
-- [ ] A `.URL` fájlok bekerülnek.
-- [ ] A `\\?\` előtaggal a 260 karaktert meghaladó útvonalak is bejárhatók.
-- [ ] Egy szintetikus fixture-ön a `scan` a várt darabszámú sort írja a manifestbe.
-- [ ] A teszt a CLI-t hívja, nem belső függvényt.
+- [x] A `scan` alparancs a forrás-, cél- és manifest-útvonalat paraméterként fogadja.
+- [x] A manifest fejléce pontosan: `sorszam;forras_utvonal;cel_utvonal;kategoria;alkategoria;tobb_kategoria;indoklas;megjegyzes;meret_bajt;modositas_datum;allapot;zaszlo`.
+- [x] A kimenet UTF-8 BOM, `;` elválasztó, magyar értékek.
+- [x] `.DS_Store`, `Thumbs.db`, `.db` fájlok kimaradnak; minden más fájl bekerül.
+- [x] A `.URL` fájlok bekerülnek.
+- [x] A `\\?\` előtaggal a 260 karaktert meghaladó útvonalak is bejárhatók.
+- [x] Egy szintetikus fixture-ön a `scan` a várt darabszámú sort írja a manifestbe.
+- [x] A teszt a CLI-t hívja, nem belső függvényt.
+
+## Comments
+
+- Implemented in commit: scan CLI + UTF-8 BOM manifest, OS noise skipped, long paths via `\\?\`.
+- Tests: `tests/test_scan.py` (2 passed).
