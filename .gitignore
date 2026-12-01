@@ -6,4 +6,6 @@ __pycache__/
 *.egg-info/
 .scratch/.tmp/
 .scratch/pytest-tmp/
+.scratch/**/*DRYRUN*.csv
+.scratch/**/*RENAME_MAP*.csv
 TUDASTAR_CATEGORIZED/
