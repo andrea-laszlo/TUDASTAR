@@ -1,0 +1,6839 @@
+# Teljes fájllista
+
+## TUDASTAR_CATEGORIZED (`TUDASTAR_CATEGORIZED`) — 6788 fájl
+
+```text
+_ALLAPOT.json
+_JOVAHAGYANDO.csv
+_MANIFEST.csv
+_OLVASD_EL.txt
+_TARTALOMJEGYZEK.md
+00_INDEX_ES_IRANYITAS/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL (személyi költségek elszámolása).docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK (2021 június_egyetemi szabályzat tervezet.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_véleményezett.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_zba.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/15Bmunkaköri leírás vezetői ÚJ.doc
+00_INDEX_ES_IRANYITAS/Beszámolók/20230510_Szakmai_beszamolo.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/2023_05_10_08_45_Szakmai beszámoló.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/2023_05_10_Szakmai beszámoló.msg
+00_INDEX_ES_IRANYITAS/Beszámolók/Adatto-tanulmany.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Adattudomany_alapjai_I.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Adattudomany_alapjai_II.pdf.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/CBDC_China.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Diploma tezis jobb kamrai szegmentacio BenceJ.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/EPTK_szakmai_reszbeszamolo_KK_HP alairt vegl.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/EU pályázati tervek - widening és hop-on - Re beszámoló az Unilion Core ülésről 2020. október 6..msg
+00_INDEX_ES_IRANYITAS/Beszámolók/Eves koltsegvetesi beszamolo_308746_2022_03_23_08_53.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/FeherDavid-szakdolgozat.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/GNSS_rendszerek_biztonsaga.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Gamma sugár szimuláció.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Horizont Európa pénzügyi szabályok és beszámolók- 2021 november 24-25 .msg
+00_INDEX_ES_IRANYITAS/Beszámolók/KK projekt szinergiák bemutatása.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Kutatasi beszamolo SZH_1merf.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/LencsesMate-szakdolgozat.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/MedisoReport.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/OSE-AI-DBS-090222-1312-4.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/PalTamas-MACS.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/PisoniMolnarTarcsi.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Post_Quantum_Candidates.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Proposed method for Schema Mapping.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Right Ventricle Segmentation with Machine Learning.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Security_in_federated_learning.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/Spect kepalkotas.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/SzakmaiOFRovid_Kieg 0217 .pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/_01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Beszámolók/elte_kozponti_vezetoi_levelpapir_diszito_margoval_angol.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/elte_kozponti_vezetoi_levelpapir_diszito_margoval_magyar.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/elte_kozponti_vezetoi_levelpapir_egyszerusitett_angol.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/elte_kozponti_vezetoi_levelpapir_egyszerusitett_magyar.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/futasi_eredmeny_minta_1_neuronhalok.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/futasi_eredmeny_minta_2_klaszter.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/futasi_eredmeny_minta_3_klaszter_pontok.pdf
+00_INDEX_ES_IRANYITAS/Beszámolók/úti beszámoló üres (formanyomtatványok).docx
+00_INDEX_ES_IRANYITAS/Beszámolók/úti beszámoló üres.docx
+00_INDEX_ES_IRANYITAS/Beszámolók/útibeszámoló_minta_190228150426.docx
+00_INDEX_ES_IRANYITAS/Irányítás/ELTE_201218_plhatH.pdf
+00_INDEX_ES_IRANYITAS/Irányítás/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Tervezés/ELTE_WSH3_szerepjatek_munkaterv.pdf
+00_INDEX_ES_IRANYITAS/Tervezés/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Általános/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Áttekintés/ELTE Alapító ok. változás (lejárt_dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/ELTE Alapító ok. változás.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/ELTE_SZMSZ_II_250901.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/ELTE_alapito_okirat_23_08_01.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/ELTE_alapító okirat.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/Education Summit.msg
+00_INDEX_ES_IRANYITAS/Áttekintés/Re  Education Summit.msg
+00_INDEX_ES_IRANYITAS/Áttekintés/Re  Education Summit2.msg
+00_INDEX_ES_IRANYITAS/Áttekintés/_OLVASD_EL.txt
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat (_egyetemi adatok_alairasi_cimpeldany).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat (lejárt_dokumentumok 2).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat (lejárt_dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_ (lejárt_dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_20170801 (lejárt_dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_20170801.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_2022_10_24.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_ELTE_2023 (intézményi dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_ELTE_2023.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_ELTE_2024 (intézményi dokumentumok).pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/alapito_okirat_ELTE_2024.pdf
+00_INDEX_ES_IRANYITAS/Áttekintés/elte_szmsz_14mell_palyazati.pdf
+01_PALYAZATOK_ES_PROJEKTEK/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/01_Peter Haertwich_Simplification in Horizon Europe.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/02_Peter Haertwich_AI in proposals submissionand evaluation of HE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/14_HORIZON-HORIZONTAL-2026-2027_11_10_2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/1_horizon-europe-general-overview_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20221118_DESCA_Horizon_Europe_AP_Version_1_PDF_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20221118_DESCA_Horizon_Europe_AP_Version_1_Word_final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/2023_05_09_Horizontális kötelezettségek a nyilatkozattételen túl.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/2024-es felhívások_ CL3.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20240206_DESCA_HorizonEurope_2.0_Wordversion_final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20240206_DESCA_HorizonEurope_v.2.0_with_elucidations (old).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20240206_DESCA_HorizonEurope_v.2.0_with_elucidations.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20240307_KoWI_Impact in HEU.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20260226_DESCA_HorizonEurope_2.1_Wordversion_final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/20260228_DESCA_HorizonEurope_.2.1_with_elucidations_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/221011_EMDESK_Webinar_HorizonEuropeFinancialGuidelines_Slides.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/230518_Horizon_webinar_slides_18_May_2023 (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/240508_EMDESK_Webinar_LumpSumProjectHorizonEurope_Slides.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/3.HRB_PDESA-PDESB_Sofia_Finzi_ICONS.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/4. Financial Rules in Horizon 2020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/4_HE General Annexes Horizon Europe_postISC_clean.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/6. Project management and reporting in Horizon Europe.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/AI in Horizon Europe Proposal Writing.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Agenda_Project management and reporting in H2020 and HEU.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/BartJanse_HorizontEuropa2021.03.16.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Dr. Martina Hartl_Horizon Europe Opportunities for Danube Countries.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/EIT-Horizon Europe_memo_2020.12.16.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/EMDESK_Checklist_HorizonEurope (__NEMZETKÖZI).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/EMDESK_Checklist_HorizonEurope.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Exploratory inquiry on potential issues with the spread and timing of Horizon deadlines.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/FW European IP Helpdesk - Follow up email Effective IP and Outreach strategies to Help increase the im.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Fwd  Horizon Europe  2021-22 WPs updated.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HEU CL4 WP2021-2022 draft v210520 & Innovációs napok.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON EUROPE MGA  Multi and Mono V1.0.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON EUROPE Unit MGA V1.0.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON-EIE-2026-2027_11_10_2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON-INFRA-2026-2027 (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON-MISS-2026-2027_11_10_2025_0.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON-WIDERA-2026-2027_11_07_2025.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/HORIZON-WIDERA-2026-2027_11_07_2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Horizon Europe-EIT_2021.doc
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Horizon Europe-EIT_2021.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Horizon Implementation Day_13.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Horizon Implementation Day_27.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Horizon2020_at University of Leeds.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/IGLO Open on evaluation novelties under Horizon Europe - slides and recording.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Key readings to develop a successful Horizon Europe proposal.msg
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/List-3rd-country-participation_horizon-euratom_en._20230115.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/MA Kvetka Papanova_Importance of the HEU Widening.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/MEMO_HorizontPéntek10.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Note_EIT and KICs transition to the Horizon Europe framework programme.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Official Horizon Europe work programmes now due in May _ Science_Business.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Research managers deliver early verdict on Horizon lump sum funding _ Science_Business.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Streamline budget calculation in Horizon Europe proposals.docx
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/The 5 Best Practices On Acquiring Horizon Europe Grant - EMDESK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/Webinar- Decoding Horizon Europe Lump Sum Model - EMDESK.url
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/earma-conference-prague-2023_b7e10b5f5c1e275e56ad19becb83a7ab.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/general-mga_horizon-euratom_en (vegyes).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/general-mga_horizon-euratom_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/lump sum grants in horizon europe-KI0722210ENN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/programme-guide_horizon_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/programme-guide_horizon_v1.5_en (archiv).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/programme-guide_horizon_v1.5_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-1-general-introduction_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-10-european-innovation-ecosystems_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-11-widening-participation-and-strengthening-the-european-research-area_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-12-missions_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-14-horizontal-activities_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-3-research-infrastructures_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-4-health_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-6-civil-security-for-society_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-7-digital-industry-and-space_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-9-food-bioeconomy-natural-resources-agriculture-and-environment_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp-horizontal-expenditure_horizon-euratom-2025-2026_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp_horizon-erc-2021_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp_horizon-erc-2024_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Horizon Europe/wp_horizon-erc-2026_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/1_amendments-legal_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/1_amendments_legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/2_amendments-legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/2_amendments-the-legal-basis.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/CELEX_32013R1407_EN_TXT.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/CELEX_32021R0695_HU_TXT.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/GAP_Guidelines for partners_FT portal.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/HollosiKrisztina_konzorciumok2022.03.22.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/RAi_UK_Collaboration_Scheme.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/Responsible_partnering_guidelines_oct2009.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/SNSF – International cooperation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/_Coordinators Guide_2020_EM.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/aga_wiki (lesson_3).zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/aga_wiki.zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/aga_wiki_ops (lesson_3).zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/aga_wiki_ops.zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/amendment-guide_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/communication-to-the-commission-guidelines-on-gifts-and-hospitality_2012_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F01_Programutmutatok/rules-lev-lear-fca_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/0 - Checklist for applicants 2023 .xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/01_18_ekke_palyazoi_oldal.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/01_18_ka220_palyazatiro_pum.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/01_18_palyazati_urlap_megosztasa.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/05_KU Leuven research support_MarliesLambrecht.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/1 - Concept note.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/1-Writing-succesfull-proposals-with-AI.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/10 - Application Form_ANNOTATED Template_NEEDS UPDATE FOR 2024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/10_Application Form_ANNOTATED Template 2023.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2-writing-winning-grants-with-ai-excellence 1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2-writing-winning-grants-with-ai-excellence.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2017_01_(III 17.) Call and project procedure.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2021-1.2.3-EU_KP_palyazati_felhivas.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2022-E-Guide-for-experts-on-quality-assessment.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/20220913 Structure Research Support Hilde Roos.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2023-eplus-call-template-KA220-HED.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2024_01_18_ka220_ors_palyazati_urlap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2024_01_18_ka220_palyazati_urlap.ppsm
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/20261001_Ideation_session.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/24_01_18_Palyazati_Informacios_nap_KA220_FO_szektoros.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/2_Kutatasmenedzsment_szakmai_nap_PPT_20240320_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/3-writing-winning-grants-with-ai-implementation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/3_amendments-the-business-process-and-IT-tools.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/3_gap-doa.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/3_submission-and-evaluation-of-proposals_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/4-Writing-winning-grants-dissemination-part.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/5-Writing-winning-grants-impact-part.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/7_scientific-technical-description-doa-it-tools_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/9.HRB_Testimonial_Ayce_Celikel_AiMeRe.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/CETP JC2025 Checklist of national regional requirements and guidelines for appl.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/CETP Joint Call 2025 requirements and funding overview_2025_09_04.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/CETP_Joint Call 2025-CallText_v20250905.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Call_Document_MAPS.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Centralizalt_palyazatok_bemutato.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Cluster 2 third draft WP replies.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Concept Note template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/DEP InfoDay_július 11_.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/DEP_Infoday_PREZENTÁCIÓ_2025_április 29..pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/EDF 2024 Call Topic Descriptions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ELTE_IK_hasznos_kifejezések.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ELTE_IK_kozvetlen_EU_palyazatok_hol_kezdjem_01.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ELTE_IK_kozvetlen_EU_palyazatok_hol_kezdjem_01.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ELTE_igenyfelmero_kerdoiv.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ELTE_useful_EN_expressions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ERA Call 2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/EU Project Management - Initiation Phase and Planning Phase - QUEST (2_Planning.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/EU Project Management - Initiation Phase and Planning Phase - QUEST.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/EUGraphs- concept note.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Előzetes igényfelmérés.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/FULL-The-importance-of-Mastering-European-Project-Design-and-Management-by-the-.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Feedback on 1st Homework Assignment - Fábián Zsanett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Feedback on 1st Homework Assignment - Sára Pázmándi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Follow-up-exercises.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Fwd QUEST Twinning Proposal Training.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Homework3_AlizZoldineBojtor.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/I3_Össz_pppt.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Ideation (1.10.2026).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/KapliBalazsIstvan2020.03.05.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/LIFE 2024 varhato prioritasok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Memo info session - 14 April - HEI Innovation Pilot Call.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Part-2-PROJECT-DEVELOPMENT_for-2nd-Call.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Part-3-APPLICATION-AND-ASSESSMENT_for-2nd-Call.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Pivarcsine_Fekete_Dora_szakmai_megnyito_20241001.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Project Design 2024 _.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Project Design 2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/Summary - EU Project Mgt - Initiation Phase and Planning Phase – QUEST.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/WSH_handouts&flipcharts_20250124.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/ec_rtd_gep-faqs.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/mate_ih_sunburn.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/pm²-project-management-methodology-NO0523520ENN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/project idea.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F02_Palyazatiras/submission-and-evaluation_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/190305_avoiding-errors-when-claiming-costs_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/1_lump-sum.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/2022-KA2-FAQ lump sums.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/2025-1-COST_Open_Call_Announcement.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/210909_EMDESK_Webinar_QuickGuideAccurateFinancialStatement_Slides.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/2_calls-and-partner-search-f&t-portal_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/2_f&t-portal-iam_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/2_legal-validation_financial-assessment.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/4-legal_and_financial_aspects.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/4_legal-financial-issues_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/5_your-organisation-legal-status-financial-capability_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/6 - Budget_template_2023.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/6.HRB_Testimonial_Kelly_Achenbach_COESO.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/7 - Budget_template_ with activity budget .xlsx másolata.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/8.HRB_GoToMarket_services_4_5_6_Michele_Liberati_PNO-Ciaotech.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/9. Timesheet sample.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Agenda_24 - 25_November_2021_2-day_Finance_NKFIH.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Budget-Template (consultant_TCA).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Budget_template_ with activity budget .xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Budget_type_AC220 BE NA.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/COST_Technical_Annex-FACSIMILE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/E+KA2_Budget_design_Steps of the process.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ELTE_GrantsEurope_Nemzetkozi_Projekfejlesztes_250124.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ELTE_GrantsEurope_Nemzetkozi_Projekfejlesztes_250131.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ELTE_Nemzetkozi_Projektfejlesztes_250124.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ELTE_Nemzetkozi_Projektfejlesztes_250131.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/EPRS_STU(2022)697218_EN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/EU-Learning Handbook_V2021.09.27_MS.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/EU-Learning_Handbook_EU-Funding Opportunities 2021-2027_V5-2021.09.29.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Emlékeztető_kutató bérek_20150908_Végleges-1.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/FRAME_budget_draft.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Finance_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial WS - JB Timesheets.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial WS - JB_Payrolls.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial Workshop - Personnel costs handouts_online.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial planning 2024  .pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial planning 2026.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Financial planning session 2024 _.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Follow-up EC válaszok alapján.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Handbook on KA2 lump sum 2023 for publication final_3.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Handbook on KA2 lump sums 04022022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Handbook-on-KA2-lump-sum-2024-.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Handbook-on-KA2-lump-sum-2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Handbook-on-the-lump-sum-funding-model-2026-final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Homework_Jozsef Kiss.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/INDIRECT COSTS.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/List-3rd-country-participation_life_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Lump sum gyakorlati kérdései-memo_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Lump sum training 19 September 2023_final agenda + zoom.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/LumpSum_V4Training_Andreia_Chicos.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/MEMO_Lump Sum.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Master of Finance - FINAL.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Master of Finance - Workshop solutions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Prezentáció Kocsis-Kiss Mónika _Kutatásmenedzsment nap október 1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Project budget example .xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/QUEST_Homework_20250110_PazmandiS.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/RAi-UK-Collaboration-Terms-and-Conditions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Steps of the process.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Summary - EU Project Mgt - Execution Control and Closing Phases – QUEST.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/TEAMS átirat_EU financials_2024_05_02.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/Timesheet_management_tools_(final).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/WSH_szerepjatek_project_outline.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/WSH_szerepjatek_sorvezeto&szerepek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/_Project budget example .xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/_Steps of the process.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/additional-information-on-unit-costs-and-contributions_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/debrief STOA event on lump sums.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/detailed-budget-table_FRAME_ZoldiBA.xlsm
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/detailed-budget-table_QUEST_Jozsef_Kiss.xlsm
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/draft general budget of the european union for the-KVAO22007ENN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/draft general budget of the european union for the-KVAO22012ENN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/guide-personnel-costs_en (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/guide-personnel-costs_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/handbook-on-the-lump-sum-funding-model-2025-final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/how-to-manage-your-lump-sum-grants_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ls-mga_en (20240516_EC_Lumpsum).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/ls-mga_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F03_Koltsegvetes/national project reference_professional lead.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/08 Financial Monitoring_032025_SanneDhaen.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/10. Risk Register.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/15_Aron Csatho_Ex-post controls_The most common errors.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/2. Dissemination_exploitation_report_table.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/3. Essential tools and weapons for top notch coordinators.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/3. Reporting obligations_NEW.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/3. Task monitoring table.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/3_reporting&payments-legal_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/3_reporting-payments_legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/4. Internal Report template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/4_reporting&payments-business&it_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/4_reporting-payments_business-process_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/5. Reporting obligations_Part1_2_3.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/5_reporting-and-payments-the-legal-basis-avoiding-common-errors.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/5_reporting-payments-legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/6. Financial monitoring template.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/6_reporting-and-payments-the-business-process-and-IT-tool.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/6_reporting-payments-bp-it_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/BME !!! Data-EDIH Project Periodic Report  Financial Part pénzügyi egyeztetés II_.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/ENIHEI-report-dec22 (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/ENIHEI-report-dec22.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Internal Financial Reporting_Finding deviations.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Internal Financial Reporting_Finding deviations_kommentekkel.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Part-5-REPORTING-ON-THE-PROJECT-PROCESS_for-2nd-call.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Part-7-ARCHIVING-AND-CLOSURE_for-2nd-call_V1_clean.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Reporting_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Second_IGLO_in_Action_Workshop_on_Lump_Sum_Funding_-_Summary_Report.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/Solutions of Handouts.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/eua public procurement report_final_28.11.2018.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/report_lump_sum_assessment_0.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F04_Beszamolok/synopsis report-KI0323132ENN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/09 RDM@KULeuven_20250326.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/1. The good Consortium Agreement – the project management perspective.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/1. The good consortium agreement.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/12. IP Note_template.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/302 oldal.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/3_exploitation-ipr-open_science_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/4. IP, Exploitation and Innovation management in running projects_NEW.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/5. nem ezt adta elő_Open access and data management.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/5. újabb Open access and data management.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/5.HRB_PDESC-BPD_Antonello_Fiorucci_META_Group.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/6.Transparency-of-contributionship_Marton-Kovacs.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/8_open-access_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/9_dissemination-exploitation_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/European IP Helpdesk Webinar - Effective IP strategies to increase the impact.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/MEMORANDUM_OF_UNDERSTANDING_ELTE_sample_2026.doc
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/OpenScience_V4 training_VictoriaTsoukala.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/Open_Science_CoordinatorsDay_DN_2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/PantelisTziveloglou_NTeHungary_EOSC2023.03.23.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/PeterHartwich2021.03.16.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/RM-Roadmap+Catalogue+-Updated+Version.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/SzaboIstvan_EOSC_Tripartite_event2023.03.23.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/Tibor-Farago-Szilvasi_How-to-choose-licenses.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/UteGunsenheimer_NTEHungary_EOSC_Association2023.03.23.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/contract-RB.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/contracts and national project remuneration references.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F05_Szerzodesek_IP/time-declaration_en.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/06 Innovation @ KU Leuven RMA visit 20250325.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/1. Minutes of the meeting.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/11 RMA visit Gender in research 2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/2024.02.08_memo_Strategic preparation and networking.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/20240711_MFOI DEP Infonap.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/ELTE IK kutatói bemutatkozó + partner search form (RMG_memo).msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/EU Project Management - Execution Control and Closing Phases - QUEST.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Grants Europe Consulting - 2024_01_19 - memo WS1.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Grants Europe Consulting - képzésindító workshop memo - 2023_12_12.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/KUTMEN_OPCSOP_20250917.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/MEMO_DEP_Infoday.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/MEMO_IP in EU funded projects.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Nemzetközi projektfejlesztési workshop_memo_sara.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Overview of EU Project Management - QUEST (QUEST project management course).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Overview of EU Project Management - QUEST.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Pact for Skills - Felix Rohn.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/Planning.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/jegyzet.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/jegyzet_apr24.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/jegyzet_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/ka220_infonap_0118.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/ka220_padlet_kerdesek-valaszok_2023_infonap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo1-organizing support services.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo1_1_57.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2_1_18.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2_2_178.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2_3_26.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2_4_24.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo2_5_27.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo3.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo3_80.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo4 - 16.30-17.30 kedd.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo4_2_87.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo4_3_83.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo4_4_86.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo5_88.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo6_3_52.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo6_4_146.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo7 - apr26.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo7_1_55.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo7_2_77.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo8_1_1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo8_2_28.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo8_3_99.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo8_6_151.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/memo_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F06_Jegyzokonyvek/notes_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/01 KU Leuven Research Policy (Katrien Bollen).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/07 202503_Presentation_LRD_EU-team_SanneDhaen.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/0_Presentation List.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1. HRB_Intro_AMOkoniewska.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1.HRB_24-May-2023_webinar_intro.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1_Kenneth Massaug_2023-10-26_TORCH_OS-Training.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1_Kenneth-Massaug_2023-10-26_TORCH_OS-Training.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1_agenda_en (1).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/1_gap-overview.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2021-annual-work-programme-pilot-projects-preparatory-actions-c2021-1658.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/20220913 LRD Joke Willems.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/20220915 RDM Jan Vanvelk.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/20220916 Joint PhD Michèle Van Buggenum.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/20240604_The European Digital Identity Wallet_InfoDay.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2026_programme-guide-2026_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2026_programme-guide-2026_hu.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2027 annual work programme.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2_amendments-business&it_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2_amendments_business-process_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2_avoiding-errors (1).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/2_avoiding-errors.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/3.CHARM-EU-OS-Day-ExperienceTraining-090623_Niamh-Brennan_Edie-Davis-min_compressed.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/3_EC session at EAIE Glasgow (full presentation).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/3_amendments-bp-it_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/3_overview-gap_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/4. HRB_PDESC_and_BPD.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/4.HRB_Testimonial_Andreas_Kiesel_GRACE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/4_avoiding-errors_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/5. HRB_GoToMarket_services_1_2_3.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/5.-TORCH_OS_promoting-citizen-science_compressed.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/5_fraud-prevention-detection-correction_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/5_mutual-insurance-mechanism_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/6. HRB_GoToMarket_services_4_5_6.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/6_fraud-prevention-detection-correction_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/7_gm-under-covid19_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/8_Fraud-prevention-detection-and-correction.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/8_participants-guarantee-fund_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/AI Research Management Lesson 2 (lesson_2).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/AI Research Management Lesson 2.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Agenda Mastery session.pptx (2).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Agenda.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Bajdor Gyöngy Katalin - ME TFM - NCP koordinátor - előadás anyaga - 20230725.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Best_practices_DN_2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/D1.2_Kamil Novak_EU RDI Landscape.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Draft Agenda SPC 22 March 2021.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Dászkál János - MFOI - NCP - előadás anyaga - 20230725.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/EDF info days 2024 - Day 1 - Master file_final_forpublication.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ELTE_Bemutatkozo_EN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ELTE_IK_RMG_intro_HU_EN.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ELTE_IK_RMG_intro_HU_EN_final.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ELTE_WSH_2_intro.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ELTE_WSH_3_intro.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/EMDESK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/EU Project Management Made Easy - EMDESK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/EU support to gender equality in R&I.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/EUSurvey - Survey_questionnaire.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Előadás anyaga_20221004.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Emdesk_project_review.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/FW Svájci együttműködősi lehetőség - Webinar MAPS - április 11. 14.00.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Feedback on 1st Homework Assignment - Aliz Zoldi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Funding programmes in research.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Fw_ Presentation from MGA Expert Group.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/GA Obligations_CoordinatorsDay_DN 2022 short version (002).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/HEI_Presentation_InfoSession_15_April_FINAL.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/HPC EDIH - Minorics Mielinda - KIFÜ - előadás anyaga - 20230725.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework-FRAME - ZoldiBAliz.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework-FRAME - ZoldiBAliz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework-FRAME - ZoldiBAliz_suppl.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework-FRAME - ZoldiBAliz_suppl.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework_Zsanett Fabian.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Homework_Zsanett Fabian.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/KA2 Alliances for Innovation_2024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/LS_Webinar_02-10-2025.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/LS_Webinar_16-05-2024.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/LS_Webinar_20-10-2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Link_to_webinar.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/MFOI_Digitális Európa Program_Információs Nap_március 27_.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Meeting Agenda Template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Nyisztor Tamás - MK - programbizottsági tag - előadás anyaga -20230725.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Ott Károly - BDTIK - előadás anyag - 20230725.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/PM Online Workshop _25092020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/PM session_project design.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Presentación SI_060525_ENG_CRL v2 FINAL.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST - EIC Pathfinder Open Training - 3 June 2026.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST - Project Management Training - Agenda (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST - Project Management Training - Agenda.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST - Twinning Training - Slides.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST - Twinning Training - Summary.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/QUEST_Homework_20250110.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/RM in Europe_1106, Zsár.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Recruitment_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/STW2024_agenda_Final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/SchenkBorbala_MAPS_2024.04.29.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Slides 19th SPC meeting - 22 March 2021.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/SoerenBech.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Swiss MAPS webinar .docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ULB_Good_Practices_DraganaPetrovic.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Unlocking Funding for Your Research & Innovation Project - EMDESK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Webinar MAPS, 11.4.2024 - YouTube.url
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/What's NEW_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/agenda_en (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/agenda_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ai_rm_lesson_1 (lesson_1).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ai_rm_lesson_1.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/ec_rtd_research-competence-presentation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/expert group presentation MGA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F07_Kepzesek/Összefoglaló_KutMen_OpCsop_2023_10_25.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/0 - Project preparation outline 2024 .xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/13. Data management plan_template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/20220913 DOC Wannes Ribbens.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/2023.04.21_1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/3 - Partner profile.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/4 - Contact details and task distribution template.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/4 - letter of support_template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/5 - Gantt chart.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/5. Quality Assurance Plan template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/6 - Gantt chart.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/7_letter of support_template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/8 - WP template (blank and annotated).docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/9 - Blank template - 2024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/9_ blank template (2023).docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Central 2024 varhato prioritasok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Consensus Document_ 2nd Session_Hungary_v2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/ELTE IK kutatói bemutatkozó + partner search form.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/ELTE_2025_Hop-on.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/FW_ Information on events and news from CNECT A4.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Homework_3_Jozsef Kiss.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Indicative Multiannual Perspective 2024-2027.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Meghívó.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/RAi_UK_Collaboration_Scheme_Submission_-Template.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Template-Marie-Curie-Cooperation-Agreement.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/Using AI_Charlie-Bot.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/national project references_junior researcher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/national project references_senior researcher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/national project references_technician.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/sample - Gantt chart (session material).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F08_Sablonok/templates (3).zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F09_Levelezes/AI Tools Boot Camp - Tomorrow!.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F09_Levelezes/Annex-I-level-A-Country-and-Organisations-Table-Version-1.7.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F09_Levelezes/CERV +JUST .msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F09_Levelezes/Kutatásbiztonság - együttműködés kínai partnerekkel .msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F09_Levelezes/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/03_29_screenshots_Anita.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/2024_NKFIH master_LL.PDF
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/Introduction-to-Ice-Breaking-Activities.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/MAPS – Multilateral Academic Projects.url
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/MI_hatasai_kapcsolodas_v4.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/NCPercekIII_FTPortal_2022.04.05.PDF
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/SUMMARY of SLIDO activity.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/_PÉLDA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/folder_tree.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/recording.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/F10_Egyeb/zba reg.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/01_General introduction - version of 15 March post ISC - clean.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/04_collaborative research support_KULeuven_DeBaets_Nelissen (Józsival).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/04_collaborative research support_KULeuven_DeBaets_Nelissen.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/1. Financial Rules of H2020 and HE_2_day.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/11. Gender Action Plan.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/1_hemga_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/1_horizon-cfs-part1_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/1_lump-sum-funding-in-horizon-europe_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2. Financial Rules in H2020 and HEU.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2. Formal and informal arrangements among H2020 beneficiaries.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2. HRB_The_rules_of_the_game.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2.HRB_TheRulesOfTheGame_Alessia_Melasecche_Germini_META_Group.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2022.03.08_NCPercek_HorizontEuropa2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2022_03_30_UKRI_UK_participation_HE_update.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/20240206_DESCA_2.0_launch_PPP_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/20240322_HorizontPéntek_MEMO.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2_avoiding-errors (2021.01.20_EC webinar_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/2_avoiding-errors (2021.02.24_EC webinar_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/7.HRB_GoToMarket_services_1_2_3_Alessia_Melasecche_Germini_META_Group.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/8. Gantt_and_Budget - H2020.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Agenda_Project Management in H2020 and HE_15-16_ Nov_2021_NKFIH.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/BAK_Timesheet_HorizonEurope_V.2_Daily.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/BAK_Timesheet_HorizonEurope_V.2_Monthly.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/BorzaBeatrix_WIDERA2023-24calls_2023.02.06.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/BorzaBeatrix_Widening_destination2_2021.03.18.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/CL4 WP 2021-2022_210520 clean.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/CsuzdiSzonja-widening2021.07.22.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/CsuzdiSzonja_WIDERA_2023.02.06.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/D1.4_Joep Roet_ A Journey to Horizon.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/DESCA_HE_AP_2.0_inkl_LS_final_082025_.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/DESCA_for_Horizon_Europe_new_features.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Deepening_competencies_in_the_EU.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Dr. Stefan Weiers_Danube_Info_Day_D_E_Facility.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Dr. Stefan Weiers_Pathway_to_synergies_Danube_Infoday.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EC_interpretation_1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EC_interpretation_2.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EC_interpretation_3.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EIT KIC Partnership Agreement V1.0 (2020.12.16_EIT KIC transition to HE_EIT.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EIT and KIC transition to the HE.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ELTE_IK_HE_Interim_Position_Paper_2023_send.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ELTE_igenyfelmero_kerdoiv_IK_final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ELTE_igenyfelmero_kerdoiv_IK_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ELTE_igenyfelmero_kerdoiv_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EOSC-SRIA-V1.0_15Feb2021.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ERA Calls 2026-27.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/EU pályázati tervek - widening és hop-on - Re beszámoló az Unilion Core ülé.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/E_CBHE_Event_2021_How to submit a proposal.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/E_CBHE_Event_2021_What is CBHE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Fw_ Exploratory inquiry on potential issues with spread and timing of Horiz.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Fwd Koronavírus miatti korlátozások hatása a H2020 projektek költségeinek e.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Fwd_ official list of participating countries in HE.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/GaborZita_HorizontEuropa2022.03.08 (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/GaborZita_HorizontEuropa2022.03.08.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Gender equality plan.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/H2020 AMGA változások_20170511.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/H2020 Coordinators Day chat text.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/H2020 coord. day memo_2020.05.12.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/H2020 covid 19 measures.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/H2020_MGA_Campaign_2017_V4-UPDATE2.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE aga_en_2021.11.30.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE general MGA template_2021.03.19.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE proposal template_2021.03.19.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE_Cluster_5_Dest_3_info_day_20221208.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE_Coordinators_MEMO.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE_WEBINAR_note_Anita.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HE_WP_Widening_ERA _full_version_G1_G2_110920_clean[26477].docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HORIZON-CL2-2025_10_29_2024 (HE consultation).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HORIZON-CL2-2025_10_29_2024 vs 23_07_2024 TC.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HORIZON-CL2-2025_10_29_2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HORIZON-NEB-2026-2027_11_10_2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HP10_Widening_2026_27.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HollosiK_KapliB_HorizontEuropa_penzugyi_szabalyok2021.03.16.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizon Europe MGA main changes_IGLO_191120.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizon Europe hírek  20. hét  2024.05.15..msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizon Implementation Day_03.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizon Implementation Day_20.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizont Európa hírek.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Horizont Európa program_workshop az értékelési újdonságokról_20210907.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/HorizontPéntek10.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Hírek a Horizont Európa programmal kapcsolatban.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Info napok  widera  formation.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Info session on Horizon Results Booster (2023_05_24_Horizon_Results_Booste.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Info session on Horizon Results Booster.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Internal Financial Reporting_Finding deviations (2021.11.15-16_HE projekt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/KI0722210ENN.en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/List-HU - 3rd-country-participation_horizon-euratom_en._20230115.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Lump Sum Funding in Horizon Europe- How does it work- How to write a prop_1.url
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Lump Sum Funding in Horizon Europe- How does it work- How to write a propos.url
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/MA Francesca Brunello_Other HE Brokerage Events.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/MEMO_Horizon_Europe_Coordinators_Day_20221016.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Magasszintű hazai nyitóesemény a Horizont Európa keretprogramról -online we.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/NKFIH Felkészülés a Horizont Európa 2025.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/NKFIH _ Személyi költségek elszámolása a Horizont Európa programban – milye.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/NKFIH_HE_aktualitasok_20241001.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Prezentáció_OSIRIS_projekt_VM.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Prof. Bojana Zegura_CutCancer-Slovenia_Twinning Project.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Recording  Horizon Europe  Quick guide to prepare an accurate financial sta.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Submission-and-evaluation-in-HE_IGLO_7-9-2021.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/TothOrsolya-widening2021.07.22.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/TothOrsolya_WIDERA2023-24calls_2023.02.06.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/TothOrsolya_Widening_2021.03.18.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Tpl_Proposal (HE) - Final (002).doc
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Tájékoztató_nap_NKFIH_2021.03.16_HAkieg.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/V4 Training 05 11 2024 WideningEvaluation, Mester.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/Widening_memo_HA..docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/_KA2 Capacity Building in HE_2024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/__h2020-amga_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/af_he-ria-ia_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/aga_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/aga_en_20230401.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/aga_en_20240501.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/aga_en_20250401 (__NEMZETKÖZI).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/aga_en_20250401.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/agenda_en (2021.03.24_HE webinar_EC).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/agenda_en (2021.09.30_EC webinar_H2020).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/data-management-plan-template_he_en.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/detailed-budget-table_he-ls-euratom_en.xlsm
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d1-climate-science.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d1-climate-science_d6-safety-and-resilience.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d3-energy-systems.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d3-esgs_d2-esgs-synergies_d4-industry.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d3-renewables.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d3-wind-ocean-hydro-geothermal-energy.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d5-waterborne-and-health-and-cross-cutting-topics (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d5-waterborne-and-health-and-cross-cutting-topics.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-d6-ccam-multimodal-transport.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-implementation-issues.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-international-cooperation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ec_rtd_he-cluster-5-new-european-bauhaus.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/evaluators view on horizon Europe Frauke Christ.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-amga_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-coordinators-day-agenda_en (XX_H2020).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-coordinators-day-agenda_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-iap_en (2023).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-iap_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/h2020-rules-participation_hu.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/horizon-mga_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/how-to-manage-your-lump-sum-grants_en (2023_10_19_Lump sum in HE).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/konstrukciók.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/konstrukciók_v2.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ls-decision_he_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ls-funding-what-do-i-need-to-know_he_en (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ls-funding-what-do-i-need-to-know_he_en (2023_10_19_Lump sum in HE).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/ls-funding-what-do-i-need-to-know_he_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/memo5 - flat rate in HE.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/nemzetközi pénzügyekre témák.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/standard-briefing-slides-for-experts_he_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/szept 04 - EC tajekoztató horizon europe.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/tmpl_time-records_en.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/wp-13-new-european-bauhaus-facility_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/wp-2-marie-sklodowska-curie-actions_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P01_Horizon_EU_H2020/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/01_18_ka220_erasmus_alt_infok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/01_18_padlet_kerdesek_valaszok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/1 - Concept note (20240111_EUF_Erasmus+).docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2 - Policy papers_context (20240111_EUF_Erasmus+).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2 - Policy papers_context.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2021-erasmusplus-programme-guide_v2_hu.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2023 Erasmus+Programme Guide_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2023_Erasmus+ - új pályázati útmutató + beadási határidők.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2023_Erasmus+Programme Guide_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2023_Erasmus+Programme Guide_hu.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2024-Erasmus+Programme-Guide_EN (Erasmus+).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2024-Erasmus+Programme-Guide_EN (Riga_Day3_).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2024-Erasmus+Programme-Guide_EN.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2024_erasmusplusz_palyazati_utmutato_angol.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/2025_erasmus-programme-guide_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/3 - Partner profile (20240111_EUF_Erasmus+).docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/AF_KA2_Imola-Aliz.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/AWARD CRITERIA_KA2.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Budget-Template (consultant_TCA) (20260122_EUF_Erasmus_budget).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Budget_template_ with activity budget  (20260122_EUF_Erasmus_budget).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Budget_type_AC220 BE NA (20260122_EUF_Erasmus_budget).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/CELEX_C2019_373_06_EN_TXT.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/CELEX_C2019_373_06_HU_TXT.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/ERASMUS+ KA2 On the Spot Check - A PIs view.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Erasmus+Programme Guide2023_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/ErasmusDay_jegyzet_v0.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Erasmus_CBHE_memo.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Erasmus_Sara_memo.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Guidelines Impact Quality Reporting new KA220 Erasmus+ Projects.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/KA2 Cooperation Partnerships_2024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/MEMO_EUF Strategies for Seamless Timesheet Management in Erasmus.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Participant List.docx.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Project_design_board 2025.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/Topics from Ideation Session.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/handbook-on-the-lump-sum-funding-model-2025-final (20260122_EUF_Erasmus_budget.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P02_Erasmus_plusz/programme-guide-erasmus-27_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/03 ExcellentScience_MSCA_Lambrecht_DeBaets (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/06.18 _MSCA_WG_slides,_meeting_notes_and_call_on_questions_to_Thierry_Devars.zip
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_and_citizens.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_cofund.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_cross-action_novelties.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_doctoral_networks.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_introduction.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_next_steps_v3.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/20210323_msca_postdoctoral_fellowships_v3.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/21_08_04_ELTE_PAK_MSCA_Postdoctoral_Fellowships_info_day_2021.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/Audrey ARFI.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/BorzaBeatrix_MSCA_2024.05.31.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/BorzaBeatrix_MSCA_DN2022.05.26.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/DN2022_Q&A.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/Guide for applicants - MSCA DN 2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/H2020-MSCA-PartnershipAgreement-11-15.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/HORIZON-MSCA-2026-2027_final.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/HP10_MSCA COFUND 2025_prezentáció.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/HP10_MSCA SE_250404.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/HP10_MSCA SE_260123_prezentáció.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/ID_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/IP Management in EU-funded projects - MSCA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/JD_CoordinatorsDay_DN 2022.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/JeneyNora_MSCA_DN2022.05.26.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MEMO_MSCA_DN_20231108.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA DN 2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA FP10 _ SHO consultation_20260415_Confidential.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA Horizon Europe.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA Unit Cost study - outcome 10 June 2020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA calls.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA in FP10 .docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA in FP10 Unilion Excellence WG.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA post doc 2025.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA-JRC-F2P cooperation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA_Exchanges_MEMO.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA_HE_jeney1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/MSCA_general.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/Note MSCA under HE.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/QUEST - MSCA SE Training - 3 June 2026.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/RE MSCA kérdés a 2024. május 31.-ei előadás kapcsán.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/ThierryDevars_MarleneBartes.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/UnILION MSCA event  Thank you for your participation this morning - now ppts and answer.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/UnILiON MSCA_Claudia Niggebruegge FU Berlin.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/h2020-guide-appl16-msca-itn_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/h2020-wp1820-msca_en (2022.09.27_H2020_Personnel_costs).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/h2020-wp1820-msca_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/msca_dn_2025_prezentacio.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P03_MSCA/synergies_EIT_MSCA.en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/01 ELTE_IK_ERC_STG_2024_Checklist.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/02 ERC support (1).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/03 ELTE_IK-ERC_STG_2024_11 questions (saját anyagok).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/03 ELTE_IK-ERC_STG_2024_11 questions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/03 ELTE_IK_ERC_STG_2024_11 questions.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ELTE_IK_ERC_STG_2024_Checklist.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC - tips.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC President's letter on lump sums.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC info session_ELTE_20221020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_ELTE_2023-09-06_bk_bg (más háttéranyagok).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_ELTE_2023-09-06_bk_bg.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_HI_letter_2021_FINAL.doc
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_StG_2021_B1_FINAL.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_StG_2021_B2_FINAL.doc
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_StG_2024_B1_FINAL1.rtf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_StG_2024_B2_FINAL.rtf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_StG_Part1_11questions.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_nap_ELTE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/ERC_presentation_22-10-2025_ELTE-toShare.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/HI_letter ERC-2024-StG_CoG_AdG.rtf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/LO_ERC - tips.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/MEMO_20221021_ERC.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/TTK tajekoztato_ERC_ELTE_2023-09-06_bk_bg.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/UnILiON_presentation-ERC-EvaluationCriteria_8Nov2023.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/UnILiON_presentation-ERC-LumpSum_8Nov2023.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/WP_2024_IGLO_ERC_WG_13072023.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/af_he-erc-stg_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/information-for-applicants_he-erc-stg-cog_en (felhivas+urlapok).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/information-for-applicants_he-erc-stg-cog_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P04_ERC/wp_horizon-erc-2024_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (1) (2022.06.22_Avoiding_errors_H2020_personnel_c.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (1).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (2021.01.20_EC webinar_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (2021.02.24_EC webinar_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (2021.03.30._webinar_personnel_cost_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell (2022.09.27_H2020_Personnel_costs).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/1_h2020-personnel-cost-in-a-nutshell.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/2021_2027_unit-cost-decision-travel_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/2024_04_19_COST19.03.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/2_avoiding-errors (2021.03.30._webinar_personnel_cost_H2020).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/2_avoiding-errors (2022.06.22_Avoiding_errors_H2020_personnel_costs).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/2_avoiding-errors (2022.09.27_H2020_Personnel_costs).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/7. Cost justification template.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/BAK_personnel_cost_tool_HEU_V.2.2_annual.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/BAK_personnel_cost_tool_HEU_V.2.2_periodic.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/BAK_personnel_cost_tool_examples_V.2.2_annual.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/BAK_personnel_cost_tool_examples_V.2.2_periodic.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/COST presentation 19_04.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/COST-088-21-Level-A-Rules-and-Principles-for-COST-Activities.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/Info session COST 210317 - Hungary.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/Personnel_unit_cost_memo.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/guide-personnel-costs_en (2021.03.30._webinar_personnel_cost_H2020).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/guide-personnel-costs_en (2022.09.27_H2020_Personnel_costs).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/h2020-amga_en (2021.03.30._webinar_personnel_cost_H2020).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/h2020-amga_en (2022.09.27_H2020_Personnel_costs).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/unit-cost-decision-travel_en (travel planner).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/unit-cost-decision-travel_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P05_COST/unit-cost-decision-travel_en_2023.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/07.11_Digital Europe Programme info nap_OK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/2.3 FPA_2016_Annex_3_EIT_SGA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/2022-11-17_UNILION_ERA.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/20240208_KoWi_partner_search_network_building.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/20240215_KoWi_how to read a call topic.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/20240229_KoWi_proposal and evaluation.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/20240312_KoWi_budget_planning.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/6 - Gantt chart (20250109_EUF_Project_design).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/Budget-Template (consultant_TCA) (20250130_EUF_financial).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/Budget_type_AC220 BE NA (20250130_EUF_financial).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EARMA - AI in Research and Funding - Ines Pote - 25.04.2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EARMA Conference Odense 2024 ANDREJA ZULIM DE SWARTE_REDEFINING MY CAREER PA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EARMA Conference Odense 2024_Perl-Vorbach.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EARMA tapasztalatok_2024_április.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EARMA_notes.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EIT Community Opportunities and Calls.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EIT DTTI presentation 6March.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EIT KIC Partnership Agreement V1.0.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/EUF Lump Sum Group.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/FAQs for NCPs v.1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/Fw  UnILiON lump sum training 19 Sept agenda + practical information.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/Information Session on EIT NCPs_2021.docx
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/KoWi In a Nutshell Webinar Series - Follow up on 'How to Read a Call Topic'.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/KoWi Webinar AGA 1.0 22052024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/L_Avesson EARMA Conference Odense 2024_23.04.2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/List-3rd-country-participation_digital_en_20230415.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/Memo - _ Information Session_ EIT NCPs as information multipliers for EIT Co.msg
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/SPRUMONT - EARMA Conference Odense 2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/UNILION ITN_Xavier Rodde Birmingham.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/UnILiON Excellence WG Minutes_20231108.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/earma-conference-prague-2023_2ae7b900d3b7d2d7eec04b44f06460ca.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/earma-conference-prague-2023_bb7c6fd33c95730acd78e49df85a8f29.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Nemzetközi projektek/P06_Egyeb_programok/earma-conference-prague-2023_ff0b403d027a156179abc2f2875a7441.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/!!!!_HowToWriteAMiny_segédlet projektben résztvevőknek.txt
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/2023_05_10_08_45_Szakmai beszámoló.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/5. sz. mell_kulfoldi_kikuldetes_IK dokumentacio.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Dokumentum_matrix-8.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Dokumentum_matrix-pénzügy.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/ELME fejlesztés_MINY.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/ELME fejlesztés_MINY_korr_ok.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/ELTE projektek PDF.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/FKR_05 Rendszeres tobblet_teljesitesig_sablon_projekt.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/FW  Jelentkezés elfogadása - Horizont Európa projektmenedzsment - 2021 november 15-16  - program és részlet.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/FW H2020_koronavírussal kapcsolatos korlátozások hatása a projektek elszámolására.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Friss HE munkaprogram tervezet.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Horizont Európa pénzügyi szabályok és beszámolók- 2021 november 24-25 .msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Jegyzetek_HA.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Jegyzetek_HA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/KK projekt szinergiák bemutatása.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/MI EDIH ELTE projekt eljarasrend_vzs_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektben_fogl_adatlapja_JELSZO (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektben_fogl_adatlapja_JELSZO.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások (Nyomtatványok, meghatalmazások, tudnivalók).docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások (__TUDÁSTÁR).docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások_2 (Nyomtatványok, meghatalmazások, tudnivalók).docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások_2 (__TUDÁSTÁR).docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Projektek megvalósítása során használt eljárások_2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/RE  projekt alapú bérszabályozás módosítása!!!!.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/RE_ projekt bér kategorizálás.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Strat keret megállap és projekt_ELTEIK_ELTE SOFT_ACPM_V0.doc
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/Strat keret megállap és projekt_ELTEIK_ELTE SOFT_MKSZ_v0.doc
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/dokumentummátrix_DATA EDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/dokumentummátrix_MI EDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/dokumentumok_MI EDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/dokumentálá_DEDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/dokumentálás szabályai_DEDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_allo_rovid_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_cmyk_logo_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_cmyk_logo_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_cmyk_logo_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_cmyk_logo_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_rgb_logo_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_rgb_logo_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_rgb_logo_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_budapest_rgb_logo_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_allo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_budapest_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_fekvo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_arany (jav).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_feher (jav).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_fekete (jav).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_kek (jav).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_angol_hosszukas_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_fekvo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_hosszukas_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_cmyk_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_hosszu_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_cmyk_logo_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_cmyk_logo_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_cmyk_logo_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_cmyk_logo_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_allo_rovid_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_cmyk_logo_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_cmyk_logo_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_cmyk_logo_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_cmyk_logo_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_rgb_logo_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_rgb_logo_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_rgb_logo_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_allo_rgb_logo_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_feher (ik_angol_fekvo_rgb_logo).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_angol_fekvo_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_hosszu_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_cmyk_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_ik_fekvo_rovid_logo_rgb_turkiz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_arany (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_feher (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_fekete (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_kek (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_rgb_arany.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_rgb_feher.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_rgb_fekete.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/elte_rovid_fekvo_logo_rgb_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/projekt bér kategorizálás.msg
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/projekt eljárásrend_v2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/projektotlet generalas.docx
+01_PALYAZATOK_ES_PROJEKTEK/Projektek/személyi itiner új belépőknek.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/00_6. Kutatásmenedzsment szakmai nap_NKFIH.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL (személyi költségek elszámolása).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK (2021 június_egyetemi szabályzat ter.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_véleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL (személyi költségek elszámolása).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK (2021 június_egyetemi szabályzat ter.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_véleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL (2021 június_egyetemi szabályzat terv.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL FM.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_IKvéleményezett.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett1.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett2.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/03_Peter Haertwich_Novelties on Lump Sum Funding.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/04_Bartosz Majewski_How to manage your HE grant.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/05_Bartosz Majewski_How to manage your HE grant_legal set-up.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/06_Bartosz Majewski_How to manage your HE grant_MGA.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/07_Bartosz Majewski_How to manage your HE grant_Participants in the action.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/08_Bartosz Majewski_How to manage your HE grant_Types of costs.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/09_Bartosz Majewski_How to manage your HE grant_Types of costs_PERSONNEL.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III. 17.) rektori-kancellári együttes utasítás_Pályázati szabályzat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17) rektori-kancellári együttes utasítás_3_m_támogatás előfinanszírozásának biztosítása, nyíl.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_1_m_támogatás előfinanszírozásának biztosítása, nyí.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_2_m_saját forrás biztosítása, nyílvántartása.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_4_m_Munkaszámigénylőlap.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_5_m_Utalványkódkérő lap.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl_v0.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/10_Bartosz Majewski_How to manage your HE grant_Reporting.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/10_m_önköltség_számítási_táblázat.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/11_Bartosz Majewski_How to manage your HE grant_NON financial obligations.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/12_Bartosz Majewski_How to manage your HE grant_Guidance Documents on HE.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/14_Aron Csatho_Ex-post controls_The most expensive errors.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/16_Angelo STRANO Iana TELEHOI_Bringing your research results to market.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban (19_2019 kancellári utasítás).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK (19_2019 kancellári utasítás).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_Abdin_megbízás EIT.DOC
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2 (4_ösztöndíj).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2 (hallgatói ösztöndíj 2).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2 (hallgatói ösztöndíj).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2 (ösztöndíj 2).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2 (ösztöndíj).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_QNL ösztöndíjkiírás_2020-2021_2.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_amendments_legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_m kk_szerződések listája.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/1_m_engedély_kérelem_hivatali célú használat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2-2022 (III.21) rektori-kancellári együttes utasítás_1-2017-es_mod.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2. sz. mell_Agazati szorzok (2022.01.22_tervezet).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2. sz. mell_Agazati szorzok.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2017 évi.zip
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022 évi.zip
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022.05.12 - pályázati megbeszélés memó.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022_05_27_08_45_Uniós pályázatokról.._.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022_06_02_10_45_Szerz.mód.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022_06_02_13_45_Szerz.mód. GINOP.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2022_Bizottsag_sablon_dok.zip
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_09_08_45_Fontos változások az összeférhetetlenség vizsgálatánál.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_09_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_09_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_09_Fontos változások az összeférhetetlenség vizsgálatánál.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_10_Szakmai megvalósítóknak - adminisztrációról.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_11_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_11_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2023_05_11_Helyszíni ellenőrzések tapasztalatai.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2024_timesheet_template_DigitalEDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2025_timesheet_template_DigitalEDIH.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/203hed_20230118_palyazatiro_pum.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/240423_ELTE_nki_palyazati_igenyfelmero_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/240423_ELTE_nki_palyazati_igenyfelmero_IK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/240627_konzultacios_idopontok.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/240627_konzultacios_idopontok_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/240627_konzultacios_idopontok_IK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/260618 EDIH2.0 from proposal to Grant Agreement.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_2026_sz_dekani_utasitas_palyazatok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_3_m_szkhelyhasználati engedély_kerelem.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_QNL_adatlap (4_ösztöndíj).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_QNL_adatlap (hallgatói ösztöndíj 2).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_QNL_adatlap (hallgatói ösztöndíj).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_QNL_adatlap.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_amendments_business-process_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/2_m kk_hasznosítható helyiségek.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_1cs.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_3cs.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_fugg.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_palyazatiszabalyzat_9_mellek_mod.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3.1_QNL ösztöndíjkiírás_2020-2021_2.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3.2_QNL_adatlap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3.3_QNL_Értékelési adatlap.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3.6_QNL_Öszt szerz_minta.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_2026_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_QNL_Értékelési adatlap (4_ösztöndíj).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_QNL_Értékelési adatlap (hallgatói ösztöndíj 2).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_QNL_Értékelési adatlap (hallgatói ösztöndíj).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_QNL_Értékelési adatlap.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_m kk_bérleti díj_rendezvényhasználati díj.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_m_engedély_kérelem_magáncélú használat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/3_reporting-payments_legal-basis_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba (2024_Bizottsag_sablon_dok).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba (PÁk-nak küldött csomag_2023.09.29).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_függelék_ajánlás (PÁk-nak küldött csomag_2023.09.29).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_függelék_ajánlás.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba (PÁk-nak küldött csomag_2023.09.29).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1-2017-es_mod_1024.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz t.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz_1.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz_2.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók (2024 tervezet).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók (PÁk-nak küldött csomag_2023.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer (2023.07-09).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_függelék_ajánlás.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_melleklet.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2022 (X.24) rektori-kancellári együttes utasítás_melleklet_mod_20230701_v2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_mod_2026_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_mod_2026_v1.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_mod_zba_2026_v0.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_mod_zba_v1 (x_munkaanyagok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_mod_zba_v1.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rekt-kanc_ut_mell_fuggeleke_mod.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod (_2025_ERC).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod (munka).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kanc_ut_mell_3_szakmai_krit_mod1.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kanc_ut_mell_3_szakmai_krit_mod_IK.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell ki_1.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell ki_2.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell kifi.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok (_2025_ERC).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok (munka).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (_2025_ERC).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (munka).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (_2025_ERC).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (munka).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (x__2026 évi módosítás tervezet).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (_2025_ERC).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (munka).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4_m_Ajánlatkérő lap.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4_m_egyedi használati engedély.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/4_reporting-payments_business-process_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/5_m Helységhasználat engedélyezése_igenybejelento.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/5_m_A hivatali gépjárművek jegyzéke.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/5_mutual-insurance-mechanism_en.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi (6_2019 rektori_kancellári ut).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/6_KutMen_nap_minden_egyben_ppt.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/6_QNL_Öszt szerz_minta.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/6_m_helyiséghasználati szolgáltatási szerződés.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/7_m_Teljesítésigazolás minta.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/8_m_Rendezvény engedélyezése_igenybejelento.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/9_m_szminta_ideig_terulethasz_rendezvények.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2022 BEREK_2024.09.11-től hatályos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2022 BEREK_2025.11.19.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos (munka).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2025.11.19-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2025_ERC.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_20260801_ERC.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2026_BEREK_2026.08.01-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ADATLAP_2026_ÓRABEREK_2026.08.01-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/AltalanosPalyazatiUtmutato2020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Application-form-template-UPDATED_2025.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/BB_jkv_ELTE_2021_134 Szerver beszerzés az IK részére kari forrás.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek (2022_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek (HATÁLYOS_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek (IK_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Biralando_szemely_kotelezo_tartalmi_elemek_regi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo (2022_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo (HATÁLYOS_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo (IK_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_egy_alairo_regi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bizottsag_letrehozasa_sablon_tobb_alairo.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Bán Bernadett Rita.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/CANVA prezentacio link (1).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/CANVA prezentacio link.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Collaboration Grant – Responsible AI.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/CsVE.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/DDK fejlesztési javaslatok.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Doc_sablon_uj (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Doc_sablon_uj.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Informatikai Kar Pályázat kezelési szabályzat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK (2021 június_egyetemi szabályzat tervezet).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK (2021 tavasz_IK anyagok).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK (2022 január_IK javaslat).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK_teszt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK_teszt_v0 (2021 tavasz_IK anyagok).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Salary categories_IK_teszt_v0.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE Workshop3_kviz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE adatok .msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE tajekoztato nap 20231212 prezentáció FULL 02.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE tajekoztato nap 20231212 prezentáció FULL 02.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_IK_palyazatos_bemutatkozo_2022_A4.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_List of respective legislative acts in the national legal environment_accounting_procurement_personne.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_Nemzetkozi_Projektmenedzsment_250207.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_Nemzetkozi_Projektmenedzsment_250214.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_WSH3_szerepjatek_koltsegvetes.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_WSH3_szerepjatek_munkaterv.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_WSH3_szerepjatek_projekt outline.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_WSH_2_20240209.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_WSH_3_20240301.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_useful_EN_expressions.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_workshop_jelentkezes 02 20231213_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ELTE_workshop_jelentkezes 02 20231213_IK.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC Consolidator Grant 2025 Part B2.tex
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC Starting grant anyagok még.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC kari szabályzat_2025.02.10.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC kari szabályzat_2025.02.10_aláírva (hatalyos ERC kari szabalyzat).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC kari szabályzat_2025.02.10_aláírva (hatalyos kari szabalyzat).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC kari szabályzat_2025.02.10_aláírva.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ERC_Consolidator_Grant_2026_Part_B1.tex
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01.22_tervezet).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (tervezet anyagai).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/FKR KIEGÉSZÍTÉS.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/FW_ 3_2026-os rektori-kancellári együttes utasítás megküldése - Pályázati szabályzat módosítása .msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/FW_ Stakeholder Workshop on Novelties in the Horizon Europe Model Grant Agreement - 9 October.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/FW_ jogi monitoring_ A családok támogatásait szabályozó féltucat rendelet módosult.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Folyamatleírás_hatásköri szabályok.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Fw_ HE Model Grant Agreement - drafts.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Fwd_ Pályázati szabályzat személyi kifizetésekre vonatkozó melléklete változásáról - észrevételezési lehet.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (2024 terv.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (PÁk-nak k.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/GIRO-k kérése Pályázati anyagokhoz.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/GaborZita_NCPercekVIII_Palyazatok_beadasa_Funding_Tenders_Portal.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Gender Equality Plan és az új támogatási szerződés .msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Grant Agreement preparation.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Grant-Guidelines_2024_Oct-1.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/HE Model Grant Agreement specificities - MSCA 10 June 2020.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/HE_information on grant calls_2021.03.19.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/HU-SK CBC 2024 felhivas ptioritasok.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/HZ anyag.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK javasolt modositas.zip
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosítások....doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK.DOC
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK_zba.DOC
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK projektalapú bérezés szabályzat terv.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK_Palyazati_info_202407 (202407).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK_Palyazati_info_202407 (202407).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK_Palyazati_info_202407.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/IK_Palyazati_info_202407.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Indito_adatlap_2021_134 IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Javaslat az ELTE pályázatai kezelésének eljárásrendjéről szabályzatához.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Koztes BB jkv[Kelt_nyomda_2019].docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Koztes Döntés[Kelt_nyomda_2019].docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Köszönjük részvételét Horizont Európa 5. Klaszter energetikai pályázatok tájékoztató.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/LOI ON GRANT BUDGETING AND OR TASK REALLOCATION_v0.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Labé.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Levél_Horváth Zoltán.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Lőrincz András.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/MEMO_20221019.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/MEMO_MTU_20231128.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/MVSZ_Nk_első körre_0324_TISZTA.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Materials Info Week - Visegrad Visegrad+ and Strategic Grants 2025.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Megjegyzések a Pályázati szabályzat tervezethez.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Mintatáblázat pályázati Girok kéréséhez.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/MoU_Ericsson_ELTE Soft_IDSL student_jav.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Molnár Bálint.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Munkacsoport létrehozása.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Munkaszám igénylő lap egyéb munkaszámokhoz (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Munkaszám igénylő lap egyéb munkaszámokhoz.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/NEV_IK_hosting_agreement.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/NKFIA_altalanos_palyazati_utmutato2019.07.01 (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/NKFIA_altalanos_palyazati_utmutato2019.07.01 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/NKFIA_altalanos_palyazati_utmutato2019.07.01.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38 (formanyomtatványok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon (2022_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon (HATÁLYOS_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon (IK_SABLONOK).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Osszeferhetetlensegi_sablon_regi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PAK 9 mell - 3_csatolm.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Palyazati szabalyzat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Palyazati szabalyzat_FM.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Palyazati szabalyzat_FM2.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Palyazatok_EPER_OTKA_2021_ures.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati adatlap EPER ERASMUS KA PluharZs.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projekt alapú bérszabályozás_memo_2023.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapu_berszab_csokkentes (2024_Bizottsag_sablon_dok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapu_berszab_csokkentes.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapu_berszab_csokkentes_regi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapu_berszabalyozas_eljarasrend_regi.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapú bérezés szabályzat terv_v0.1.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapú bérezés szabályzat terv_v0.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapú bérezés szabályzat_20220123.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapú bérezés szabályzat_20220123_2 (2022.01.22_tervezet).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektalapú bérezés szabályzat_20220123_2.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben fogl_adatlap_ORABER.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2024.09.11-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_2024_sablon_nemzarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_2024_sablon_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_egy_alairo.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_FTE_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_egy_alairo_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_tobb_alairo.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_tobb_alairo_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_zarolt.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projektben_fogl_adatlapja_sablon_zarolt_20231017ig.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Projfejl Workshop 01 prezentacio 20240119.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (10.18_végleges_javaslat).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (2022.10.hó).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók (10.18_végleges_javaslat).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók (2022.10.hó).xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszer tabla.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018_jav.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_mó_1.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_mó_2.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módB.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK_nemzetközi hírlevél 6 (202407).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/PÁK_nemzetközi hírlevél 6.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázat nyilvántartás_leírás_zba (DDK-ELME).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan (2021 tavasz_IK anyagok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan_IK (2021 június_egyetemi szabályzat tervezet).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan_IK (2021 tavasz_IK anyagok).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan_IK (2022 január_IK javaslat).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati bérszabályozás módszertan_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati célok.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 2016_IK (2016-2017_Pályázati szabályzat).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 2016_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_mód BK(20220404).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK_zba 20221018.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK_zba.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat első kör egyeztetésre.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat módosítás véleményezés.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat_20140922_.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat_20140922_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat_egyeztetésre.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázati szabályzat_ÁTDOLG_Karok véleménye alapján_20170213_(3)_FKR 19_IK_0309_TISZTA-(2).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázatok szakmai megvalósításának pénzügyi és szakmai alátámasztása.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Pályázatos memo 03 03 .msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/RAI UK Concept Note.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/RE NKKP (OTKA) infonap - memó.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/RE_ Boldog karácsonyt!.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/RMG karácsony_2025.12.17.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Stakeholder Workshop on Novelties in the Horizon Europe Model Grant Agreement - 9 October.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/TA_2_Pályázati adatlap_kétnyelvű.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Tájékoztató kari és pályázati ügyintézési  folyamatokrol 2022.09.30 (kari eljárások 2).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Tájékoztató kari és pályázati ügyintézési  folyamatokrol 2022.09.30 (kari eljárások).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Tájékoztató kari és pályázati ügyintézési  folyamatokrol 2022.09.30.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Template_geo_mob_Grant_Agreement_FINAL.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Template_geo_mob_Tamogatasi_Szerz_FINAL.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Tóth M.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Utmutato_egyszeri_mobilitas_2024 (202407).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Utmutato_egyszeri_mobilitas_2024.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Visegrad, Visegrad+ and Strategic Grants 2025.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Visegrad_webinar.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Youtube link.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ZÁRADÉKOLÁS.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_2017_ku_hivatali gépjármu használatáról_0328.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_IK_6370_kiserolevel.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_OLVASD_EL.txt
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/_rku_2017_01_8m.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/beszerzés folyamata.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/data-management-plan_he_en.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/egyetemadatok_palyazatohoz_EPTK_21_03_17 (2).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/egyetemadatok_palyazatohoz_EPTK_21_03_17.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/egyetemi adatok pályázatokhoz.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/egyszeri_kiutazasokhoz_kiiras_2024_végleges_2 (202407).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/egyszeri_kiutazasokhoz_kiiras_2024_végleges_2.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01 hó).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/elte_ik_fekvo_hosszu_logo_cmyk_kek (2024_Bizottsag_sablon_dok).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/elte_szmsz_14mell_palyazati.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/feuve_kari vezetés.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/fogadasi_megall_final.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/fontos _ Fwd_ ELTE pályázatok – személyi költségek elszámolása.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/gazdalkodasi_es_letszamadatok_2019_2020 (2).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/gazdalkodasi_es_letszamadatok_2019_2020.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/guidance-note-instructions-for-use-of-AI-tools-by-experts_en.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/helyiséghasznosítási szabályzat_átdolgozott_0328_tiszta.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/jogi monitoring Adóköteles lett a munkavállaló továbbtanulásának támogatása - A 2019-től hatályos adózási.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/jogi monitoring Családtámogatási lehetőségek A-tól Z-ig 2019-ben - családi kisokos 2019.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ka220_ors_palyazati_urlap2301200903.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kfi támogatások előadás Lugmayer Orsolya (RMA).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kfi támogatások előadás Lugmayer Orsolya (UniLion).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kfi támogatások előadás Lugmayer Orsolya (_nemzetkozi penzugyes tanulokor).pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kfi támogatások előadás Lugmayer Orsolya.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kk_2017_....kancellári körlevél_0307.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/konstrukciók_v3.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kritériumrendszer.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kérelem ÁKTH mentességre (Nyomtatványok, meghatalmazások, tudnivalók).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kérelem ÁKTH mentességre (__TUDÁSTÁR).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/kérelem ÁKTH mentességre.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/mellékletek_IK.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/memo - PÁK workshop 3_.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/memo_2022.04.04.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/minősítés.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/mszám zárása_PN5801_2017 (Nyomtatványok, meghatalmazások, tudnivalók).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/mszám zárása_PN5801_2017.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/mszám zárása_PN5802_2017_Folyamatban (Nyomtatványok, meghatalmazások, tudnivalók).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/mszám zárása_PN5802_2017_Folyamatban.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/notes_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/palyazati szabalyzat 9 melleklet 3 csatolmany.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/palyazati szabalyzat 9 melleklet fuggelek_szabalyozas.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/palyazati szabalyzat 9 melleklet fuggelek_szabalyozas_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619_IK.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/projekt alapú bér elszámolás_ELTE IK.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/projekt alapú bér elszámolás_ELTE IK_munka anyag_v0.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/projekt_2024_palyazati_felhivas_honlapra-linkekkel (202407).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/projekt_2024_palyazati_felhivas_honlapra-linkekkel.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/projektmenedzser.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/publikációs támogatásigénylő lap_doktori iskola (UTAZAS).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/publikációs támogatásigénylő lap_doktori iskola (egyéb - eszköz, szolgáltatás, ... - beszerzés).docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/publikációs támogatásigénylő lap_doktori iskola.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/pályázat nyilvántartás_leírás_20260223.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/pályázat nyilvántartás_leírás_zba.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/pályázati folyamat.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/pályázati munkaszám igénylő lap.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rektori utasítás_hatályon kívül helyező_NK_0127.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rku_2017_01 (!!!!pályázati_bérszabályzat).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rku_2017_01 (szabályzat).pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rku_2017_01.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rku_2017_01_1m.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/rku_2017_01_8m.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/személyi adatlap oktatói álláspályázathoz (személyi).doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/személyi adatlap oktatói álláspályázathoz.doc
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/szorzó mod tervezet.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/tervezett program_24_01_19.pptx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/tudományos-szakmai komplexitás meghatározásához objektív kritériumrendszer.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/támogatás továbbutalás_GH-tábla.xlsx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/támogatási szerződés minta és ERC pályázati dokumentumok.msg
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/user-22.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/utazási támogatásigénylő lap_doktori iskola.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/~$2022 (X.24) rektori-kancellári együttes utasítás_függelék_ajánlás.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/~$2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/~$MO_MTU_20231128.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/~$TE Informatikai Kar Pályázat kezelési szabályzat.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Állami támogatással indíthat informatikai fejlesztéseket az ELTE  Világgazdaság.pdf
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Értékelési adatlap_minta.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Összeférhetetlenségi_Mihucz Bernadett.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/Összeférhetetlenségi_SA.docx
+01_PALYAZATOK_ES_PROJEKTEK/Pályázatok/ösztöndíj_Értékelési és bírálati adatlap.doc
+01_PALYAZATOK_ES_PROJEKTEK/Általános/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20220114.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20221107.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 2024.01.22.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről_1mell_iktatorends.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről_2mell_utalvanyoza.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről_3mell_bizonylatki.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/1_megbízási szerz_TESZT.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/2021_08_(VII.30)_Purchasing international tour operator services.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/20230510_Szakmai_megvalósítóknak.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/2023_05_11_13_45_Helyszíni ellenőrzések tapasztalatai.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/20260417_REPI_etterem.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/22_02_28_GH_Iktatas tajekoztato (IKTATAS).docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/22_02_28_GH_Iktatas tajekoztato (RMG_memo).docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/22_02_28_GH_Iktatas tajekoztato.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/27_sz_informacios_fuzet_közösségi adószám (ADÓZÁS).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/27_sz_informacios_fuzet_közösségi adószám.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1) (egyetemi szabályzatok 2).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1) (egyetemi szabályzatok).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222 (3_2023_kancellari_korlevel_mod_mu.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1) (egyetemi szabályzatok).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/6-2021_(XII.20.)_elektr_utalv_foly_2mell_iktat_targylista.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/6-2021_(XII.20.)_elektr_utalvanyozasi_folyamat_2mell_iktatorendszer_targylista.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat (6-2021_SAP workflow).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/8-2019 (II 14) kancellári körlevél PÁK TTK PI feladatok melléklet csatolmánya.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/8-2021 nemzetkozi utazasszervezes folyamatleiras 23_2016_kk_modos (1).docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/8-2026 (XI.04.) kancellári körlevél_2026. évi zárlati munkákról_final.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/98-2020. (IV. 10.) Korm. rendelet vis maior elszámoláshoz.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/AGA_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Ado-Tb-201901.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Adóváltozások_23-24.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Anita_elszámolás_mankó.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/CELEX 31977L0388 HU TXT (__TUDÁSTÁR).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/CELEX 31977L0388 HU TXT.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Dokumentum_matrix-8 (_hazai_NKFIH).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Dokumentum_matrix-8.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Dokumentum_matrix-pénzügy (_hazai_NKFIH).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Dokumentum_matrix-pénzügy.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/ELTE gazdalkodasi es letszamadatok 22_07_19.xls
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/ELTE_IK_Utazás elszámolás kp_190121170836.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Elektronikus Menedzsment_DDK leírás.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Elektronikus Menedzsment_DDK leírás_.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Elszámolási Útmutató_1.1_ 2021.07.26.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Elszámolási Útmutató_2_0_2022_12_08.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/FW  Üzemanyag elszámolás - FONTOS!!!!.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/FW H2020_koronavírussal kapcsolatos korlátozások hatása a projektek elszámolására.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Fw  Saját használatú gépkocsi kiküldetés célú használatának elszámolása.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Fw_ e-590602(75) Általános forgalmi adó.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Fwd Koronavírus miatti korlátozások hatása a H2020 projektek költségeinek elszámolására és a pályázásra.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/H2020 Financials.pptx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Helyszini_ellenorzes_infonap_GYIK_2021.11.04 (1).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Konferencia szervezés ÁFA (__TUDÁSTÁR).docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Konferencia szervezés ÁFA.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/MEMO_20230119_ev_eleji_valtozasok.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/MEMO_20230119_ev_eleji_valtozasok_V2.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/MINTA ÁLLOMÁNYBAVÉT. BIZONYLAT.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/OTKA_pü_pályázó táj_infonap 2022_Lr.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Poszeidon_iktatás.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/SAP ÁFA kódok magyarázattal (__TUDÁSTÁR).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/SAP ÁFA kódok magyarázattal.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Saját használatú gépkocsi kiküldetés célú használatának elszámolása.msg
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/Ténylista oszlopainak tartalma.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/ado2025-utmutato.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/declaration_collective_transfer_salaries_hu.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/digitális dokumentumkezelés_dok típusok.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/elszamolasi_utmutato.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/eper_palyazoi_felhasznaloi_kezikonyv_penzugyi_elszamolas_v14 (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/eper_palyazoi_felhasznaloi_kezikonyv_penzugyi_elszamolas_v14 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/eper_palyazoi_felhasznaloi_kezikonyv_penzugyi_elszamolas_v14.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/könyvelési utalvány rögzítéshez 2024_11_23.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/mandate agreement with natural person.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/mandate agreement with natural person_FINAL.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/megbizas_egyeb.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/megbizas_egyeb_mell.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/megbizas_egyeb_mell_covid.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/megbizas_kutatas (1).doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/megbízási szerz.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/meghatalmazás_elszámolás (levélpapírok).doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/meghatalmazás_elszámolás.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/minta_kozerdeku_HU.docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/munkábajárás elszámolás_gépkocsi (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/munkábajárás elszámolás_gépkocsi.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/munkábajárás elszámolás_tömegközlekedés (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/munkábajárás elszámolás_tömegközlekedés.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/national project references_junior researcher.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/national project references_technician.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/projekt alapú bér elszámolás_ELTE IK.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/projekt alapú bér elszámolás_ELTE IK_munka anyag_v0.doc
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/szb_tábla.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/számviteli bizonylat_üres (formanyomtatványok).docx
+02_PENZUGY_ES_ELSZAMOLAS/Elszámolás/számviteli bizonylat_üres.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01 - Megbízási (keret)szerződés oktatás kitöltött IK.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL (személyi költségek elszámolása).docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK (2021 június_egyetemi szabályzat ter.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_véleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL (személyi költségek elszámolása).docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK (2021 június_egyetemi szabályzat ter.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_véleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL FM.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_IKvéleményezett.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett1.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett2.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2 függelék - ÁKTH-hoz kapcsolódó szabályok.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2-2019 (II.14.) kancellári utasítás_10-2018 és 14_2015 ku ugyrend mód.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2010_Management Control System.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2015_10_(IV.15)_ROO Faculty of Informatics.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2017_01_(III 17.) Call and project procedure.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2017_05_(V. 23.) Accounting policy.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2018_10_(VI.11)_Chancellory's procedure.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2022_05_23_tajekoztato_HE_lump_sum.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2022_05_23_tajekoztato_HE_lump_sum.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2023.04.21_1.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2023.04.21_2.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2023_05_10_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2023_05_10_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/2_felhasz_szerz_TESZT.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/4_EITDigital_OFION.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/AGA_20250401_Szemelyi_koltsegek.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/ASZF_2127_2022.06.30.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Bevétel_előirányzatosítás_2025.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/CELEX 32006L0112 HU TXT.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/COFOG_15_2019. (XII. 7.) PM rendelet (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/COFOG_15_2019. (XII. 7.) PM rendelet (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/COFOG_15_2019. (XII. 7.) PM rendelet.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/ELTE_Collective Labour Agreement.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/ELTE_List of respective legislative acts in the national legal environment_accounting_procurement_personne.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/ELTE_WSH3_szerepjatek_koltsegvetes.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01.22_tervezet).doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Előirányzat módosítás sablon.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Eves koltsegvetesi beszamolo_308746_2022_03_23_08_53.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FKR KIEGÉSZÍTÉS.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (Nyomtatványok, meghatalmazások, t.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (Nyomtatványok, meghatalmazások,_1.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (__NEMZETKÖZI).msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/HE kérdések utólagos megválaszolása_NCPercek V  – Személyi költségek elszámolása 1  - online webinárium 20.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/HE kérdések utólagos megválaszolása_NCPercek V  – Személyi költségek elszámolása 1  - online webinárium_1.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/IK projektalapú bérezés szabályzat terv.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Jegyzetek_HA.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Jegyzetek_HA.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/KSH átlagjövedelem.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/KoltsegvetesTervezes_Sablon.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Koltsegvetes_tervezo_felhasznaloi_kezikonyv_HU.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Könyvelési utalvány sablon 2022 IK_220714085557 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Könyvelési utalvány sablon 2022 IK_220714085557.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Könyvelési utalvány sablon 2022 IK_220801 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Könyvelési utalvány sablon 2022 IK_220801.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Könyvelési utalvány.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/NCPercekIV_penzugy_admin_koltsegek_2022.04.26.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/NKFIH _ Személyi költségek elszámolása a Horizont Európa programban – milyen változások jönnek_.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/NKKP információs nap összefoglaló.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Partner szintű elvárások a koordinátor felé.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/RE_ szept_ 19 - DESCA modell és IP okosítás.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/RE_ szept_ 19 - DESCA modell és IP okosítás2.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Rovat_ERA_2018_01_01 _áhsz.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/Rovat_ERA_2024_01_18.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/TEAMS átirat_EU financials_2024_05_02.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_1_utasitas_elszámolásköteles_bevételek kezelése_v1_FM_zba.doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_1_utasitas_elszámolásköteles_bevételek kezelése_v1_FM_zba2.doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_Collective Labour Agreement.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_ROO_I.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_ROO_III.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_ROO_I_Annex3.C.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_ROO_I_Annex5.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_ELTE_Staff Regulations for civil servants.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/bevétel_kiadás tervezés törvény (Nyomtatványok, meghatalmazások, tudnivalók).docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/bevétel_kiadás tervezés törvény.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01 hó).doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/felhasz_szerz.doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/fontos _ Fwd_ ELTE pályázatok – személyi költségek elszámolása.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/félre kerekítés.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/jogi monitoring SZÁMLA NÉLKÜL ELSZÁMOHATÓAK-E BEVÉTELKÉNT EGY BERUHÁZÁS KÖLTSÉGEI - AZ ALKOTMÁNYBÍRÓSÁG DÖ.msg
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/konkrét példák DDK használatához.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/mellékletek_IK.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/nemzetközi pénzügyekre témák.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/notes_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/rovatkód lista.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/szminta_megbizasi_szerzodes_melleklet_nelkul (formanyomtatványok).doc
+02_PENZUGY_ES_ELSZAMOLAS/Költségvetés/szminta_megbizasi_szerzodes_melleklet_nelkul.doc
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/13_Aron Csatho_Ex-post controls_How to prepare for an audit.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/1_2026_gfi körlevél_az éttermek versenyképességének javítását szolgáló intézkedésekről szóló korm_1.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/1_2026_gfi körlevél_az éttermek versenyképességének javítását szolgáló intézkedésekről szóló kormán.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/1_horizon-cfs-part1_en.pptx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/2023_05_10_Pénzügyi problémák megelőzése.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/20251113_NKFIH.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/A koordinátor feladatai_különös tekintettel az interim riportingra.doc
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/BAK_Timesheet_HorizonEurope_V.2_Daily.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/BAK_Timesheet_HorizonEurope_V.2_Monthly.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/BME !!! Data-EDIH Project Periodic Report  Financial Part pénzügyi egyeztetés II_.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Boldog karácsonyt!.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/EC_Penzugyi_konzultacio__HollosiK_201803201.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/ELTE_EXTRACT FOR CoM_extended version.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/ERASMUS+ KA2 On the Spot Check - A PIs view.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/FW_ 4_2025-ös kancellári körlevél megküldése .msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Guidelines Impact Quality Reporting new KA220 Erasmus+ Projects.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/H2020 & HE_Bevált a lump sum finanszírozás.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/H2020 Pénzügy képzés - Szeptember 14-15..msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/HE personnel_példák (2023.06.02_personnel).xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/HE personnel_példák.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Handbook-on-the-lump-sum-funding-model-2026-final.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/HollosiK_KapliB_HorizontEuropa_penzugyi_szabalyok2021.03.16.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Horizont Európa pénzügyi szabályok és beszámolók- 2021 november 24-25 .msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Jogi-penzugyi_konzultacio_HollosiK_20160204.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/KoWi Webinar AGA 1.0 22052024.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Kutatásbiztonság - együttműködés kínai partnerekkel .msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Munkaszam_penzugyi_felelos_Munkaugynek_20260604.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/NKFIH tréning memo_2020.09.14-15.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/NKFIH tréning_2020.09.14-15.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/NKFIH_Pénzügyi_tréning_14-15_Sep_HUN.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/PERSONNEL-accepted.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/PMA audit november 2026.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Penzugyi_konzultacio__HollosiK_201803201.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Personnel cost_requests_ELTE_remarks.xls
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/Pályázatok szakmai megvalósításának pénzügyi és szakmai alátámasztása.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/TEAMS Átirat_EU financials_2024-04-18.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/TEAMS átirat_EU financials_2024-04-11.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/TéT előadás 2026. 05. 20..pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/_Coordinators Guide_2020_EM.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/__MEMO_nemzetközi pénzügyek_20240606_ig.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/aga_en_20230401.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/aga_en_20240501.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/aga_en_20250401.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/amendment-guide_en (1).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/audit állásfoglalás kérése.msg
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/cfs_en.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/h2020-indicativ audit programme_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/jegyzet_2024.05.16.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/lef_baf_privacy_notice-en.pdf.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/memo_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/minta_kozerdeku_EN.docx
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/national project references_senior researcher.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/programme-guide_horizon_v1.5_en (archiv).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Pénzügyi jelentések/programme-guide_horizon_v1.5_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/2-2025 (I.21.) kancellári körlevél_Hallgatói kifizetések ütemezése_2024-2025-2.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/2_EITDigital_eBIZ.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/3-2023_e-hazautaz_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/3-2023_e-hazautaz_kerelem_eng.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/3-2023_e-munkaba_jaras_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/3-2023_e-munkaba_jaras_kerelem_eng.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/30 nap alatti jogviszony nem belföldi esetén.docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/4-2021 (IX.13) kancellari utasitas szamlazas rendje (egyetemi szabályzatok).docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/4-2021 (IX.13) kancellari utasitas szamlazas rendje.docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/6-2021_(XII.20.)_elektr_utalvanyozasi_folyamat_1mell_folyamatleirasok.zip
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Adatok tám továbbutaláshoz.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/BANKSZÁMLÁK.msg
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Fwd jogi monitoring Módosítható-e a számla Excel vagy Word dokumentummal.msg
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Hallgatoi_kifizetesek_utemezese_21_22_tavasz.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Hallgatói kifizetések ütemezése_2022-2023-1.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Hallgatói kifizetések ütemezése_2022-2023-2.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Jogi monitoring Számlakorrekció és adókiigazítás.msg
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Nyilatkozat számla záradékolás (__TUDÁSTÁR).docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Nyilatkozat számla záradékolás.docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Nyilatkozat_elektronikus számlák-záradékolás (__TUDÁSTÁR).docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/Nyilatkozat_elektronikus számlák-záradékolás.docx
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/RE_ étkezés ÁFA.msg
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/announcement_salary_transfer_bejelentes_munkaber_utalashoz.doc
+02_PENZUGY_ES_ELSZAMOLAS/Számlák/támogatás továbbutalás_GH-tábla.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/1.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/10.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/11.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/12.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/2.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/2020_08_(XI.20.)_Order of commitments.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/2023.04.21_0.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/2024-Erasmus+Programme-Guide_EN.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/3.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/4.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/5.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/6.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/7.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/8.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/9.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Applied social contribution rates_NAV.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/BAK_personnel_cost_tool_HEU_V.2.2_annual.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/BAK_personnel_cost_tool_HEU_V.2.2_periodic.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/BAK_personnel_cost_tool_examples_V.2.2_annual.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/BAK_personnel_cost_tool_examples_V.2.2_periodic.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Critical technology areas.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/DEP management presentation.pptx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/DESCA.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/DRONE_Effective GDrive Management.msg
+02_PENZUGY_ES_ELSZAMOLAS/Általános/EECARO Factsheet_September 2024.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/EECARO_Membership_Application Form_2025.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/ELTE ÁFA nyilatkozat (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/ELTE ÁFA nyilatkozat (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/ELTE ÁFA nyilatkozat.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/EU country codes.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Fw_ Research Security - EECARO_ who we are and what we do for the Hungarian research community.msg
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Fw_ kutatásbiztonsági útmutató EU-n kívüli utazásokhoz .msg
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Fwd_ Pályázati szabályzat személyi kifizetésekre vonatkozó melléklete változásáról - észrevételezési lehetősé.msg
+02_PENZUGY_ES_ELSZAMOLAS/Általános/LOI ON GRANT BUDGETING AND OR TASK REALLOCATION_v0.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK_1.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK_z.doc
+02_PENZUGY_ES_ELSZAMOLAS/Általános/RM-Roadmap+Catalogue+-Updated+Version.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/SPECTRO-Kick-off presentation (_nemzetkozi penzugyes tanulokor).pptx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/SPECTRO-Kick-off presentation.pptx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Tpl_Detailed Budget Table (HE Lump Sum)_minta.xlsm
+02_PENZUGY_ES_ELSZAMOLAS/Általános/Témák_2026.docx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/_OLVASD_EL.txt
+02_PENZUGY_ES_ELSZAMOLAS/Általános/_VAT statement.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/contracts and national project remuneration references.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/declaration_collective_transfer_salaries_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/eu-recommendations-on-tackling-foreign-interference-in-research-and-innovation-implications-for-european-rese.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/instruction_fiche_en2020.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/kfi támogatások előadás Lugmayer Orsolya.pptx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/legent_indiv_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/legent_privcomp_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/legent_public_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/national project reference_professional lead.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/personnel calculation methods.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/repiadó segédlet.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/travel planner_C_2024_5405.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/travel planner_C_2024_5405_hafuggv.xlsx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/unit-cost-decision-travel_en.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/unit-cost-decision-travel_en_2023.pdf
+02_PENZUGY_ES_ELSZAMOLAS/Általános/~$A_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+02_PENZUGY_ES_ELSZAMOLAS/Általános/üzemi étkezés-vendéglátás ÁFA.pdf
+03_HR_ES_SZEMELYI/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Munkaügy/4_Munkaügyi kérdések_2024.06.12.pptx
+03_HR_ES_SZEMELYI/Munkaügy/Alap Szabadságok 2021.12.01_rögzítés_2021.12.17..xlsx
+03_HR_ES_SZEMELYI/Munkaügy/ELTE_PAK_Info_sheet_FTE_2021.pdf
+03_HR_ES_SZEMELYI/Munkaügy/FW jogi monitoring Pótolható-e utólag a ki nem vett szabadnap - Alkotmánybírósági döntés felhalmozódott szabadságokra.msg
+03_HR_ES_SZEMELYI/Munkaügy/Jogi monitoring Hitek és tévhitek a fizetés nélküli szabadságról.msg
+03_HR_ES_SZEMELYI/Munkaügy/Jogi monitoring Részmunkaidős foglalkoztatás ezek a szabályok - Adózóna.hu.msg
+03_HR_ES_SZEMELYI/Munkaügy/Jogi monitoring ki nem vett szabadságok.msg
+03_HR_ES_SZEMELYI/Munkaügy/MEMO_20231005_Változások_munkaügy_ELME.docx
+03_HR_ES_SZEMELYI/Munkaügy/MP_MINY_Memo.docx
+03_HR_ES_SZEMELYI/Munkaügy/MUNKAIDO_NAPTAR_2024_officina_hu.pdf
+03_HR_ES_SZEMELYI/Munkaügy/Munkaido_naptar_2027.pdf
+03_HR_ES_SZEMELYI/Munkaügy/Munkaszam_penzugyi_felelos_Munkaugynek_20260604.xlsx
+03_HR_ES_SZEMELYI/Munkaügy/Szabadságok 2022.05.04..XLSX
+03_HR_ES_SZEMELYI/Munkaügy/Szabadságok 2022.07..xlsx
+03_HR_ES_SZEMELYI/Munkaügy/Szabi 2022.03.02.XLSX
+03_HR_ES_SZEMELYI/Munkaügy/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra (19_2019 kancellári utasítás).pdf
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra.pdf
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).docx
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).pdf
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra_véleményezéssel_IK.docx
+03_HR_ES_SZEMELYI/Munkaügy/folyamatábra_véleményezéssel_IK.pdf
+03_HR_ES_SZEMELYI/Munkaügy/jogi monitoring December végéig ki kell adni az idei szabadságokat! - De hogyan vihető át mégis a szabadság a követke.msg
+03_HR_ES_SZEMELYI/Munkaügy/jogi monitoring Hogyan bizonyítsuk a ledolgozott éveket - Módosultak a munkaügyi iratok megőrzésére vonatkozó szabály.msg
+03_HR_ES_SZEMELYI/Munkaügy/jogi monitoring MUNKA ÉS MAGÁNÉLET ÖSSZHANGJÁT SZOLGÁLÓ UNIÓS INTÉZKEDÉSEK - AZ EP TÁMOGATTA AZ APASÁGI ÉS AZ ÁT NEM.msg
+03_HR_ES_SZEMELYI/Munkaügy/jogi monitoring Munkavégzés munkaidőn túl - Amit a rendkívüli munkaidőről és a túlmunkáról tudni érdemes!.msg
+03_HR_ES_SZEMELYI/Munkaügy/jogi monitoring Pótolható-e utólag a ki nem vett szabadnap - Alkotmánybírósági döntés felhalmozódott szabadságokra vo.msg
+03_HR_ES_SZEMELYI/Munkaügy/munkaugyi_naptar_2023.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/!!!!!!!!!!_hallg_msz_ellenorzes.docx
+03_HR_ES_SZEMELYI/Személyi iratok/!!!!_HowToWriteAMiny_segédlet projektben résztvevőknek.txt
+03_HR_ES_SZEMELYI/Személyi iratok/01 - Megbízási (keret)szerződés oktatás kitöltött IK.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL (személyi költségek elszámolása).docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK (2021 június_egyetemi szabályzat terveze.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_véleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_zba.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL (személyi költségek elszámolása).docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK (2021 június_egyetemi szabályzat terveze.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_véleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_zba.docx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL (2021 június_egyetemi szabályzat tervezet.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL FM.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_IKvéleményezett.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett1.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett2.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/04_Maganszemelyek_kulfoldr_l_szarmazo_jovedelmenek_ado__es_jarulekkotelezettsege_20190723_DDK220038.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/091958_Kalkulációs lap_180421123657.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat (Nyomtatványok, meg_1.docx
+03_HR_ES_SZEMELYI/Személyi iratok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat (Nyomtatványok, megha.docx
+03_HR_ES_SZEMELYI/Személyi iratok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat.docx
+03_HR_ES_SZEMELYI/Személyi iratok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl (2022.01.22_tervezet).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl_v0.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/13_2020_kancellari_korlevel_szemelyi_okiratok_szerzodesek_elektronikusan.docx
+03_HR_ES_SZEMELYI/Személyi iratok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Személyi iratok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban.doc
+03_HR_ES_SZEMELYI/Személyi iratok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Személyi iratok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK.doc
+03_HR_ES_SZEMELYI/Személyi iratok/1_Abdin_megbízás EIT.DOC
+03_HR_ES_SZEMELYI/Személyi iratok/1_QNL ösztöndíjkiírás_2020-2021_2.doc
+03_HR_ES_SZEMELYI/Személyi iratok/2-2025 (I.21.) kancellári körlevél_Hallgatói kifizetések ütemezése_2024-2025-2.doc
+03_HR_ES_SZEMELYI/Személyi iratok/2020_ANY_Adoeloleg_nyilatkozat_koltsegekrol_2020_01_03_(002) (2_felhasználási).docx
+03_HR_ES_SZEMELYI/Személyi iratok/2020_ANY_Adoeloleg_nyilatkozat_koltsegekrol_2020_01_03_(002).docx
+03_HR_ES_SZEMELYI/Személyi iratok/2022  évi szabadságok - március.msg
+03_HR_ES_SZEMELYI/Személyi iratok/2023  évi XC  törvény 2025 06 02 kiküldenő.pptx
+03_HR_ES_SZEMELYI/Személyi iratok/2023.0613_Megbízott nyilatkozatának kiegészítése (nyugdíjas_ 25 év alatti_ 4 gyermekes anya).msg
+03_HR_ES_SZEMELYI/Személyi iratok/2023_05_09_Horizontális kötelezettségek a nyilatkozattételen túl.msg
+03_HR_ES_SZEMELYI/Személyi iratok/2023_05_10_10_45_Szakmai megvalósítóknak - adminisztrációról.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/2023_timesheet_EIT.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/2024_timesheet_EIT.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/2024_timesheet_template_DigitalEDIH.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/2025_job description template.doc
+03_HR_ES_SZEMELYI/Személyi iratok/2025_timesheet_EIT.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/2025_timesheet_template_DigitalEDIH.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/240325 IH Nyilatkozat a KD műszaki-szakmai ellenőrzéséről.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/2_QNL_adatlap.doc
+03_HR_ES_SZEMELYI/Személyi iratok/2_megbizott_nyilatkozata_mbszerz_2021_EN.docx
+03_HR_ES_SZEMELYI/Személyi iratok/3 Tartózkodási engedélyek_összefoglaló_FZS.pptx
+03_HR_ES_SZEMELYI/Személyi iratok/3._fuzet___A_szemelyi_jovedelemado_torveny_hatalya_ala_tartozo_egyeni_vallalkozok_jovedelmenek_meghatarozasara.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/30 nap alatti jogviszony nem belföldi esetén.docx
+03_HR_ES_SZEMELYI/Személyi iratok/30 napnál nem hosszabb____.msg
+03_HR_ES_SZEMELYI/Személyi iratok/39_2010. (II. 26.) Korm. rendelet (2019).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/39_2010. (II. 26.) Korm. rendelet.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/3_Buntetlensegi_no_criminal_record_decl_Abdin.docx
+03_HR_ES_SZEMELYI/Személyi iratok/3_QNL_Értékelési adatlap.docx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tab_1.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tab_2.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell kifiz (_.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell kifiz (m.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi jell kifiz.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (_2025_ERC).docx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (munka).docx
+03_HR_ES_SZEMELYI/Személyi iratok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn.docx
+03_HR_ES_SZEMELYI/Személyi iratok/4_2021_ANY_koltsegekrol.docx
+03_HR_ES_SZEMELYI/Személyi iratok/4_Adóelőleg_nyilatkozat2020.docx
+03_HR_ES_SZEMELYI/Személyi iratok/4_QNL_Jegyzőköny.doc
+03_HR_ES_SZEMELYI/Személyi iratok/5_20240612_osszefoglalo_dokt_msz.docx
+03_HR_ES_SZEMELYI/Személyi iratok/5_QNL_Dékáni határozat.docx
+03_HR_ES_SZEMELYI/Személyi iratok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi (6_2019 rektori_kancellári u.doc
+03_HR_ES_SZEMELYI/Személyi iratok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi.doc
+03_HR_ES_SZEMELYI/Személyi iratok/6_QNL_Öszt szerz_minta.doc
+03_HR_ES_SZEMELYI/Személyi iratok/6_QNL_Öszt szerz_minta_jav_VÁ.doc
+03_HR_ES_SZEMELYI/Személyi iratok/94_A_rehabilitacios_hozzajarulas_20210127.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/A1 Form.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/AGA_20250401_Szemelyi_koltsegek.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Adatvédelmi tájékoztató  Ösztöndíj Programhoz kapcsolódó adatkezelésekről.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Ado-Tb_2021.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Akadálymentes nyilatkozat-elte-scan (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Akadálymentes nyilatkozat-elte-scan.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Ambrus Kaposi - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Anita_notes.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Anyagszámok használata megrendelés és eszközfoglalások esetében_20180111....xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Application - residence permit procedure .msg
+03_HR_ES_SZEMELYI/Személyi iratok/Attila Lajos Kovács, AL Kovács - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Bencsik Gergely (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Bencsik Gergely (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Burcsi Péter (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Burcsi Péter (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Bálint Molnár, Associate Professor (Dr. habil), - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/CELFELADAT-keretszerződés.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Contact_points_pd_A1.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/DAP-UGYFELKAPU+.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Declaration on the EU digital covid certificate_220211084908.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Dr. Zoltán Istenes  - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/EKHO NYILATKOZAT 2020 (2_felhasználási).docx
+03_HR_ES_SZEMELYI/Személyi iratok/EKHO NYILATKOZAT 2020.docx
+03_HR_ES_SZEMELYI/Személyi iratok/ELTE IK_technikai TAJ szám.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/ELTE ÁFA nyilatkozat (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ELTE ÁFA nyilatkozat (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ELTE ÁFA nyilatkozat.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ELTE_Esélyegyenlőségi Terv_aláíratlan.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/EN  szerződés aláiratás kísérő levél.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01.22_tervezet).doc
+03_HR_ES_SZEMELYI/Személyi iratok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (tervezet anyagai).doc
+03_HR_ES_SZEMELYI/Személyi iratok/Elektronikus iratkezelés_2021.09.28.docx
+03_HR_ES_SZEMELYI/Személyi iratok/FKR KIEGÉSZÍTÉS.docx
+03_HR_ES_SZEMELYI/Személyi iratok/FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/FKR_05 Rendszeres tobblet_teljesitesig_sablon_projekt.docx
+03_HR_ES_SZEMELYI/Személyi iratok/FW  home office munkavégzés.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_  angol nyelvű mbszhez nyilatkozat.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ 30 nap alatt tartózkodó külföldiek.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ 4_2025-ös kancellári körlevél megküldése .msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ HR Hírlevél (2023_05_11_) (SZEMÉLYI segédletek).msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ HR Hírlevél (2023_05_11_).msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ Hallgatói és doktorandusz munkaszerződésekhez tájékoztató (SZEMÉLYI segédletek).msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ Hallgatói és doktorandusz munkaszerződésekhez tájékoztató.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ Naptun kód igénylés folyamata.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ e-417646(42) Személyi jövedelemadó.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ külsős diploma témavezetők - SÜRGŐS.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (Nyomtatványok, meghatalmazások, tud_1.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (Nyomtatványok, meghatalmazások, tudni.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (__NEMZETKÖZI).msg
+03_HR_ES_SZEMELYI/Személyi iratok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése.msg
+03_HR_ES_SZEMELYI/Személyi iratok/FYI Munkáltatói igazolások AUTOMATIKUSAN.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Faragó Kinga Bettina (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Faragó Kinga Bettina (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Felvételi javaslati lap_új belépő (személyi).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Felvételi javaslati lap_új belépő.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Follow-up EC válaszok alapján.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Fwd_ Pályázati szabályzat személyi kifizetésekre vonatkozó melléklete változásáról - észrevételezési lehetőség.msg
+03_HR_ES_SZEMELYI/Személyi iratok/GIRO-k kérése Pályázati anyagokhoz.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Gergely Bencsik  - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Giro_kérés_kozalkalmazott_sablon.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Gulyás László (Mesterséges Intelligencia, Ágens-alapú szimuláció) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Gulyás László (Mesterséges Intelligencia, Ágens-alapú szimuláció) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Gulyás Máté Benedek_ösztöndíj megszüntető_2019_tavasz.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Gyarmati Máté (Kriptográfia) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Gyarmati Máté (Kriptográfia) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Gyarmati Máté - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/H2020_Kutatói bér kérdése_20150903_final.pptx
+03_HR_ES_SZEMELYI/Személyi iratok/HE kérdések utólagos megválaszolása_NCPercek V  – Személyi költségek elszámolása 1  - online webinárium 2022 0.msg
+03_HR_ES_SZEMELYI/Személyi iratok/HE kérdések utólagos megválaszolása_NCPercek V  – Személyi költségek elszámolása 1  - online webinárium 2022_1.msg
+03_HR_ES_SZEMELYI/Személyi iratok/HR Hírlevél (2023.05.11.).msg
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatoi_kifizetesek_utemezese_21_22_tavasz.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatói kifizetések ütemezése_2022-2023-1.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatói kifizetések ütemezése_2022-2023-2.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatói szerződés angolul_200213093138.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatói törzsszám_2021.10.07.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Hallgatói_doktorandusz szerződések.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Hegyi Barbara (közgazdaságtudomány, regionális tudomány) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Hegyi Barbara (közgazdaságtudomány, regionális tudomány) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Hegyi Barbara - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Helyszini_ellenorzes_infonap_segedlet_2021.11.04.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Horváth Zoltán (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Horváth Zoltán (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/IIG azonosító igénylése.msg
+03_HR_ES_SZEMELYI/Személyi iratok/IK Szervezeti kódok_210323150715.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/IK projektalapú bérezés szabályzat terv.docx
+03_HR_ES_SZEMELYI/Személyi iratok/IK_2487_Tabi_Zsolt_öszt_megszüntető_PN58.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Information about the A1 form.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Information_3rd country working days.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Istenes Zoltán (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Istenes Zoltán (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/JOB DESCRIPTION ACKNOWLEDGEMENT FORM.doc
+03_HR_ES_SZEMELYI/Személyi iratok/KATÁS nyilatkozat 2021.docx
+03_HR_ES_SZEMELYI/Személyi iratok/KapliBI_NCPercekVI_szemelyi_koltsegek2_2022.05.16.PDF
+03_HR_ES_SZEMELYI/Személyi iratok/Kaposi Ambrus (Típuselmélet) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kaposi Ambrus (Típuselmélet) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kinga Bettina Faragó -  Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Koch-Gömöri R_ösztöndíj megszüntető_20200713.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kovács Attila (Számelmélet, Szoftverminőség) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kovács Attila (Számelmélet, Szoftverminőség) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kozsik Tamás (Formális módszerek) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kozsik Tamás (Formális módszerek) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kutas Péter (matematika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Kutas Péter (matematika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Könyvelési utalvány.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Külföldi-állampolgárok-munkavállalása-Magyarországon (SZEMÉLYI segédletek).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Külföldi-állampolgárok-munkavállalása-Magyarországon.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Laki Sándor (informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Laki Sándor (informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Laszlo Gulyas - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Ligeti Peter  - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Ligeti Péter (Matematika és számítástudományok) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Ligeti Péter (Matematika és számítástudományok) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/MI EDIH ELTE projekt eljarasrend_vzs_zba.docx
+03_HR_ES_SZEMELYI/Személyi iratok/MINTA_IK_1_felv.jav.lap.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Megbízott nyilatkozatának kiegészítése (nyugdíjas_ 25 év alatti_ 4 gyermekes anya).msg
+03_HR_ES_SZEMELYI/Személyi iratok/Megbízási szerződés megszüntetése közös megegyezéssel.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Mintatáblázat pályázati Girok kéréséhez.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Molnár Bálint (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Molnár Bálint (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Munkaido-naptar2025.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Márta Turcsányi-Szabó - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi (19_2019 kancellári utasítás).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/NAV_tajekoztatas_az_online_adoeloleg_nyilatkozatokrol_2021.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/NC percek - 2022.05.03.docx
+03_HR_ES_SZEMELYI/Személyi iratok/NCPercekV_szemelyi_koltsegek_2022.05.03.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/NEV_IK_hosting_agreement.docx
+03_HR_ES_SZEMELYI/Személyi iratok/NEV_IK_mobility_agreement_bilingual_ELTE.docx
+03_HR_ES_SZEMELYI/Személyi iratok/NKFIH _ Személyi költségek elszámolása a Horizont Európa programban – milyen változások jönnek_.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Neptun adatlap.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Nev_IK_engedely_mbajaras.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat SZJA TBJ-202405-final (004).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38 (formanyomtatványok).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat számla záradékolás (__TUDÁSTÁR).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat számla záradékolás.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat_Uniós digitális COVID igazolvány_220211085110.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat_casco_2022.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat_elektronikus számlák-záradékolás (__TUDÁSTÁR).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat_elektronikus számlák-záradékolás.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Nyilatkozat_munkakori_leiras_kieghez.docx
+03_HR_ES_SZEMELYI/Személyi iratok/NÉV_adatbekérő_hallgatói.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Bencsik Gergely.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Burcsi Péter.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Gulyás László.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Horváth Zoltán.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Istenes Zoltán.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Kaposi Ambrus.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Kovács Attila.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Kozsik Tamás.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Kutas Péter.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Laki Sándor.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Ligeti Péter.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Molnár Bálint.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Turcsányi-Szabó Márta.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/ODT_Tóth Melinda.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Oktatási megbízási mell.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Oktatási megbízási mell_covid.docx
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (10.18_végleges_javaslat).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (2022.10.hó).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK.doc
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK__1.doc
+03_HR_ES_SZEMELYI/Személyi iratok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkzs_ME_módBK_zb.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Péter Burcsi - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Péter Kutas - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/RE  PÁCs memo 01 26 .msg
+03_HR_ES_SZEMELYI/Személyi iratok/RE  ügyfélkapus aláírás  tájékozató GYÖNGYI .msg
+03_HR_ES_SZEMELYI/Személyi iratok/Somfai Ellák (fizika és informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Somfai Ellák (fizika és informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Somfai Ellák - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Szabadságok 2022.02.16.XLSX
+03_HR_ES_SZEMELYI/Személyi iratok/Szemelyi juttatas_HR terv MINTA (19_2019 kancellári utasítás).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Szemelyi juttatas_HR terv MINTA.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Szemelyi juttatas_HR terv MINTA_IK (19_2019 kancellári utasítás).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Szemelyi juttatas_HR terv MINTA_IK.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Szervezetkód szerinti szétbontás_2025.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Szerződések aláírása elektronikusan 20200901.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Szerződésindító (személyi).docx
+03_HR_ES_SZEMELYI/Személyi iratok/Szerződésindító.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Szerződéskötéshez.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Szűcs Ádám István (Informatika-matematika, orvosi képfeldolgozás) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Szűcs Ádám István (Informatika-matematika, orvosi képfeldolgozás) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Sándor Laki - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/TA_2_Pályázati adatlap_kétnyelvű.docx
+03_HR_ES_SZEMELYI/Személyi iratok/TIG_felhaszn_minta.docx
+03_HR_ES_SZEMELYI/Személyi iratok/TKP_ egyedi szandeknyilatkozat és befogadó_GVH wsh_DEDIH kerekasztal_BCME és ELTE IK_VÉGL_ALÁÍRÁSRA.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Tamás Kozsik  - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Tb-kezikonyv_20_07 (SZEMÉLYI segédletek).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Tb-kezikonyv_20_07.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Technikai TAJ szám igénylés_hallgatói szerződések + hallgatói nyilvántartás töltése.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Template_geo mob tám szerz_.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Template_geo_mob_Grant_Agreement_FINAL.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Template_geo_mob_Tamogatasi_Szerz_FINAL.doc
+03_HR_ES_SZEMELYI/Személyi iratok/ToDo list.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Többletfeladat elrendelése keret IK.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/TÁJÉKOZTATÓ_hallgatói jogviszony változása_v0 (4_ösztöndíj).doc
+03_HR_ES_SZEMELYI/Személyi iratok/TÁJÉKOZTATÓ_hallgatói jogviszony változása_v0.doc
+03_HR_ES_SZEMELYI/Személyi iratok/Tájékoztató kiküldése_DDK_külön típus_TIG mbsz és többlet.msg
+03_HR_ES_SZEMELYI/Személyi iratok/Tóth Melinda (Informatika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Tóth Melinda (Informatika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Tóth Melinda Erzsébet - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Viktoria I. Villanyi - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Villányi Viktória Ildikó (Matematika) (MTMT) statisztika.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Villányi Viktória Ildikó (Matematika) (MTMT).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Változás_MEGBÍZÁSI szerződés_TIG.msg
+03_HR_ES_SZEMELYI/Személyi iratok/X_rendsz_tobb_megszuntetese.docx
+03_HR_ES_SZEMELYI/Személyi iratok/Zoltán Horváth - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/_01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/_02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+03_HR_ES_SZEMELYI/Személyi iratok/_ELTE_ROO_III.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/_Hallgatói_doktorandusz szerződések.msg
+03_HR_ES_SZEMELYI/Személyi iratok/_Megbízott nyilatkozatának kiegészítése (nyugdíjas_ 25 év alatti_ 4 gyermekes anya).msg
+03_HR_ES_SZEMELYI/Személyi iratok/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Személyi iratok/_Változás_MEGBÍZÁSI szerződés_TIG.msg
+03_HR_ES_SZEMELYI/Személyi iratok/__Kiegésztő információk félév indításához.msg
+03_HR_ES_SZEMELYI/Személyi iratok/___2026-os kanc körlevél ösztöníj (SZEMÉLYI segédletek).msg
+03_HR_ES_SZEMELYI/Személyi iratok/___2026-os kanc körlevél ösztöníj.msg
+03_HR_ES_SZEMELYI/Személyi iratok/___Oktatói bértábla +30%+2024+2025.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/___Szervezetkód szerinti szétbontás_2025.docx
+03_HR_ES_SZEMELYI/Személyi iratok/__szerződések_adók.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/_hallg_msz_ellenorzes.docx
+03_HR_ES_SZEMELYI/Személyi iratok/adatbekero-personnel data sheet megb-felh. szerz-hez (2_felhasználási).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/adatbekero-personnel data sheet megb-felh. szerz-hez.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/adatbekérő_personnel data_HALLGATÓI.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/adatok.ods
+03_HR_ES_SZEMELYI/Személyi iratok/adattábla.csv
+03_HR_ES_SZEMELYI/Személyi iratok/adattábla.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/adóváltozások 2019.docx
+03_HR_ES_SZEMELYI/Személyi iratok/announcement_salary_transfer_bejelentes_munkaber_utalashoz.doc
+03_HR_ES_SZEMELYI/Személyi iratok/bérjegyzékek záradékolás.docx
+03_HR_ES_SZEMELYI/Személyi iratok/büntetlenségi nyilatkozat megbízási EN.docx
+03_HR_ES_SZEMELYI/Személyi iratok/confidentiality_statement_public_employee_titoktartasi_kozalk.doc
+03_HR_ES_SZEMELYI/Személyi iratok/data_protection_adatvedelmi_tajekoztatas.doc
+03_HR_ES_SZEMELYI/Személyi iratok/e-papir hitelesítes_alairasokkal kapcs.inf_e-papir hitelesites-kiegeszites.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/e-papir hitelesítes_angol, magyar.docx
+03_HR_ES_SZEMELYI/Személyi iratok/egyszeri többlet folyamat 2026.02.12-tol.docx
+03_HR_ES_SZEMELYI/Személyi iratok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01 hó).doc
+03_HR_ES_SZEMELYI/Személyi iratok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+03_HR_ES_SZEMELYI/Személyi iratok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.docx
+03_HR_ES_SZEMELYI/Személyi iratok/engedélykérelem munkábajárás (személyi).doc
+03_HR_ES_SZEMELYI/Személyi iratok/engedélykérelem munkábajárás.doc
+03_HR_ES_SZEMELYI/Személyi iratok/felhasznaloi azonosito igenylo (SZEMÉLYI segédletek).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/felhasznaloi azonosito igenylo.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/felhasználói 1. sz. melléklet minta.docx
+03_HR_ES_SZEMELYI/Személyi iratok/felhasználói módosítás.doc
+03_HR_ES_SZEMELYI/Személyi iratok/fnyomt_en_03_no_criminal_record_buntetlensegi_nyilatkozat.docx
+03_HR_ES_SZEMELYI/Személyi iratok/fnyomt_en_14_appointment_fix_term_kinevezes_hatarozott.doc
+03_HR_ES_SZEMELYI/Személyi iratok/fogadasi_megall_final.docx
+03_HR_ES_SZEMELYI/Személyi iratok/fontos _ Fwd_ ELTE pályázatok – személyi költségek elszámolása.msg
+03_HR_ES_SZEMELYI/Személyi iratok/gfo17_07_struktura (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/gfo17_07_struktura (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+03_HR_ES_SZEMELYI/Személyi iratok/gfo17_07_struktura.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/hallgatói-dokt. szerz. minta_2020.06.07.doc
+03_HR_ES_SZEMELYI/Személyi iratok/hogy írjunk egy külföldinek - mintalevél .msg
+03_HR_ES_SZEMELYI/Személyi iratok/home office munkavégzés.msg
+03_HR_ES_SZEMELYI/Személyi iratok/hozzájáruló nyilatkozat_2019 (2_felhasználási).docx
+03_HR_ES_SZEMELYI/Személyi iratok/hozzájáruló nyilatkozat_2019 (3_hallgatói).docx
+03_HR_ES_SZEMELYI/Személyi iratok/hozzájáruló nyilatkozat_2019 (6_célfel-többletfel).docx
+03_HR_ES_SZEMELYI/Személyi iratok/hozzájáruló nyilatkozat_2019.docx
+03_HR_ES_SZEMELYI/Személyi iratok/hvg_tb.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/infó.msg
+03_HR_ES_SZEMELYI/Személyi iratok/jogi monitoring  Kiküldetésnek tekinthető-e a külföldi ügyvezető és munkavállaló alkalmazása.msg
+03_HR_ES_SZEMELYI/Személyi iratok/jogi monitoring Adóköteles lett a munkavállaló továbbtanulásának támogatása - A 2019-től hatályos adózási szab.msg
+03_HR_ES_SZEMELYI/Személyi iratok/jogi monitoring KÖTELEZHETŐ-E A MUNKÁLTATÓ A MUNKAVÁLLALÓ NAPI MUNKAIDEJÉNEK MÉRÉSÉRE - AZ EURÓPAI BÍRÓSÁG ÍTÉ.msg
+03_HR_ES_SZEMELYI/Személyi iratok/jogi monitoring MUNKAVÉGZÉS KORLÁTOKKAL - A MUNKAVÁLLALÓ SZEMÉLYISÉGI JOGAINAK KORLÁTOZÁSA AZ ÚJ MT. ALAPJÁN.msg
+03_HR_ES_SZEMELYI/Személyi iratok/jogi monitoring Mi változik 2020-ban a munka világában.msg
+03_HR_ES_SZEMELYI/Személyi iratok/kutatasi terv (uniós állampolgár felvétele).docx
+03_HR_ES_SZEMELYI/Személyi iratok/kutatasi terv.docx
+03_HR_ES_SZEMELYI/Személyi iratok/képzési óradíjak 2020.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/mandate agreement with natural person.doc
+03_HR_ES_SZEMELYI/Személyi iratok/mandate agreement with natural person_FINAL.doc
+03_HR_ES_SZEMELYI/Személyi iratok/megall otth mvegzes.docx
+03_HR_ES_SZEMELYI/Személyi iratok/megbizas_egyeb.doc
+03_HR_ES_SZEMELYI/Személyi iratok/megbizas_egyeb_mell.doc
+03_HR_ES_SZEMELYI/Személyi iratok/megbizas_egyeb_mell_covid.doc
+03_HR_ES_SZEMELYI/Személyi iratok/megbizas_kutatas (1).doc
+03_HR_ES_SZEMELYI/Személyi iratok/megbizas_mód.doc
+03_HR_ES_SZEMELYI/Személyi iratok/megbizott_nyilatkozata_mbszerz_2021 (2_felhasználási).docx
+03_HR_ES_SZEMELYI/Személyi iratok/megbizott_nyilatkozata_mbszerz_2021.docx
+03_HR_ES_SZEMELYI/Személyi iratok/megbizott_nyilatkozata_mbszerz_2021_EN (1).docx
+03_HR_ES_SZEMELYI/Személyi iratok/megbizott_nyilatkozata_mbszerz_2021_EN.docx
+03_HR_ES_SZEMELYI/Személyi iratok/megbízási szerződés esetén.msg
+03_HR_ES_SZEMELYI/Személyi iratok/megállapodás otthoni munkavégzésről.docx
+03_HR_ES_SZEMELYI/Személyi iratok/mellékletek_IK.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/minta_felhasz_szerzoi_nyil.doc
+03_HR_ES_SZEMELYI/Személyi iratok/minta_kozerdeku_EN.docx
+03_HR_ES_SZEMELYI/Személyi iratok/minta_kozerdeku_HU.docx
+03_HR_ES_SZEMELYI/Személyi iratok/minta_megbizas_bunt_nyil (2_felhasználási).docx
+03_HR_ES_SZEMELYI/Személyi iratok/minta_megbizas_bunt_nyil.docx
+03_HR_ES_SZEMELYI/Személyi iratok/munkaügy_megosztás.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/national project references_junior researcher.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/new_starter_declaration_form_belepesi_nyilatkozat.docx
+03_HR_ES_SZEMELYI/Személyi iratok/nyilatkozat_gyermek_utan_potszab_170710143507.doc
+03_HR_ES_SZEMELYI/Személyi iratok/oktatoi szintek.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/oktatói szintek.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/oltás igazolás.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619.docx
+03_HR_ES_SZEMELYI/Személyi iratok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619_IK.docx
+03_HR_ES_SZEMELYI/Személyi iratok/personal data sheet (5_külföldi belépés).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/personal data sheet (uniós állampolgár felvétele).xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/personal data sheet.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/personal_registration_sheet_szemelyi_nyilvantarto_lap.doc
+03_HR_ES_SZEMELYI/Személyi iratok/projekt eljárásrend_v2.docx
+03_HR_ES_SZEMELYI/Személyi iratok/referral_form_medical_assessment_orvosi_beutalo.doc
+03_HR_ES_SZEMELYI/Személyi iratok/referral_form_medical_assessment_orvosi_beutaloIK.doc
+03_HR_ES_SZEMELYI/Személyi iratok/segédlet körlevél készítéséhez.docx
+03_HR_ES_SZEMELYI/Személyi iratok/személyi adatlap oktatói álláspályázathoz (személyi).doc
+03_HR_ES_SZEMELYI/Személyi iratok/személyi adatlap oktatói álláspályázathoz.doc
+03_HR_ES_SZEMELYI/Személyi iratok/személyi itiner új belépőknek (0_belépés-kilépés).docx
+03_HR_ES_SZEMELYI/Személyi iratok/személyi itiner új belépőknek.docx
+03_HR_ES_SZEMELYI/Személyi iratok/szerződés aláírása_HU.msg
+03_HR_ES_SZEMELYI/Személyi iratok/szminta_felhasz_szerzoi (2).doc
+03_HR_ES_SZEMELYI/Személyi iratok/szminta_felhasz_szerzoi_EN (1).doc
+03_HR_ES_SZEMELYI/Személyi iratok/teljesites_Abdin.doc
+03_HR_ES_SZEMELYI/Személyi iratok/tervezhető bérkeretek ELTE szabályzás.xlsx
+03_HR_ES_SZEMELYI/Személyi iratok/Ádám István Szűcs - Google Tudós.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Értékelési adatlap_minta.docx
+03_HR_ES_SZEMELYI/Személyi iratok/ÖsztöndíjSzerződs_megszünséeFodorÁdám.doc
+03_HR_ES_SZEMELYI/Személyi iratok/ÜGYFÉLKAPU regisztráció kétnyelvű.docx
+03_HR_ES_SZEMELYI/Személyi iratok/ÜGYFÉLKAPU regisztráció kétnyelvű.pdf
+03_HR_ES_SZEMELYI/Személyi iratok/Ügyfélkapu_EN.msg
+03_HR_ES_SZEMELYI/Személyi iratok/öszt kifiz_2021-2022_2.msg
+03_HR_ES_SZEMELYI/Személyi iratok/öszt kifiz_2022-2023_1.msg
+03_HR_ES_SZEMELYI/Személyi iratok/ösztöndíj szerződés módosítás.doc
+03_HR_ES_SZEMELYI/Személyi iratok/ösztöndíj_Jegyzőköny.doc
+03_HR_ES_SZEMELYI/Személyi iratok/ösztöndíj_Értékelési és bírálati adatlap.doc
+03_HR_ES_SZEMELYI/Személyi iratok/ösztöndíjas foglalkoztatás főbb szabályai.docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/15Amunkaköri leírás nem okt kut ÚJ.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/15Bmunkaköri leírás vezetői ÚJ.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/15Cmunkaköri leírás okt ÚJ.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/15Dmunkaköri leírás kut ÚJ.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/15Emunkaköri leírás tanár ÚJ.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/2009_08_(III.24)_Order of travelling_AnnexIII.pdf
+03_HR_ES_SZEMELYI/Szervezeti adatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári utasítás).doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (2024 tervez.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (PÁk-nak kül.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/Munkakori_leiras_kieg_sablon_2024.docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/Munkakori_leiras_kutato_sablon_angol.doc
+03_HR_ES_SZEMELYI/Szervezeti adatok/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Szervezeti adatok/felveteli_javaslati_lap ÜRES minta (19_2019 kancellári utasítás).docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/felveteli_javaslati_lap ÜRES minta.docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/felveteli_javaslati_lap ÜRES minta_IK (19_2019 kancellári utasítás).docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/felveteli_javaslati_lap ÜRES minta_IK.docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/jogi monitoring TÁVMUNKA OTTHONI MUNKA HOME OFFICE EGYÜTT DE MÉGIS KÜLÖN.msg
+03_HR_ES_SZEMELYI/Szervezeti adatok/jogi monitoring_munkaköri leírás.pdf
+03_HR_ES_SZEMELYI/Szervezeti adatok/munkakori_leiras_kutató_ELME.docx
+03_HR_ES_SZEMELYI/Szervezeti adatok/munkakori_leiras_oktató_ELME.docx
+03_HR_ES_SZEMELYI/Álláshirdetések/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Általános/Jogi monitoring_ Napjainkban még mindig a klasszikus kötött munkarend a legáltalánosabban elterjedt a munka világába.msg
+03_HR_ES_SZEMELYI/Általános/_OLVASD_EL.txt
+03_HR_ES_SZEMELYI/Általános/jogi monitoring  Baleset a csapatépítőn – ki a felelős  – Alkalmazandó szabályok  bírói gyakorlat és amire a munkált.msg
+03_HR_ES_SZEMELYI/Általános/jogi monitoring_ A megújult munkáltatói tájékoztatási kötelezettség megbúvó szabályai.msg
+04_BESZERZES_ES_SZERZODESEK/_OLVASD_EL.txt
+04_BESZERZES_ES_SZERZODESEK/Ajánlatkérések/4_m_Ajánlatkérő lap.xlsx
+04_BESZERZES_ES_SZERZODESEK/Ajánlatkérések/Tajekoztato_az_indikativ_arajanlat_biztositasahoz (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+04_BESZERZES_ES_SZERZODESEK/Ajánlatkérések/Tajekoztato_az_indikativ_arajanlat_biztositasahoz (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+04_BESZERZES_ES_SZERZODESEK/Ajánlatkérések/Tajekoztato_az_indikativ_arajanlat_biztositasahoz.pdf
+04_BESZERZES_ES_SZERZODESEK/Ajánlatkérések/_OLVASD_EL.txt
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/00_Beszerzési folyamat.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/03_hideguzsi_ajanlatkero.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/03_ures ajanlatkero.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/05_bontasi_jegyzokonyv_hideguzsi.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/06_osszegzes_hideguzsi.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/07_Megrendelő_hideg élelem.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/09_Kommunikáciokutato_TIG.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1.2_Request for Quote_ELTE_AgileX_2022.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1.2_request for quote_EN.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1.2_request for quote_HU.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1.3_order_en.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1.3_order_hu.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/1_2026_gfi körlevél_az éttermek versenyképességének javítását szolgáló intézkedésekről szóló kormányrend.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/2019_05_(IX.23)_Procurement procedure.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/2022 Q1 - IT eszköz igénylés (egyéb - eszköz, szolgáltatás, ... - beszerzés).msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/2022 Q1 - IT eszköz igénylés.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/2023_05_11_Szakmai megvalósítóknak - beszerzésről.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/240220 Támogató tartalmú közbeszerzési záró tanúsítvány.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/240304 Keretmegállapodás NKUT24_aláírt.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/240325 IH Nyilatkozat a KD műszaki-szakmai ellenőrzéséről.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/BB_jkv_ELTE_2021_134 Szerver beszerzés az IK részére kari forrás.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00 (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/DKÜ.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/ELTE_Szolg_Kft_szerz_CATERING_1_mell (2024.).docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/FW Nemzetközi utazásszervezések - KM01NKUT24 .msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/FW_ beszerzési folyamat.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/FW_ reprezentáció változása éttermi szolgáltatásokra.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/HollosiK_KapliB_NCPercekVII_dologi_koltsegek_2022.06.01.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/IK_2757_5_ORDER_Megrendelő_terepirobot_ELTE.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/KM01NKUT19_framework agreement data.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/Megrendelési igény bejelentő_eszköz-szolg. beszerzés (egyéb - eszköz, szolgáltatás, ... - beszerzés).doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/Megrendelési igény bejelentő_eszköz-szolg. beszerzés.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/NKUT19 Public procurement1.zip
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/PPT-GH 2024.09.30_Móni.pptx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_5-2019 (IX.23)_Procurement procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_5-2019 (IX.23)_Procurement procedure.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_6-2019 (IX.23) Purchasing procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_6-2019 (IX.23) Purchasing procedure.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_Applicable national law on procurement (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_Applicable national law on procurement.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_Internal procedures on purchasing (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_Internal procedures on purchasing.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/_OLVASD_EL.txt
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete_.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete_v2 (NextCloud).docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete_v2.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés folyamata.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete (NextCloud).docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete_20220523 (NextCloud).docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzés_igénybejelentés_menete_20220523.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzések_igénybejelentés_új (NextCloud 2).xlsx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzések_igénybejelentés_új (NextCloud).xlsx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzések_igénybejelentés_új.xlsx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzési eljárások (kari eljárások).zip
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/beszerzési eljárások.zip
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/igénybejelentők kezelése (NextCloud).msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/igénybejelentők kezelése.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/jogi monitoring könnyített közbeszerzések a védekezéssel összefüggésben - Jelentősen egyszerűsödtek a sz.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/jogi monitoring ÁLLAMI KÁRFELELŐSSÉG UNIÓS ÍTÉLKEZÉSI GYAKORLAT SÉRELME MIATT - AZ EURÓPAI BÍRÓSÁG ÍTÉLE.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/kozbeszerzesek tanacsanak utmutatoja (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/kozbeszerzesek tanacsanak utmutatoja (__TUDÁSTÁR).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/kozbeszerzesek tanacsanak utmutatoja.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/ku_2019_06_beszerzes_rendje (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/ku_2019_06_beszerzes_rendje.pdf
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/közbeszerzési változások_.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/közbeszerzési változások_2021.msg
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/publikációs támogatásigénylő lap_doktori iskola (egyéb - eszköz, szolgáltatás, ... - beszerzés).docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/publikációs támogatásigénylő lap_doktori iskola.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/transparency declaration.doc
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/~$_Beszerzési folyamat.docx
+04_BESZERZES_ES_SZERZODESEK/Beszerzések/écs kulcsok.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/01 - Megbízási (keret)szerződés oktatás kitöltött IK.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/13_2020_kancellari_korlevel_szemelyi_okiratok_szerzodesek_elektronikusan.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/1_m kk_szerződések listája.xlsx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2019_06_(IX.23) Purchasing procedure.pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/20230511_Szerzodesmodositas.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2023_05_11_08_45_Szerződésmódosítás.pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2023_05_11_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2023_05_11_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2023_05_11_Szerződésmódosítás.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/2025.08.27. Őszi félévkezdés hallgatói szerződések és egyebek.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/6_m_helyiséghasználati szolgáltatási szerződés.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Anyagszámok használata megrendelés és eszközfoglalások esetében_20180111....xlsx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/CELFELADAT-keretszerződés.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/EIT Digital ScinCare kölcsönadási szerződés_ELTE és SE_v0.doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/EN  szerződés aláiratás kísérő levél.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Együttműködési megállapodás_tervezet_AI EDIH és DATA EDIH_KIFÜ és ELTE SOFT_v0.doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/FW_ Hallgatói és doktorandusz munkaszerződésekhez tájékoztató (SZEMÉLYI segédletek).msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/FW_ Hallgatói és doktorandusz munkaszerződésekhez tájékoztató.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/GVH_ELTE IK_0326 workshop_együttműködési megállapodás egyedi megrendelővel egyben_végl.doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Gender Equality Plan és az új támogatási szerződés .msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Hallgatói szerződés angolul_200213093138.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Hallgatói szerződések.pptx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Hallgatói_doktorandusz szerződések.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Megbízási szerződés feladat és minta (2_1 feladat).pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Megbízási szerződés feladat és minta.pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Megbízási szerződés forrásszöveg (2_1 feladat).txt
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Megbízási szerződés forrásszöveg.txt
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Megbízási szerződés megszüntetése közös megegyezéssel.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/NCPercek_IX_Memo.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Szerződések aláírása elektronikusan 20200901.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Szerződésindító (személyi 2).docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Szerződésindító (személyi).docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Szerződéskötéshez.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/T05_adatkezelesi_tajekoztato_Megbizasi szerzodeshez_okt_es_okthoz_kapcs 20231211_11 04.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/T06_tanulmanyi szerzodeshez_adatkezelesi tajekoztato_2024 02 27_11 04.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Technikai TAJ szám igénylés_hallgatói szerződések + hallgatói nyilvántartás töltése.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/Változás_MEGBÍZÁSI szerződés_TIG.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/_Hallgatói_doktorandusz szerződések.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/_OLVASD_EL.txt
+04_BESZERZES_ES_SZERZODESEK/Szerződések/_Változás_MEGBÍZÁSI szerződés_TIG.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/__szerződések_adók.xlsx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/egyuttmukodesi megallapodas_AIEDIH_final_0506.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/jogi monitoring  Káosz az elektronikus aláírásoknál  új írásbeliségi szabály tervezet az elektronikus sz.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/jogi monitoring Kinek kell bizonyítania a vis maior helyzetet szerződésszegés esetén - A korona vírusnak.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/jogi monitoring Szoftver licenc és Software as a service (SaaS) szerződések IP  IT védjegy - domain - in.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/közérdekű önkéntes szerződés - hallgatóknak.doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/megbízási szerződés esetén.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/megállapodás otthoni munkavégzésről.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/szerződés aláírása_HU.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/szerződésindító (formanyomtatványok).docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/szerződésindító.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/szminta_megbizasi_szerzodes_melleklet_nelkul (formanyomtatványok).doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/szminta_megbizasi_szerzodes_melleklet_nelkul.doc
+04_BESZERZES_ES_SZERZODESEK/Szerződések/támogatási szerződés minta és ERC pályázati dokumentumok.msg
+04_BESZERZES_ES_SZERZODESEK/Szerződések/áltDM_2017_05_10.pdf
+04_BESZERZES_ES_SZERZODESEK/Szerződések/éttermi vendéglátás adómentes_kormányrendelet.docx
+04_BESZERZES_ES_SZERZODESEK/Szerződések/ösztöndíj szerződés módosítás.doc
+04_BESZERZES_ES_SZERZODESEK/Szállítók/3._fuzet___A_szemelyi_jovedelemado_torveny_hatalya_ala_tartozo_egyeni_vallalkozok_jovedelmenek_meghataroza.pdf
+04_BESZERZES_ES_SZERZODESEK/Szállítók/_OLVASD_EL.txt
+04_BESZERZES_ES_SZERZODESEK/Általános/17_Peter Haertwich,_Funding & Tenders Portal.pdf
+04_BESZERZES_ES_SZERZODESEK/Általános/18_Peter Haertwich,_Funding & Tenders Portal_MOBILE_APP.pdf
+04_BESZERZES_ES_SZERZODESEK/Általános/EU Funding & Tenders Portal (20251002_EC_LumpSum).url
+04_BESZERZES_ES_SZERZODESEK/Általános/EU Funding & Tenders Portal.url
+04_BESZERZES_ES_SZERZODESEK/Általános/Funding&tenders portal.docx
+04_BESZERZES_ES_SZERZODESEK/Általános/GaborZita_NCPercekVIII_Palyazatok_beadasa_Funding_Tenders_Portal.pdf
+04_BESZERZES_ES_SZERZODESEK/Általános/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Elszámolások/05_bontasi_jegyzokonyv_hideguzsi.doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20220114.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20221107.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/1_prezentaciom_VK.pptx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2-2022 (IV.1.) kancellari utasitas_a gepjarmu hasznalatrol_egys_szerk_4-22.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2-2022 (IV.1.) kancellari utasitas_a gepjarmu hasznalatrol_egys_szerk_4-22_mód.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2009_08_(III.24)_Order of travelling.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2009_08_(III.24)_Order of travelling_AnnexI.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2009_08_(III.24)_Order of travelling_AnnexV.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2009_08_(III.24)_Order of travelling_AnnexX.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2019_05_(IX.23)_Procurement procedure.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2019_06_(IX.23) Purchasing procedure.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2021_08_(VII.30)_Purchasing international tour operator services.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/2022_02_(IV.1.)_Use of official vehicle and private cars.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/23-2016 (XI.21) Chancellor's Circular Letter on internal travel procedure.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/3-2023_munkaba_jaras_elszamolo_kozossegi_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/3-2023_munkaba_jaras_elszamolo_kozossegi_230310.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/3.4_QNL_Jegyzőköny.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_2021_ANY_koltsegekrol.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny (4_ösztöndíj).doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny (hallgatói ösztöndíj 2).doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny (hallgatói ösztöndíj).doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny (ösztöndíj 2).doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny (ösztöndíj).doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/4_QNL_Jegyzőköny.doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/5_m_A hivatali gépjárművek jegyzéke.xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/8-2021 nemzetkozi utazasszervezes folyamatleiras 23_2016_kk_modos (1).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/A munkába járás és a kiküldetés költségtérítése előadás október 3.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/AGA_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Anita_elszámolás_mankó.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Cost információs nap jegyzet.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Darázs_Lénárd_rektori kinevezés_közjegyző (intézményi dokumentumok).pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Darázs_Lénárd_rektori kinevezés_közjegyző.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/ELTE_IK_BE_atadasatveteli_jegyzokonyv_2023.11.16..docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/ELTE_IK_Utazás elszámolás kp_190121170836.xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/FW  Üzemanyag elszámolás - FONTOS!!!!.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabályaival (3_2023_.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabályaival.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/FW_ HR Hírlevél (2023_05_11_).msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Fw  Saját használatú gépkocsi kiküldetés célú használatának elszámolása.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Jegyzet HA.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Jegyzetek_HA.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Jegyzetek_HA.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Jogi monitoring_ Távmunka költségtérítése a veszélyhelyzet idején - Adózóna_hu.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Külföldi-állampolgárok-munkavállalása-Magyarországon (SZEMÉLYI segédletek).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Külföldi-állampolgárok-munkavállalása-Magyarországon.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Megjegyzések a Pályázati szabályzat tervezethez.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Napidíj szmítása.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Saját használatú gépkocsi kiküldetés célú használatának elszámolása.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Template_geo mob tám szerz_.doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Utazási igénybejelentő_updated_2022.XLSX
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Utazásinditó_adatlap_EFOP_3_6_3_3in.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Elszámolások/_ru_2009_08.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/adómentes juttatás szja tv_1_sz_melléklet_4_pont.xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/bérjegyzékek záradékolás (SZEMÉLYI segédletek).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/bérjegyzékek záradékolás (__TUDÁSTÁR).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/bérjegyzékek záradékolás.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/egyszeri_kiutazasokhoz_kiiras_2024_végleges_2 (202407).pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/egyszeri_kiutazasokhoz_kiiras_2024_végleges_2.pdf
+05_UTAZAS_ES_MOBILITAS/Elszámolások/eljárásrend_EFOP-3.6.3-...00002 (kari eljárások).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/eljárásrend_EFOP-3.6.3-...00002.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet (2021.07.13_MSCA Actions_NKFIH webinar).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_2024.05.16.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_2025.04.29.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_apr24.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_apr25.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_zba (2021.06.23_HE webinar).docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jegyzet_zba.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jogi monitoring Járhat-e utazási költségtérítés távmunka esetén.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jogi monitoring Szoftver licenc és Software as a service (SaaS) szerződések IP  IT védjegy - domain - intern.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jogi monitoring költségtérítés home office-ban végzett munka esetén.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/jogi monitoring_ Székhelyre történő utazás költségtérítése távmunka esetén.msg
+05_UTAZAS_ES_MOBILITAS/Elszámolások/közérdekű önkéntes szerződés - hallgatóknak.doc
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_gepjarmu (UTAZAS).xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_gepjarmu.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_gepjarmu.xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_kozossegi (UTAZAS).xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_kozossegi.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/munkaba_jaras_elszamolo_kozossegi.xlsx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/utazasi útmutató_2019.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/utazasi útmutató_travel giude.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/~$A_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/~$kéntes_napidij.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/Önkéntes_napidij.docx
+05_UTAZAS_ES_MOBILITAS/Elszámolások/ösztöndíj_Jegyzőköny.doc
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/2022_04_(VIII.29.)_Use of official vehicle and private cars_amendment.pdf
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/240220 Támogató tartalmú közbeszerzési záró tanúsítvány.pdf
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/240325 IH Nyilatkozat a KD műszaki-szakmai ellenőrzéséről.pdf
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/4-2022 (VIII.29.) kancellári utasítás_egyes_kancellari_utasitasok_mod_TATK_szgk.docx
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/ELTE_List on travel procedures.pdf
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/FW Nemzetközi utazásszervezések - KM01NKUT24 .msg
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/Részvételi_Igazolás_DCS-előadói_Bencze B.docx
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/Travel report_2020_temp.docx
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Kiküldetések/útibeszámoló_minta_190228150426.docx
+05_UTAZAS_ES_MOBILITAS/Mobilitás/ErasmusDay_jegyzet_v0.docx
+05_UTAZAS_ES_MOBILITAS/Mobilitás/NEV_IK_hosting_agreement.docx
+05_UTAZAS_ES_MOBILITAS/Mobilitás/NEV_IK_mobility_agreement_bilingual_ELTE.docx
+05_UTAZAS_ES_MOBILITAS/Mobilitás/Template_geo_mob_Grant_Agreement_FINAL.doc
+05_UTAZAS_ES_MOBILITAS/Mobilitás/Template_geo_mob_Tamogatasi_Szerz_FINAL.doc
+05_UTAZAS_ES_MOBILITAS/Mobilitás/Utmutato_egyszeri_mobilitas_2024 (202407).pdf
+05_UTAZAS_ES_MOBILITAS/Mobilitás/Utmutato_egyszeri_mobilitas_2024.pdf
+05_UTAZAS_ES_MOBILITAS/Mobilitás/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2-2022 (IV.1.) ku_a gepjarmu hasznalatrol_1.a_mell.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2-2022 (IV.1.) ku_a gepjarmu hasznalatrol_2_mell (1).docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2-2022 (IV.1.) ku_a gepjarmu hasznalatrol_2_mell.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2-2022 (IV.1.) ku_a gepjarmu hasznalatrol_3_mell.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2009_08_(III.24)_Order of travelling_AnnexIII.pdf
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2009_08_(III.24)_Order of travelling_AnnexVI.pdf
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2009_08_(III.24)_Order of travelling_AnnexVII.pdf
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2024_biztositas_ALFA_622432269_kotveny.pdf
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/2_Külföldi hallgatók foglalkoztatása_Tajnai Anita.pptx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/5. sz. mell_kulfoldi_kikuldetes_IK dokumentacio.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/FW  3 2023-as kanc_munkabajaras_ktgter.msg
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/FW 32023-as kancellári körlevél megküldése.msg
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/Jogi monitoring Kötetlen munkarend  belföldi kiküldetés.msg
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/Nyilatkozat_casco_2022.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/RE_ kiküldetés gépkocsival_házastárs.msg
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/belföldi kiküldetési rendelvény.xlsx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/e-hazautaz_kerelem_eng.doc
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/e-munkaba_jaras_kerelem_eng.doc
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/jogi monitoring  Kiküldetésnek tekinthető-e a külföldi ügyvezető és munkavállaló alkalmazása.msg
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/kikuldetes-gepjarmu-ktgelsz_2022.xlsx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/kiküldetés folyamat.xlsx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/kiutazási engedély és határozat - oktatóknak, TKPseknek, KDP-seknek.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/külföldi vendégfogadói_adatlap.doc
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/publikációs támogatásigénylő lap_doktori iskola.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/travel request form_doctoral school.docx
+05_UTAZAS_ES_MOBILITAS/Utazási kérelmek/utazási támogatásigénylő lap_doktori iskola.docx
+05_UTAZAS_ES_MOBILITAS/Általános/2020_08_(XI.20.)_Order of commitments.pdf
+05_UTAZAS_ES_MOBILITAS/Általános/240304 Keretmegállapodás NKUT24_aláírt.pdf
+05_UTAZAS_ES_MOBILITAS/Általános/Dékáni utasítás 3-2018 (VIII.24).pdf
+05_UTAZAS_ES_MOBILITAS/Általános/FW_ 30 nap alatt tartózkodó külföldiek.msg
+05_UTAZAS_ES_MOBILITAS/Általános/Fw_ kutatásbiztonsági útmutató EU-n kívüli utazásokhoz .msg
+05_UTAZAS_ES_MOBILITAS/Általános/Information on possible travel difficulties caused by the corona virus.msg
+05_UTAZAS_ES_MOBILITAS/Általános/KM01NKUT19_framework agreement data.pdf
+05_UTAZAS_ES_MOBILITAS/Általános/KM01NKUT19_framework agreement.ZIP
+05_UTAZAS_ES_MOBILITAS/Általános/KM01NKUT19_public procurement procedure data.pdf
+05_UTAZAS_ES_MOBILITAS/Általános/Külföldiek biztosítási kötelezettség alóli mentesülése - Adózóna.hu.msg
+05_UTAZAS_ES_MOBILITAS/Általános/NKUT19 Public procurement1.zip
+05_UTAZAS_ES_MOBILITAS/Általános/NKUT19 Public procurement2.zip
+05_UTAZAS_ES_MOBILITAS/Általános/Részvételi_Igazolás_ELTE_EFOP_szervezői.docx
+05_UTAZAS_ES_MOBILITAS/Általános/_OLVASD_EL.txt
+05_UTAZAS_ES_MOBILITAS/Általános/announcement_salary_transfer_bejelentes_munkaber_utalashoz.doc
+05_UTAZAS_ES_MOBILITAS/Általános/confidentiality_statement_public_employee_titoktartasi_kozalk.doc
+05_UTAZAS_ES_MOBILITAS/Általános/data_protection_adatvedelmi_tajekoztatas.doc
+05_UTAZAS_ES_MOBILITAS/Általános/fnyomt_en_14_appointment_fix_term_kinevezes_hatarozott.doc
+05_UTAZAS_ES_MOBILITAS/Általános/hogy írjunk egy külföldinek - mintalevél .msg
+05_UTAZAS_ES_MOBILITAS/Általános/nc_utazási igény.docx
+05_UTAZAS_ES_MOBILITAS/Általános/new_starter_declaration_form_belepesi_nyilatkozat.docx
+05_UTAZAS_ES_MOBILITAS/Általános/personal data sheet.xlsx
+05_UTAZAS_ES_MOBILITAS/Általános/personal_registration_sheet_szemelyi_nyilvantarto_lap.doc
+05_UTAZAS_ES_MOBILITAS/Általános/referral_form_medical_assessment_orvosi_beutalo.doc
+05_UTAZAS_ES_MOBILITAS/Általános/referral_form_medical_assessment_orvosi_beutaloIK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_09_08_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_09_13_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_10_08_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_10_10_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_10_13_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_11_08_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_11_10_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/2023_05_11_13_45_KDKMT_Jász-Nagykun-Szolnok_online_07_Adatv. és adatkez. táj.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT01_RENDEZVENY_KEPZES_ADATKEZELESI TAJEKOZTATO MINTA 20230525_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT02_PRIVACY NOTICE SAMPLE_event_training_20230525_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT03_ÁLTALÁNOS ADATKEZELÉSI TÁJÉKOZTATÓ MINTA_2023_11_14 11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT04_PRIVACY_NOTICE_TEMPLATE_2023_11_14 11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT08_Felnőttképzési Adatkezelési Tájékoztató_2024 04 16_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/AT09_adult education_privacy notice_2024 04 16_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Adatvédelmi tájékoztató  Ösztöndíj Programhoz kapcsolódó adatkezelésekről.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Appendix_Act National Higher Education.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/FW  adatvédelmi ismeretek munkatársaknak.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Kutatasi_adatok_ELTE_teljes_2024_0606.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Kutatási adatkezelés.url
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Kutatási adatok kezelése kutatási adatkezelési terv (DMP) március 25..msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/Nftv_melléklet_2022dec_Hallgatók adatai.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T01_ADATKEZELESI TAJEKOZTATO JELENTKEZŐK felvételizők részére (központi felvételi eljárás) 2024_0.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T02_ADATKEZELESI TAJEKOZTATO felvetteknek es hallgatoi jogviszonyhoz_2024 06 17_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T03_PRIVACY NOTICE for admitted applicants and students_2024 06 17_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T04_ADATKEZELESI-TAJEKOZTATO-kozalkalmazottak reszere 2024 11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T05_adatkezelesi_tajekoztato_Megbizasi szerzodeshez_okt_es_okthoz_kapcs 20231211_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/T06_tanulmanyi szerzodeshez_adatkezelesi tajekoztato_2024 02 27_11 04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Adatvédelem/document (46).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_véleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/39_2010. (II. 26.) Korm. rendelet.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/8-2019 (II 14) kancellári körlevél PÁK TTK PI feladatok melléklet csatolmánya.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/8-2019 (II 14) kancellári körlevél PÁK TTK PI feladatok melléklet.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Ado-Tb-2019 valtozasok.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Ado-Tb-201901.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Ado-Tb_2021.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Adó és TB változások 2021 .msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Adó és TB változások 2021_ .msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Adóváltozások_23-24.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/DESCA.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Darázs Lénárd nyilvántartásba vétele_MÁK.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/FW jogi monitoring Pótolható-e utólag a ki nem vett szabadnap - Alkotmánybírósági döntés.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/FW_ Jogszabályfigyelés.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/FW_ jogi monitoring_ A családok támogatásait szabályozó féltucat rendelet módosult.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/FYI Munkáltatói igazolások AUTOMATIKUSAN.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/FYI adatvédelmi sablonok.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Fw  NAV tájékoztató - adómentes bor juttatás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Fwd  Jogi monitoring  Social security status of third-country workers in Hungary - Lexolo.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Fwd jogi monitoring Módosítható-e a számla Excel vagy Word dokumentummal.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Hitek és tévhitek a videókonferenciák körül.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring  Adópraxis hu - Mit is jelent pontosan a keresőképtelenség .msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring  Így változik a lakcímünk költözés nélkül.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring A másodállás jogi vetületei.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Hitek és tévhitek a fizetés nélküli szabadságról.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Hungary provides greater clarity on electronic document validity - Lexolo.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Jelentősen átalakult a jótállás szabályozása - Mi változik 2021-ben és ho.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Kötetlen munkarend  belföldi kiküldetés.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Mennyi lesz a minimálbér 2021-ben.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Részmunkaidős foglalkoztatás ezek a szabályok - Adózóna.hu.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Számlakorrekció és adókiigazítás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Távmunka 2022 – új elemekkel bővülhet a home office.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring jön az elektronikus keresetkimutatás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring ki nem vett szabadságok.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring változás a kereső képtelenség igazolásban.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring Újabb könnyítés a táppénzen lévőknek - December 24-dikén jelent meg a kor.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoringKiszervezett feladatok adatvédelmi szempontból.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoringMunka-és-pihenőidő-szabályai-2019.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Február elejétől kötelező a MI-jártasság biztosítása – íme 10 gyakorlati.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Január 1-jén hatályba lépett az új kiberbiztonsági törvény! – Mely szerv.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Módosultak a távmunkavégzés szabályai - Adózóna_hu.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Napjainkban még mindig a klasszikus kötött munkarend a legáltalánosabban.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Távmunka költségtérítése a veszélyhelyzet idején - Adózóna_hu.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi monitoring_ Várandósság próbaidő alatt – elbocsátható-e a kismama_.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogi-penzugyi_konzultacio_HollosiK_20160204.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Jogszabályfigyelés 20200807_21.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Kkv vagy semjogi monitoring_ KKV vagy sem_ A minősítés csapdái - Szakértői iránymutatás a.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Köszönjük részvételét Horizont Európa 5. Klaszter energetikai pályázatok tájékoztató.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Külföldiek biztosítási kötelezettség alóli mentesülése - Adózóna.hu.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Mikor használhatunk elektronikus aláírást_.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/NAV Adózni kell a Mikulás ajándéka után! - Adófizetési kötelezettség keletkezése ajándéko.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Pályázatok szakmai megvalósításának pénzügyi és szakmai alátámasztása.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/RE_ szept_ 19 - DESCA modell és IP okosítás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/RE_ szept_ 19 - DESCA modell és IP okosítás2.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Reprezentáció_számoló_segédlet_2019_07hótól.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Szellemi termék vagy vagyoni értékű jog - Adózóna.hu.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Tb-kezikonyv_20_07.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Tb-kezikonyv_20_07.pdf.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/Társadalombiztosítás itthon és külföldön 2 rész.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/_01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/adómentes juttatás szja tv_1_sz_melléklet_4_pont.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/adómentes juttatás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/adóváltozások 2019.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/családi tudakozó - ellátások és nyomtatványok.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/eua public procurement report_final_28.11.2018.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/hallgatói munkadíj utáni adó.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/hasznos.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  A határozott idejű munkaviszony megszüntetése.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  Baleset a csapatépítőn – ki a felelős  – Alkalmazandó szabályok  bírói g.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  Kiküldetésnek tekinthető-e a külföldi ügyvezető és munkavállaló alkalmaz.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  Káosz az elektronikus aláírásoknál  új írásbeliségi szabály tervezet az.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  Magyar TAJ-kártya kettős állampolgár esetében.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  Oltási kötelezettség a háborús veszélyhelyzetben.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  a heti pihenőidő új szabályai.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring  védett emberek az új munkajogi sabályokban.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Adóköteles lett a munkavállaló továbbtanulásának támogatása - A 2019-től.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Adózási könnyítés a munkahelyi gyermekfelügyelethez.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Adóügyi illetőség - A 183 nap és hasonló tévhitek - adófizetés.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Csak kivételes esetekben másolhatók le jogszerűen az alkalmazottak okmány.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Családtámogatási lehetőségek A-tól Z-ig 2019-ben - családi kisokos 2019.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring December végéig ki kell adni az idei szabadságokat! - De hogyan vihető át.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Hogyan bizonyítsuk a ledolgozott éveket - Módosultak a munkaügyi iratok m.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Home office - avagy munkavégzés otthonról - A jelenség munkajogi megítélé.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring JÁR-E DÍJAZÁS EGÉSZSÉGÜGYI KARANTÉN IDEJÉRE - A KORONAVÍRUS MUNKAJOGI VET.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring JÓ ÜGY SZOLGÁLATÁBAN - AZ ÖNKÉNTES MUNKA SZABÁLYAI.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Járhat-e utazási költségtérítés távmunka esetén.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Kinek kell bizonyítania a vis maior helyzetet szerződésszegés esetén - A.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Kiszámíthatóbban korlátozott szabad mozgás Európában - A Re-open EU platf.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring KÖTELEZHETŐ-E A MUNKÁLTATÓ A MUNKAVÁLLALÓ NAPI MUNKAIDEJÉNEK MÉRÉSÉRE - A.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring LEHET AZOTTHONI BALESET MUNKAHELYI BALESET - TÁVOLRÓL SEM LEHETETLEN - A.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring MUNKA ÉS MAGÁNÉLET ÖSSZHANGJÁT SZOLGÁLÓ UNIÓS INTÉZKEDÉSEK - AZ EP TÁMOGA.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring MUNKAVÉGZÉS KORLÁTOKKAL - A MUNKAVÁLLALÓ SZEMÉLYISÉGI JOGAINAK KORLÁTOZÁS.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Mi változik 2020-ban a munka világában.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Milyen lesz az új home office szabályozás - Hamarosan a Parlament elé ker.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Munkavégzés munkaidőn túl - Amit a rendkívüli munkaidőről és a túlmunkáró.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Pótolható-e utólag a ki nem vett szabadnap - Alkotmánybírósági döntés fel.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring SZÁMLA NÉLKÜL ELSZÁMOHATÓAK-E BEVÉTELKÉNT EGY BERUHÁZÁS KÖLTSÉGEI - AZ AL.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Szoftver licenc és Software as a service (SaaS) szerződések IP  IT védjeg.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Tappénzszabályok Covid-19 fertőzés esetén - Augusztus 14-el módosultak a.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Tilos lesz a munkahelyi számítógépek és mobileszközök magáncélú használat.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring TÁVMUNKA OTTHONI MUNKA HOME OFFICE EGYÜTT DE MÉGIS KÜLÖN.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring Táppénz karantén esetén.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring költségtérítés home office-ban végzett munka esetén.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring könnyített közbeszerzések a védekezéssel összefüggésben - Jelentősen egys.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring távmunka home office.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring ÁLLAMI KÁRFELELŐSSÉG UNIÓS ÍTÉLKEZÉSI GYAKORLAT SÉRELME MIATT - AZ EURÓPA.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_ A megújult munkáltatói tájékoztatási kötelezettség megbúvó szabályai.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_ K+F kedvezmény – így lehet nulla az adó! – Miben tud többet az új és mié.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_ Székhelyre történő utazás költségtérítése távmunka esetén.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_ székhely áthelyezés.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_családi járulékkedvezmény.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_munkaköri leírás.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogi monitoring_szakmai gyakorlaton levő egyetemista bérszámfejtése.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20230624-20230630.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20230916-1006.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20231007-1020.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20231021-1103.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20231104-1117.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20231202-1215.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20231216-20240105.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240106-20240119.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240120-20240216.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240217-20240223.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240224-20240301.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240302-20240322.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240323-20240405.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240427-20240510.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240511-20240524.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240525-202406014.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240615-20240628.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240706-20240726.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240727-20240906.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20240907-20241004.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20241109-20241122.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20241206-20250103 (__jogi monitoring).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20241206-20250103.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.20250104-20250221.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/jogszab.figy.2025517-2025030.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/közbeszerzési változások_.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/közbeszerzési változások_2021.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Jogi állásfoglalások/magánszemélyek adómentesen szoftvert_ szabadalmat.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Megfelelés/CELEX_32013R1407_HU_TXT.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Megfelelés/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Megfelelés/jogi monitoring Különös adókockázatot rejt a home office - Amire otthonról végzett munka esetén min.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL (személyi költségek elszámolás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK (2021 június_egyetemi szabá.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/01_Palyazatok_szemelyi_kifizetesek_PAK_vezetoi_osszefoglalo_FINAL_zba.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL (személyi költségek elszámolás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK (2021 június_egyetemi szabá.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_véleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_zba.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL (2021 június_egyetemi szabál.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL FM.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_IKvéleményezett.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett1.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/03_Palyazatok_szemelyi_koltsegek_osszehasonlito_szamolo_tabla_FINAL_véleményezett2.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III. 17.) rektori-kancellári együttes utasítás_Pályázati szabályzat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17) rektori-kancellári együttes utasítás_3_m_támogatás előfinanszírozásának biztosít.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_1_m_támogatás előfinanszírozásának biztosí.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_2_m_saját forrás biztosítása, nyílvántartá.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_4_m_Munkaszámigénylőlap.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_5_m_Utalványkódkérő lap.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1-2025 (I.29.) kancellári utasítás_eszkozok_es_forrasok_ertekelesi_szabalyzata.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl (2022.01.22_tervezet).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. sz. mell_Ktgvetes alapu metodus szemelyi jell kifiz tabl_v0.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/10_m_önköltség_számítási_táblázat.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban (19_2019 kancellári uta.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK (19_2019 kancellári.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1_2026_sz_dekani_utasitas_MI hasznalat.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1_m kk_szerződések listája.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/1_m_engedély_kérelem_hivatali célú használat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2 függelék - ÁKTH-hoz kapcsolódó szabályok.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2-2019 (II.14.) kancellári utasítás_10-2018 és 14_2015 ku ugyrend mód.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2-2022 (III.21) rektori-kancellári együttes utasítás_1-2017-es_mod.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. sz. mell_Agazati szorzok (2022.01.22_tervezet).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. sz. mell_Agazati szorzok.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexI.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexIII.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexV.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexVI.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexVII.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2009_08_(III.24)_Order of travelling_AnnexX.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2017 évi.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2019_05_(IX.23)_Procurement procedure.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2019_06_(IX.23) Purchasing procedure.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2020_08_(XI.20.)_Order of commitments.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2021_08_(VII.30)_Purchasing international tour operator services.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2022 évi.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2022_02_(IV.1.)_Use of official vehicle and private cars.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2022_04_(VIII.29.)_Use of official vehicle and private cars_amendment.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2022_Bizottsag_sablon_dok.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/20230509_Osszeferhetetlenseg.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1) (egyetemi szabál.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2_2026_sz_dekani_utasitas_palyazatok.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2_3_m_szkhelyhasználati engedély_kerelem.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/2_m kk_hasznosítható helyiségek.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222 (3_2023_kancellari_korl.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_e-hazautaz_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_e-hazautaz_kerelem_eng.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_e-munkaba_jaras_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_e-munkaba_jaras_kerelem_eng.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_munkaba_jaras_elszamolo_kozossegi_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2023_munkaba_jaras_elszamolo_kozossegi_230310.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_1cs.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_3cs.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_mell_9m_fugg.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3-2026_(VII.30.)_rektori-kancellari_utasitas_palyazatiszabalyzat_9_mellek_mod.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasít.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári uta.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl (2022.01.22_tervezet).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl (2022.01.22_tervezet).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3_2025_sz_dékáni utasítás_publikációs költségek.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3_2026_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3_m kk_bérleti díj_rendezvényhasználati díj.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/3_m_engedély_kérelem_magáncélú használat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 (IX.13) kancellari utasitas szamlazas rendje (egyetemi szabályzatok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 (IX.13) kancellari utasitas szamlazas rendje.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 (IX.13.) rektori utasítás_5-2006_hatalyon_kivul_helyezeserol (egyetemi szabályzatok).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 (IX.13.) rektori utasítás_5-2006_hatalyon_kivul_helyezeserol.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 kancellari utasitas mellekletei (egyetemi szabályzatok).zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2021 kancellari utasitas mellekletei.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba (2024_Bizottsag_sablon_dok).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba (PÁk-nak küldött csomag_2023.09.29).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_függelék_ajánlás (PÁk-nak küldött csomag_2023.09.29).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_függelék_ajánlás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba (PÁk-nak küldött csomag_2023.09.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1-2017-es_mod_1024.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi j_1.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi j_2.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_1_csatolm_Ktgvetes alapu metodus szemelyi jel.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók (2024 tervezet).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók (PÁk-nak küldött cs.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_2_csatolm_Ágazati szorzók.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer (2023.07-.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_függelék_ajánlás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_melleklet.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2022 (X.24) rektori-kancellári együttes utasítás_melleklet_mod_20230701_v2.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_mod_2026_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_mod_2026_v1.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_mod_zba_2026_v0.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_mod_zba_v1 (x_munkaanyagok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_mod_zba_v1.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rekt-kanc_ut_mell_fuggeleke_mod.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod (_2025_ERC).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod (munka).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kanc_ut_mell_3_szakmai_krit_mod1.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kanc_ut_mell_3_szakmai_krit_mod_IK.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemely_1.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemely_2.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_1_csatolm_ktgvetes alapu metodus szemelyi.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok (_2025_ERC).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok (munka).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_2_csatolm_agazati_szorzok.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (_2025.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (munka.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (_2025_ERC).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (munka).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas (x__2026 évi módosítás t.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_fuggeleke_ajanlas.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (_2025_ERC).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn (munka).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_szemelyi_es_felhaszn.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4. tobbletfeladat_reszletezo_kutato_ker.kieg (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4. tobbletfeladat_reszletezo_kutato_ker.kieg.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4. tobbletfeladat_reszletezo_kutato_ker.kieg_IK (19_2019 kancellári utasítás).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4. tobbletfeladat_reszletezo_kutato_ker.kieg_IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4.teljesítésigazolás_rendszeres ker.kieg (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4.teljesítésigazolás_rendszeres ker.kieg.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4.teljesítésigazolás_rendszeres ker.kieg_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4.teljesítésigazolás_rendszeres ker.kieg_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4_m_Ajánlatkérő lap.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/4_m_egyedi használati engedély.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5-2021 (IX.13.) rektori utasítás_ügyrend_mód (egyetemi szabályzatok).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5-2021 (IX.13.) rektori utasítás_ügyrend_mód.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1) (egyetemi szabályzatok).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5_m Helységhasználat engedélyezése_igenybejelento.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/5_m_A hivatali gépjárművek jegyzéke.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi (6_2019 rektori_kancell.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi (6_2019 rektori.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellári együttes utasítás 1-2017-es módról_rezsi_H2020 (6_2019 rektori_ka.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2019 (X.9) rektori kancellári együttes utasítás 1-2017-es módról_rezsi_H2020.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat (6-2021_SAP workflow).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/6_m_helyiséghasználati szolgáltatási szerződés.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/7_m_Teljesítésigazolás minta.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/8-2019 (II 14) kancellári körlevél PÁK TTK PI feladatok.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/8_m_Rendezvény engedélyezése_igenybejelento.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/9_m_szminta_ideig_terulethasz_rendezvények.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2022 BEREK_2024.09.11-től hatályos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2022 BEREK_2025.11.19.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos (munka).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2025.11.19-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2025_ERC.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_20260801_ERC.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2026_BEREK_2026.08.01-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ADATLAP_2026_ÓRABEREK_2026.08.01-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/BB_jkv_ELTE_2021_134 Szerver beszerzés az IK részére kari forrás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek (2022_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek (HATÁLYOS_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek (IK_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Biralando_szemely_kotelezo_tartalmi_elemek_regi.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo (2022_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo (HATÁLYOS_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo (IK_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_egy_alairo_regi.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bizottsag_letrehozasa_sablon_tobb_alairo.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Bán Bernadett Rita.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/CsVE.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Doc_sablon_uj (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Doc_sablon_uj.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Informatikai Kar Pályázat kezelési szabályzat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK (2021 június_egyetemi szabályzat tervezet).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK (2021 tavasz_IK anyagok).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK (2022 január_IK javaslat).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK_teszt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK_teszt_v0 (2021 tavasz_IK anyagok).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE Salary categories_IK_teszt_v0.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ELTE_List on travel procedures.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ERC kari szabályzat_2025.02.10.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ERC kari szabályzat_2025.02.10_aláírva (hatalyos ERC kari szabalyzat).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ERC kari szabályzat_2025.02.10_aláírva (hatalyos kari szabalyzat).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ERC kari szabályzat_2025.02.10_aláírva.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01.22_tervezet).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (tervezet anyagai).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FKR KIEGÉSZÍTÉS.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FW  adatvédelmi ismeretek munkatársaknak (egyetemi szabályzatok).msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FW  adatvédelmi ismeretek munkatársaknak.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabálya_1.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabályaiv.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/FW_ 3_2026-os rektori-kancellári együttes utasítás megküldése - Pályázati szabályzat módosítása .msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Folyamatleírás_hatásköri szabályok.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Fwd_ Pályázati szabályzat személyi kifizetésekre vonatkozó melléklete változásáról - észrevételez.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK_1.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/HZ anyag.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK javasolt modositas.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosítások....doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK.DOC
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK_zba.DOC
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK projektalapú bérezés szabályzat terv.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/IK projektalapú bérezés szabályzat terv_szövegszerű módosításokkal_BK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Indito_adatlap_2021_134 IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Javaslat az ELTE pályázatai kezelésének eljárásrendjéről szabályzatához.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/KM01NKUT19_framework agreement data.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/KM01NKUT19_framework agreement.ZIP
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/KM01NKUT19_public procurement procedure data.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Koztes BB jkv[Kelt_nyomda_2019].docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Koztes Döntés[Kelt_nyomda_2019].docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Labé.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Levél_Horváth Zoltán.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Lőrincz András.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/MI EDIH ELTE projekt eljarasrend_vzs_zba.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/MVSZ_Nk_első körre_0324_TISZTA.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Megjegyzések a Pályázati szabályzat tervezethez.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Molnár Bálint.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Munkacsoport létrehozása.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi (19_2019 kancellári utasítás).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/NKUT19 Public procurement1.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/NKUT19 Public procurement2.zip
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon (2022_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon (HATÁLYOS_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon (IK_SABLONOK).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Osszeferhetetlensegi_sablon_regi.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PAK 9 mell - 3_csatolm.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Palyazati szabalyzat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Palyazati szabalyzat_FM.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Palyazati szabalyzat_FM2.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projekt alapú bérszabályozás_memo_2023.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapu_berszab_csokkentes (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapu_berszab_csokkentes.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapu_berszab_csokkentes_regi.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapu_berszabalyozas_eljarasrend_regi.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapú bérezés szabályzat terv_v0.1.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapú bérezés szabályzat terv_v0.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapú bérezés szabályzat_20220123.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapú bérezés szabályzat_20220123_2 (2022.01.22_tervezet).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektalapú bérezés szabályzat_20220123_2.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben fogl_adatlap_ORABER.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2024.09.11-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_2024_sablon_nemzarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_2024_sablon_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_JELSZO (2024_Bizottsag_sablon_dok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_JELSZO.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_egy_alairo.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_FTE_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_egy_alairo_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_tobb_alairo.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_tobb_alairo_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_zarolt.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Projektben_fogl_adatlapja_sablon_zarolt_20231017ig.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (10.18_végleges_java.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl (2022.10.hó).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 1_csatolm_Ktgvetes alapu metodus szemelyi jell kifiz tabl.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók (10.18_végleges_javaslat).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók (2022.10.hó).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 2_csatolm_Ágazati szorzók.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszer tabla.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018_jav.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_z_1.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_z_2.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/PÁK 9 melléklet - függelék_Együttes ajánlás_Pályázati Szabályzat_személyi kifizetések_zkz.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan (2021 tavasz_IK anyagok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan_IK (2021 június_egyetemi szabályzat tervezet).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan_IK (2021 tavasz_IK anyagok).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan_IK (2022 január_IK javaslat).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati bérszabályozás módszertan_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati célok.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 2016_IK (2016-2017_Pályázati szabályzat).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 2016_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_mód BK(20220404).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK_zba 20221018.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat 9. melléklet Projektalapú bérezés szabályzat_zkzs_ME_módBK_zba.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat első kör egyeztetésre.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat módosítás véleményezés.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat_20140922_.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat_20140922_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat_egyeztetésre.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Pályázati szabályzat_ÁTDOLG_Karok véleménye alapján_20170213_(3)_FKR 19_IK_0309_TISZTA-(2).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/RE  projekt alapú bérszabályozás módosítása!!!!.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/RE_ projekt bér kategorizálás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Rendezvény Adatlap 300 fő felett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Szemelyi juttatas_HR terv MINTA (19_2019 kancellári utasítás).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Szemelyi juttatas_HR terv MINTA.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Szemelyi juttatas_HR terv MINTA_IK (19_2019 kancellári utasítás).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Szemelyi juttatas_HR terv MINTA_IK.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Tóth M.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Versenyszabályzat feladat és minta.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/_02_Palyazatok_szemelyi_kifizetesek_PAK_javaslat_szabalyozas_FINAL_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/_2017_ku_hivatali gépjármu használatáról_0328.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/_FKR KIEGÉSZÍTÉS_IKvéleményezett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/_rku_2017_01_8m.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete___.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete_v2 (NextCloud).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete_v2.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés folyamata.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete (NextCloud).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete_20220523 (NextCloud).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/beszerzés_igénybejelentés_menete_20220523.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések (2022.01 hó).doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/együttes ajánlás_Pályázati Szabályzat_személyi kifizetések.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/eljárásrend_EFOP-3.6.3-...00002 (kari eljárások).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/eljárásrend_EFOP-3.6.3-...00002.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/elte_ik_fekvo_hosszu_logo_cmyk_kek (2024_Bizottsag_sablon_dok).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/elte_szmsz_14mell_palyazati.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/felveteli_javaslati_lap ÜRES minta (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/felveteli_javaslati_lap ÜRES minta.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/felveteli_javaslati_lap ÜRES minta_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/felveteli_javaslati_lap ÜRES minta_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/feuve_kari vezetés.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra (19_2019 kancellári utasítás).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra_véleményezéssel_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/folyamatábra_véleményezéssel_IK.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/fontos _ Fwd_ ELTE pályázatok – személyi költségek elszámolása.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/helyiséghasznosítási szabályzat_átdolgozott_0328_tiszta.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/kk_2017_....kancellári körlevél_0307.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/kritériumrendszer.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/mellékletek_IK.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/memo_2022.04.04.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/minősítés.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/munkábajárás elszámolás_gépkocsi (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/munkábajárás elszámolás_gépkocsi.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/munkábajárás elszámolás_tömegközlekedés (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/munkábajárás elszámolás_tömegközlekedés.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/palyazati szabalyzat 9 melleklet 3 csatolmany.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/palyazati szabalyzat 9 melleklet fuggelek_szabalyozas.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/palyazati szabalyzat 9 melleklet fuggelek_szabalyozas_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/palyazati_szabalyzat_9melleklet_szemelyi ei felhaszn 0619_IK.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/projekt alapú bér elszámolás_ELTE IK.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/projekt alapú bér elszámolás_ELTE IK_munka anyag_v0.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/projekt bér kategorizálás.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/projekt eljárásrend_v2.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/projektmenedzser.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/pályázati folyamat.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rektori utasítás_hatályon kívül helyező_NK_0127.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rku_2017_01 (!!!!pályázati_bérszabályzat).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rku_2017_01 (szabályzat).pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rku_2017_01.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rku_2017_01_1m.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/rku_2017_01_8m.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/ru_2017_05.pdf
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/szorzó mod tervezet.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/tudományos-szakmai komplexitás meghatározásához objektív kritériumrendszer.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/~$2022 (X.24) rektori-kancellári együttes utasítás_függelék_ajánlás.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/~$2024_(IX.10.)_rektori-kancellari_utasitas_1-2017-es_mod.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/~$TE Informatikai Kar Pályázat kezelési szabályzat.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Összeférhetetlenségi_Mihucz Bernadett.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Szabályzatok/Összeférhetetlenségi_SA.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/FW_ ELTE Lágymányosi Campus _belsős_ rendezvények.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/Rendezvény adatlap 300 fő alatt.docx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/_OLVASD_EL.txt
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/_Üzemeltetés_Parkolás_ Hibabejelentési email címek.msg
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/announcement_salary_transfer_bejelentes_munkaber_utalashoz.doc
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/beszerzések_igénybejelentés_új (NextCloud 2).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/beszerzések_igénybejelentés_új (NextCloud).xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/beszerzések_igénybejelentés_új.xlsx
+06_JOG_SZABALYZATOK_ES_MEGFELELES/Általános/~$szerzés_igénybejelentés_menete.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/_OLVASD_EL.txt
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről_1mell_iktato.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/22_02_28_GH_Iktatas tajekoztato (IKTATAS).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/22_02_28_GH_Iktatas tajekoztato (RMG_memo).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/22_02_28_GH_Iktatas tajekoztato.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/6-2021_(XII.20.)_elektr_utalv_foly_2mell_iktat_targylista.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/6-2021_(XII.20.)_elektr_utalvanyozasi_folyamat_2mell_iktatorendszer_targylista.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Darázs Lénárd nyilvántartásba vétele_MÁK.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Digitális dokumentumkezelés - adminisztratív folyamatok MEMO.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Iktatás_T.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Iktatásban keresés_T.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Poszeidon_iktatás.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/Poszeidon_web_felhasznaloi_kezikonyv_v1.0.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iktatás/_OLVASD_EL.txt
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/4-2021 (IX.13) kancellari utasitas szamlazas rendje (egyetemi szabályzatok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/4-2021 (IX.13) kancellari utasitas szamlazas rendje.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/4-2021 (IX.13.) rektori utasítás_5-2006_hatalyon_kivul_helyezeserol (egyetemi szabályzat.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/4-2021 (IX.13.) rektori utasítás_5-2006_hatalyon_kivul_helyezeserol.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/5-2021 (IX.13.) rektori utasítás_ügyrend_mód (egyetemi szabályzatok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/5-2021 (IX.13.) rektori utasítás_ügyrend_mód.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1) (egyetemi szabályzatok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/5-2024_(II.15.)_kancellari_utasitas_szamviteli_politika (1).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Iratkezelési szabályok/_OLVASD_EL.txt
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban (19_2019 kancellári utasítá.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK (19_2019 kancellári utas.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/19-2019 (XI.4.) kancellári_körlevél_személyi_előir_felhaszn_pályázatokban_IK.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_e-hazautaz_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_e-hazautaz_kerelem_eng.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_e-munkaba_jaras_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_e-munkaba_jaras_kerelem_eng.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_munkaba_jaras_elszamolo_gepjarmu_mod_230310.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_munkaba_jaras_elszamolo_kozossegi_230310 (3_2023_kancellari_korlevel_mod_munkabajaras).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/3-2023_munkaba_jaras_elszamolo_kozossegi_230310.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/AT08_Felnőttképzési Adatkezelési Tájékoztató_2024 04 16_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rector_levelpapir_2023_EN (levélpapírok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rector_levelpapir_2023_EN.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rektor_levelpapir_2023_HU (levélpapírok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rektor_levelpapir_2023_HU.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rektor_levelpapir_plain_2023 (intézményi dokumentumok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/ELTE_rektor_levelpapir_plain_2023.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/FEJLÉCES PAPÍR dékán (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/FEJLÉCES PAPÍR dékán.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabályaival (.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/FW 32023-as kancellári körlevél módosítása - a munkába járási költségtérítés pontosító szabályaival.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/_OLVASD_EL.txt
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/a fejléces (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/a fejléces.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/dékáni fejléces_angol (levélpapírok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/dékáni fejléces_angol.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/dékáni fejléces_magyar_sablon (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/dékáni fejléces_magyar_sablon.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_1_sorban_fekete (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_1_sorban_fekete.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_1_sorban_szines (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_1_sorban_szines.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_2_sorban_fekte (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_2_sorban_fekte.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_2_sorban_szines (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_1_adat_2_sorban_szines.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_2_sorban_fekete (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_2_sorban_fekete.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_2_sorban_szines (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_2_sorban_szines.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_4_sorban_fekete (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_4_sorban_fekete.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_4_sorban_szines (IK_levelpapir_2023.05).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_ik_levelpapir_2_adat_4_sorban_szines.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_kozponti_levelpapir (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/elte_kozponti_levelpapir.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/fejléces dékáni angol üres (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/fejléces dékáni angol üres.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/fejléces papír GH (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/fejléces papír GH.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/meghatalmazás_elszámolás (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/meghatalmazás_elszámolás.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/munkábajárás elszámolás_gépkocsi (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/munkábajárás elszámolás_gépkocsi.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/munkábajárás elszámolás_tömegközlekedés (3_2023_kancellari_korlevel_mod_munkabajaras).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/munkábajárás elszámolás_tömegközlekedés.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/rektori magyar (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/rektori magyar.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/Új angol rektor1 (levélpapírok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Levelezés/Új angol rektor1.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat (Nyomtat.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1-2017 (III.17.) rektori-kancellári együttes utasítás_6_m_ Munkaszám zárása nyilatkozat.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. munkakori_leiras_új belépő kutato_komplex_több forrásból_IK.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1_QNL ösztöndíjkiírás_2020-2021_2 (hallgatói ösztöndíj 2).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1_QNL ösztöndíjkiírás_2020-2021_2 (hallgatói ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1_QNL ösztöndíjkiírás_2020-2021_2 (ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/1_QNL ösztöndíjkiírás_2020-2021_2.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. munkakori_leiras módosítás _kutato_bérbeszámítás (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. munkakori_leiras módosítás _kutato_bérbeszámítás.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. munkakori_leiras módosítás _kutato_bérbeszámítás_IK.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2022 Q1 - IT eszköz igénylés (egyéb - eszköz, szolgáltatás, ... - beszerzés).msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2022 Q1 - IT eszköz igénylés.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1) (egyetemi szabál.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_2023 (II.6) gfi kl_utalványozási workflow második fejlesztési ütem G.Józsi (1).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_QNL_adatlap (hallgatói ösztöndíj 2).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_QNL_adatlap (hallgatói ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_QNL_adatlap (ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/2_QNL_adatlap.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222 (3_2023_kancellari_korl.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3-2023 (I.31.) kancellári_körlevél_munkába_járás_ktgtérítés_mod_20240222.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasít.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári uta.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3. munkakori_leiras modosítás_kutato_berbeszamítas es ker.kieg_komplex_IK.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3_QNL_Értékelési adatlap (hallgatói ösztöndíj 2).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3_QNL_Értékelési adatlap (hallgatói ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3_QNL_Értékelési adatlap (ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3_QNL_Értékelési adatlap.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/3_QNL_Értékelési adatlap_javított.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4-2021 kancellari utasitas mellekletei (egyetemi szabályzatok).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4-2021 kancellari utasitas mellekletei.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4. tobbletfeladat_reszletezo_kutato_ker.kieg (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4. tobbletfeladat_reszletezo_kutato_ker.kieg.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4. tobbletfeladat_reszletezo_kutato_ker.kieg_IK (19_2019 kancellári utasítás).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4. tobbletfeladat_reszletezo_kutato_ker.kieg_IK.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4.teljesítésigazolás_rendszeres ker.kieg (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4.teljesítésigazolás_rendszeres ker.kieg.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4.teljesítésigazolás_rendszeres ker.kieg_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4.teljesítésigazolás_rendszeres ker.kieg_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4_QNL_Jegyzőköny (hallgatói ösztöndíj 2).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4_QNL_Jegyzőköny (hallgatói ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4_QNL_Jegyzőköny (ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/4_QNL_Jegyzőköny.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/5_QNL_Dékáni határozat (hallgatói ösztöndíj 2).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/5_QNL_Dékáni határozat (hallgatói ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/5_QNL_Dékáni határozat (ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/5_QNL_Dékáni határozat.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi (6_2019 rektori_kancell.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellari együttes utasítás 7. sz. melléklet_rezsi.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi (6_2019 rektori.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellari együttes utasítás 8. sz. melléklet H2020 szemelyi.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellári együttes utasítás 1-2017-es módról_rezsi_H2020 (6_2019 rektori_ka.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2019 (X.9) rektori kancellári együttes utasítás 1-2017-es módról_rezsi_H2020.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat (6-2021_SAP workflow).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6-2021_(XII.20.)_elektronikus_utalvanyozasi_folyamat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6_QNL_Öszt szerz_minta (hallgatói ösztöndíj 2).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6_QNL_Öszt szerz_minta (hallgatói ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6_QNL_Öszt szerz_minta (ösztöndíj).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/6_QNL_Öszt szerz_minta.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/AT01_RENDEZVENY_KEPZES_ADATKEZELESI TAJEKOZTATO MINTA 20230525_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/AT02_PRIVACY NOTICE SAMPLE_event_training_20230525_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/AT03_ÁLTALÁNOS ADATKEZELÉSI TÁJÉKOZTATÓ MINTA_2023_11_14 11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/AT04_PRIVACY_NOTICE_TEMPLATE_2023_11_14 11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/AT09_adult education_privacy notice_2024 04 16_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Akadálymentes nyilatkozat-elte-scan (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Akadálymentes nyilatkozat-elte-scan.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Angol fejléc (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Angol fejléc.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Appendix_Act National Higher Education.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Bevétel_előirányzatosítás_2025.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_László_címpéldány_2021_10 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_László_címpéldány_2021_10.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_László_kinevezés_20210801_20250731 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_László_kinevezés_20210801_20250731.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_aláírási_címpéldány (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Borhy_aláírási_címpéldány.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/COFOG_15_2019. (XII. 7.) PM rendelet (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/COFOG_15_2019. (XII. 7.) PM rendelet.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Darázs Lénárd (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Darázs Lénárd.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Darázs_Lénárd_rektor_aláírási_20250801.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Darázs_Lénárd_rektori kinevezés_közjegyző.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE Alapító ok. változás (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE Alapító ok. változás.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE ÁFA nyilatkozat (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE ÁFA nyilatkozat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE-fonts (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE-fonts.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE_SZMSZ_II_250901.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE_rector_fejlec_EN_2023 (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ELTE_rector_fejlec_EN_2023.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/FW  adatvédelmi ismeretek munkatársaknak (egyetemi szabályzatok).msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/FW  adatvédelmi ismeretek munkatársaknak.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése (Nyomtatványok, meghatalm.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/FW_ munkaszám-igénylésnél személyi kifizetések körzeteinek feltüntetése.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Felhasználói leírás_fk_37 (lejárt papírok_dokumentumok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Felhasználói leírás_fk_37.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Felvételi javaslati lap_új belépő (személyi).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Felvételi javaslati lap_új belépő.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/H2020-HE budget planning (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/H2020-HE budget planning.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Hamar Imre_aláírási címpéldány (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Hamar Imre_aláírási címpéldány.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Jogosultsághoz IK (lejárt papírok_dokumentumok).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Jogosultsághoz IK.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Kari arculat (ELTE_kozponti_arculat).url
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Kari arculat.url
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Könyvelési utalvány sablon 2022 IK_220714085557 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Könyvelési utalvány sablon 2022 IK_220714085557.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Könyvelési utalvány sablon 2022 IK_220801 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Könyvelési utalvány sablon 2022 IK_220801.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/MINTA ÁLLOMÁNYBAVÉT. BIZONYLAT.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Meghatalmazás_dr Kisfaludy András (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Meghatalmazás_dr Kisfaludy András.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Megrendelési igény bejelentő_eszköz-szolg. beszerzés (egyéb - eszköz, szolgáltatás, ... - beszerz.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Megrendelési igény bejelentő_eszköz-szolg. beszerzés.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Melléklet (Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00.pdf) előnézete [PDF] 377 KB (Nyomtat.URL
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Melléklet (Csalasra_utalo_jelek_ismertetoje_COCOF_09_0003_00.pdf) előnézete [PDF] 377 KB.URL
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna aláírásminta (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna aláírásminta.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna meghatalmazas (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna meghatalmazas.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna_20150413_aláírási címpéldány (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mezey Barna_20150413_aláírási címpéldány.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Munkaszám igénylő lap egyéb munkaszámokhoz (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Munkaszám igénylő lap egyéb munkaszámokhoz.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Munkaszámigénylőlap (formanyomtatványok).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Munkaszámigénylőlap.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Mádlné Szőnyi Judit_20250801.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi (19_2019 kancellári utasítás).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Másolat eredetijeSzemelyi juttatas_HR terv MINTA_Burcsi.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/NKFIA_altalanos_palyazati_utmutato2019.07.01 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/NKFIA_altalanos_palyazati_utmutato2019.07.01.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Nftv_melléklet_2022dec_Hallgatók adatai.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38 (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Nyilatkozat pályázati munkaszámok zárásáról_fk_38.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/PM meghatalmazás (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/PM meghatalmazás.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/PappGábor_aláírásicímpéldány (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/PappGábor_aláírásicímpéldány.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Projektek megvalósítása során használt eljárások (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Projektek megvalósítása során használt eljárások.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Projektek megvalósítása során használt eljárások_2 (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Projektek megvalósítása során használt eljárások_2.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rektorhelyettes_Madlné meghat_250801tol.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rektori kinevezés 2017. (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rektori kinevezés 2017..pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rektori kinevezés 2017_hiteles_másolat (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rektori kinevezés 2017_hiteles_másolat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Reprezentáció táblázat 2022.01.01-től (Nyomtatványok, meghatalmazások, tudnivalók).xls
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Reprezentáció táblázat 2022.01.01-től.xls
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rikker Emília aláírásminta (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Rikker Emília aláírásminta.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Scheuer Gyula kinevezés_2023_2027 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Scheuer Gyula kinevezés_2023_2027.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ScheuerGyula_címpéldány_2021_10 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ScheuerGyula_címpéldány_2021_10.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szalay_meghatalmazas (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szalay_meghatalmazas.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szemelyi juttatas_HR terv MINTA (19_2019 kancellári utasítás).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szemelyi juttatas_HR terv MINTA.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szemelyi juttatas_HR terv MINTA_IK (19_2019 kancellári utasítás).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szemelyi juttatas_HR terv MINTA_IK.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szerződésindító (személyi 2).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Szerződésindító (személyi).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T01_ADATKEZELESI TAJEKOZTATO JELENTKEZŐK felvételizők részére (központi felvételi eljárás) 2024_.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T02_ADATKEZELESI TAJEKOZTATO felvetteknek es hallgatoi jogviszonyhoz_2024 06 17_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T03_PRIVACY NOTICE for admitted applicants and students_2024 06 17_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T04_ADATKEZELESI-TAJEKOZTATO-kozalkalmazottak reszere 2024 11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T05_adatkezelesi_tajekoztato_Megbizasi szerzodeshez_okt_es_okthoz_kapcs 20231211_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/T06_tanulmanyi szerzodeshez_adatkezelesi tajekoztato_2024 02 27_11 04.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Tajekoztato_az_indikativ_arajanlat_biztositasahoz (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Tajekoztato_az_indikativ_arajanlat_biztositasahoz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Tájékoztató kari és pályázati ügyintézési  folyamatokrol 2022.09.30 (kari eljárások).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Tájékoztató kari és pályázati ügyintézési  folyamatokrol 2022.09.30.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_5-2019 (IX.23)_Procurement procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_5-2019 (IX.23)_Procurement procedure.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_6-2019 (IX.23) Purchasing procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_6-2019 (IX.23) Purchasing procedure.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_Applicable national law on procurement (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_Applicable national law on procurement.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_Internal procedures on purchasing (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_Internal procedures on purchasing.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/_OLVASD_EL.txt
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_ (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_20170801 (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_20170801.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_ELTE_2023 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_ELTE_2023.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_ELTE_2024 (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/alapito_okirat_ELTE_2024.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/beszerzési eljárások (kari eljárások).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/beszerzési eljárások.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/bevétel_kiadás tervezés törvény (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/bevétel_kiadás tervezés törvény.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/cimpeldany karacsony (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/cimpeldany karacsony.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/családi tudakozó - ellátások és nyomtatványok.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/darazscimpmeghat (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/darazscimpmeghat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/dékáni fejléces_angol (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/dékáni fejléces_angol.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/dékáni fejléces_magyar_sablon (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/dékáni fejléces_magyar_sablon.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/eljárásrend_EFOP-3.6.3-...00002 (kari eljárások).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/eljárásrend_EFOP-3.6.3-...00002.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_cmyk_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_allo_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_cmyk_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_allo_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_cmyk_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_fekvo_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_cmyk_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_rgb_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_angol_hosszukas_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_arcualti_kezikonyv_monitornezet (ELTE_kozponti_arculat).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_arcualti_kezikonyv_monitornezet.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_fekvo_logo_rgb_arany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_fekvo_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_fekvo_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_fekvo_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_cmyk_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_hosszu_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_cmyk_logo_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_allo_rovid_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_cmyk_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_angol_fekvo_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_hosszu_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_cmyk_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_feher.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_fekete.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_kek.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_fekvo_rovid_logo_rgb_turkiz.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_kari_szinek_01 (IK új arculati elemek).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_ik_kari_szinek_01.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_altalanos_fejlecek_meghivok (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_altalanos_fejlecek_meghivok.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_logok (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_logok.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_prezentacio_sablon (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_prezentacio_sablon.zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_teams_hatter (1) (ELTE_kozponti_arculat).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/elte_kozponti_teams_hatter (1).zip
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/engedélykérelem munkábajárás (személyi).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/engedélykérelem munkábajárás.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/eper_palyazoi_felhasznaloi_kezikonyv_penzugyi_elszamolas_v14 (Nyomtatványok, meghatalmazások, tud.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/eper_palyazoi_felhasznaloi_kezikonyv_penzugyi_elszamolas_v14.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/erdody (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/erdody.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/erdodymeghat (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/erdodymeghat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/felveteli_javaslati_lap ÜRES minta (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/felveteli_javaslati_lap ÜRES minta.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/felveteli_javaslati_lap ÜRES minta_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/felveteli_javaslati_lap ÜRES minta_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/fk_2014_37 (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/fk_2014_37.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/fk_2014_38 (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/fk_2014_38.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra (19_2019 kancellári utasítás).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra_véleményezéssel_IK (19_2019 kancellári utasítás).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra_véleményezéssel_IK.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/folyamatábra_véleményezéssel_IK.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/gacser j meghatalmazasa (intézményi dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/gacser j meghatalmazasa.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/gfo17_07_struktura (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/gfo17_07_struktura.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kancellarcimpeldany (lejárt_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kancellarcimpeldany.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kozbeszerzesek tanacsanak utmutatoja (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kozbeszerzesek tanacsanak utmutatoja.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ku_2019_06_beszerzes_rendje (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ku_2019_06_beszerzes_rendje.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kérelem ÁKTH mentességre (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/kérelem ÁKTH mentességre.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/könyvelési utalvány rögzítéshez 2024_11_23.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/közérdekű info - rektori aláírás (intézményi dokumentumok).msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/közérdekű info - rektori aláírás.msg
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/mszám zárása_PN5801_2017 (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/mszám zárása_PN5801_2017.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/mszám zárása_PN5802_2017_Folyamatban (Nyomtatványok, meghatalmazások, tudnivalók).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/mszám zárása_PN5802_2017_Folyamatban.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/munkaszámigénylő_20240222 (formanyomtatványok).xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/munkaszámigénylő_20240222.xlsx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/orosz eva cimp (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/orosz eva cimp.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/orosz eva meghat (lejárt papírok_dokumentumok).pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/orosz eva meghat.pdf
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/publikációs támogatásigénylő lap_doktori iskola (egyéb - eszköz, szolgáltatás, ... - beszerzés).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/publikációs támogatásigénylő lap_doktori iskola.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/rektori fejléces_angol (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/rektori fejléces_angol.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/rku_2015_04_1m - átláthatósági (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/rku_2015_04_1m - átláthatósági.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/személyi adatlap oktatói álláspályázathoz (személyi).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/személyi adatlap oktatói álláspályázathoz.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/szerződésindító (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/szerződésindító.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/szminta_megbizasi_szerzodes_melleklet_nelkul (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/szminta_megbizasi_szerzodes_melleklet_nelkul.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/számviteli bizonylat_üres (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/számviteli bizonylat_üres.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/transparency declaration (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/transparency declaration.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Értékelési adatlap_minta (ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/Értékelési adatlap_minta.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/átadás átvételi jgyk_sw_MOBOT_v0 (formanyomtatványok).doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/átadás átvételi jgyk_sw_MOBOT_v0.doc
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ösztöndíj - törvényi háttér.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ösztöndíj-protokoll (hallgatói ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ösztöndíj-protokoll (ösztöndíj).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/ösztöndíj-protokoll.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/úti beszámoló üres (formanyomtatványok).docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Nyomtatványok/úti beszámoló üres.docx
+07_ADMINISZTRACIO_ES_IRATKEZELES/Általános/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/1_m_engedély_kérelem_hivatali célú használat.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/2_3_m_szkhelyhasználati engedély_kerelem.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/3-2023_e-hazautaz_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/3-2023_e-hazautaz_kerelem_eng.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/3-2023_e-munkaba_jaras_kerelem_eng (3_2023_kancellari_korlevel_mod_munkabajaras).doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/3-2023_e-munkaba_jaras_kerelem_eng.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/3_m_engedély_kérelem_magáncélú használat.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/Diasor ELTE_2025_ősz_1.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/_2017_ku_hivatali gépjármu használatáról_0328.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/e-hazautaz_kerelem_eng.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/e-munkaba_jaras_kerelem_eng.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/engedélykérelem munkábajárás (személyi).doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/engedélykérelem munkábajárás.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/kérelem ÁKTH mentességre (Nyomtatványok, meghatalmazások, tudnivalók).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/kérelem ÁKTH mentességre (__TUDÁSTÁR).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/kérelem ÁKTH mentességre.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/rku_2015_04_1m - átláthatósági (formanyomtatványok).doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Beadványok/rku_2015_04_1m - átláthatósági.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/3.5_QNL_Dékáni határozat.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat (4_ösztöndíj).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat (hallgatói ösztöndíj 2).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat (hallgatói ösztöndíj).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat (ösztöndíj 2).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat (ösztöndíj).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/5_QNL_Dékáni határozat.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/FW  home office munkavégzés.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/Jogi monitoring_ Módosultak a távmunkavégzés szabályai - Adózóna_hu.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/dékáni fejléces_magyar_sablon.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/home office munkavégzés.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/jogi monitoring Home office - avagy munkavégzés otthonról - A jelenség munkajogi megítélése és szabál.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/jogi monitoring MUNKAVÉGZÉS KORLÁTOKKAL - A MUNKAVÁLLALÓ SZEMÉLYISÉGI JOGAINAK KORLÁTOZÁSA AZ ÚJ MT.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/jogi monitoring Munkavégzés munkaidőn túl - Amit a rendkívüli munkaidőről és a túlmunkáról tudni érde.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/kiutazási engedély és határozat - oktatóknak, TKPseknek, KDP-seknek.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/megall otth mvegzes.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Határozatok/megállapodás otthoni munkavégzésről.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/2021-1.2.3-EU_KP_palyazati_felhivas.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/2024-es felhívások_ CL3.pptx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/Általános Útmutató a Felhívásokhoz_2127_4_20220930-1.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/Diasor ELTE_2025_ősz_2.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/ERC presentation Roundtable Discussion HUN-REN NCP Janka Matrai.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/ERC_StG_2024_B1_FINAL1.rtf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/ERC_StG_2024_B2_FINAL.rtf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/HI_letter ERC-2024-StG_CoG_AdG.rtf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/HI_letter ERC-2024-StG_CoG_AdG_.rtf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/HU-SK CBC 2024 felhivas ptioritasok.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/af_he-erc-stg_en.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/illetőségiazolás_15308744_8119743122.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/information-for-applicants_he-erc-stg-cog_en.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/projekt_2024_palyazati_felhivas_honlapra-linkekkel (202407).pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/projekt_2024_palyazati_felhivas_honlapra-linkekkel.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/templates (3).zip
+08_HIVATALOS_IRATOK_ES_IKTATAS/Hivatalos levelek/wp_horizon-erc-2024_en.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/1. teljesítésigazolás_új belépő kutato_komplex_több forrásból_IK.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/240220 Támogató tartalmú közbeszerzési záró tanúsítvány.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/3.teljesítésigazolás_kutato_berbeszamítas es ker.kieg_komplex_IK.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/4.teljesítésigazolás_rendszeres ker.kieg (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/4.teljesítésigazolás_rendszeres ker.kieg.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/4.teljesítésigazolás_rendszeres ker.kieg_IK (19_2019 kancellári utasítás).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/4.teljesítésigazolás_rendszeres ker.kieg_IK.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/7_m_Teljesítésigazolás minta.doc
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/FYI Munkáltatói igazolások AUTOMATIKUSAN.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Jogi monitoring változás a kereső képtelenség igazolásban.msg
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/PPT_GH_2024.09.30_Melinda.pptx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Részvételi_Igazolás_DCS-előadói_Bencze B.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Részvételi_Igazolás_ELTE_EFOP_szervezői (UTAZAS).docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Részvételi_Igazolás_ELTE_EFOP_szervezői.docx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Teljesítésigazolás feladat és minta (2_2 feladat).pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Teljesítésigazolás feladat és minta.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Teljesítésigazolás forrásszöveg (2_2 feladat).txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Teljesítésigazolás forrásszöveg.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/Tájékoztató az AVDH használatáról_22.06.30.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/_OLVASD_EL.txt
+08_HIVATALOS_IRATOK_ES_IKTATAS/Igazolások/oltás igazolás.pdf
+08_HIVATALOS_IRATOK_ES_IKTATAS/Általános/2021_03_17.pptx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Általános/5_m_A hivatali gépjárművek jegyzéke.xlsx
+08_HIVATALOS_IRATOK_ES_IKTATAS/Általános/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/1-Myths-and-Facts-About-AI-tools.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/2-EFFECTIVE-PROMPTS.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/6 - Gantt chart.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/E+KA2_Budget_design_Steps of the process.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/ELTE-fonts (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/ELTE-fonts.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/ELTE_IK_ppt_template_2023.pptx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/FULL-The-importance-of-Mastering-European-Project-Design-and-Management-by-the-AI (1).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/IK_arculati_elemek_2023.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/INDCOR presentation Agnes Marc 2021.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Interreg_CE_financial_guidelines_2022_ELTE.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Kari arculat (ELTE_kozponti_arculat).url
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Kari arculat.url
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/PM session_project design.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Part-4-ELIGIBILITY-OF-EXPENDITURE_2nd-Call.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Project Design 2024 _.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Project Design 2025.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/Project_design_board 2025.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_arany (elte_magyar_allo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_feher (elte_magyar_allo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_fekete (elte_magyar_allo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_kek (elte_magyar_allo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_allo_rovid_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_cmyk_logo_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_cmyk_logo_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_cmyk_logo_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_cmyk_logo_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_rgb_logo_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_rgb_logo_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_rgb_logo_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_budapest_rgb_logo_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_arany (elte_angol_allo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_feher (elte_angol_allo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_fekete (elte_angol_allo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_kek (elte_angol_allo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_allo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_budapest_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_arany (elte_angol fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_feher (elte_angol fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_fekete (elte_angol fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_kek (elte_angol fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_arany (elte_angol_hosszukas_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_feher (elte_angol_hosszukas_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_fekete (elte_angol_hosszukas_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_kek (elte_angol_hosszukas_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_arany (elte_angol_hosszukas_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_arany (jav).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_feher (elte_angol_hosszukas_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_feher (jav).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_fekete (elte_angol_hosszukas_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_fekete (jav).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_kek (elte_angol_hosszukas_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_kek (jav).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_angol_hosszukas_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_arany (elte_magyar_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_feher (elte_magyar_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_fekete (elte_magyar_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_kek (elte_magyar_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_hosszukas_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (2023_03_27).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_hosszu_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher másolata.eps
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher másolata.svg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher.eps
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_feher.svg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete másolata.eps
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete másolata.svg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete.eps
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_fekete.svg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_cmyk_logo_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_allo_rovid_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_cmyk_logo_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_cmyk_logo_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_cmyk_logo_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_cmyk_logo_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_rgb_logo_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_rgb_logo_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_rgb_logo_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_allo_rgb_logo_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_feher (ik_angol_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (2023_03_27).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 4).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 4).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 4).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_angol_fekvo_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_kek_turkizzel_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_kek_turkizzel_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_turkiz_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_turkiz_kekkel_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_turkiz_kekkel_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_disz_fejlec_turkiz_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_fekete_logo_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_fekete_logo_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_lableccel_fekete_logo_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_lableccel_fekete_logo_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_lableccel_szines_logo_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_lableccel_szines_logo_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_szines_logo_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fejlec_szines_logo_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (2023_03_27).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_hosszu_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (2023_03_27).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo 2).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo 2).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo 3).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz másolata.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz másolata.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_fekvo_rovid_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_kari_szinek_01 (IK új arculati elemek).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_kari_szinek_01 (IK_arculati_elemek_2023).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_kari_szinek_01.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_1_adat_1_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_1_adat_1_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_1_adat_2_sorban_fekte.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_1_adat_2_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_2_adat_2_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_2_adat_2_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_2_adat_4_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_levelpapir_2_adat_4_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_prezi_sablon_angol_02 (1).pptx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_prezi_sablon_magyar_02 (1).pptx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_kek_turkizzel_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_kek_turkizzel_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_turkiz_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_turkiz_kekkel_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_turkiz_kekkel_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_ik_szines_fejlec_turkiz_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_fejlecek_meghivok (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_fejlecek_meghivok.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_levelpapir_egyszerusitett_angol_1.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_levelpapir_egyszerusitett_angol_2.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_levelpapir_egyszerusitett_magyar_1.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_altalanos_levelpapir_egyszerusitett_magyar_2.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_levelpapir (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_levelpapir.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_teams_hatter (1) (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_teams_hatter (1).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_vezetoi_levelpapir_diszito_margoval_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_vezetoi_levelpapir_diszito_margoval_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_vezetoi_levelpapir_egyszerusitett_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_kozponti_vezetoi_levelpapir_egyszerusitett_magyar.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_arany (elte_magyar roviditett_fekvo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_feher (elte_magyar roviditett_fekvo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_fekete (elte_magyar roviditett_fekvo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_kek (elte_magyar roviditett_fekvo_logo_cmyk).ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_cmyk_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_rgb_arany.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_rgb_feher.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_rgb_fekete.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/elte_rovid_fekvo_logo_rgb_kek.ai
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/fejléces dékáni angol sablon.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/fejléces dékáni sablon.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/levelpapir.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/teams-hatter.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Arculati anyagok/~$te_ik_levelpapir_1_adat_1_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Adatvédelmi tájékoztató  Ösztöndíj Programhoz kapcsolódó adatkezelésekről.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_László_címpéldány_2021_10 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_László_címpéldány_2021_10.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_László_kinevezés_20210801_20250731 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_László_kinevezés_20210801_20250731.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_aláírási_címpéldány (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Borhy_aláírási_címpéldány.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs Lénárd (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs Lénárd (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs Lénárd nyilvántartásba vétele_MÁK.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs Lénárd.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs_Lénárd_rektor_aláírási_20250801 (2025.08.01-től hatályos).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs_Lénárd_rektor_aláírási_20250801.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Darázs_Lénárd_rektori kinevezés_közjegyző.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE Alapító ok. változás (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE Alapító ok. változás.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_Esélyegyenlőségi Terv.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_IFT_elfogadó.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_aláírási címpéldány_GácserJózsef_igazgató (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_aláírási címpéldány_RozgonyiMiklós_gazdasági főigazgató (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_aláírásicp-kancellár (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_aláírásicp-rektor (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_cimpeldany_rektor_kancellar (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rector_levelpapir_2023_EN (levélpapírok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rector_levelpapir_2023_EN.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rektor_levelpapir_2023_HU (levélpapírok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rektor_levelpapir_2023_HU.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rektor_levelpapir_plain_2023 (intézményi dokumentumok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ELTE_rektor_levelpapir_plain_2023.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/FEJLÉCES PAPÍR dékán (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/FEJLÉCES PAPÍR dékán.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Felhasználói leírás_fk_37 (lejárt papírok_dokumentumok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Felhasználói leírás_fk_37.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Hamar Imre_aláírási címpéldány (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Hamar Imre_aláírási címpéldány.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Jogosultsághoz IK (lejárt papírok_dokumentumok).xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Jogosultsághoz IK.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/KutMen_operativ_csoport_elerhetosegek.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Meghatalmazás_dr Kisfaludy András (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Meghatalmazás_dr Kisfaludy András.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna aláírásminta (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna aláírásminta.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna meghatalmazas (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna meghatalmazas.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna_20150413_aláírási címpéldány (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mezey Barna_20150413_aláírási címpéldány.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mádlné Szőnyi Judit_20250801 (2025.08.01-től hatályos).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Mádlné Szőnyi Judit_20250801.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/PM meghatalmazás (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/PM meghatalmazás.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/PappGábor_aláírásicímpéldány (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/PappGábor_aláírásicímpéldány.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Plesoczki_Mihaly_meghatalmazás.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektorhelyettes_Madlné meghat_250801tol (2025.08.01-től hatályos).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektorhelyettes_Madlné meghat_250801tol.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektori kinevezés 2017. (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektori kinevezés 2017..pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektori kinevezés 2017_hiteles_másolat (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rektori kinevezés 2017_hiteles_másolat.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rikker Emília (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rikker Emília aláírásminta (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Rikker Emília aláírásminta.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Scheuer Gyula kinevezés_2023_2027 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Scheuer Gyula kinevezés_2023_2027.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ScheuerGyula_címpéldány_2021_10 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ScheuerGyula_címpéldány_2021_10.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Szalay_meghatalmazas (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Szalay_meghatalmazas.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/a fejléces (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/a fejléces.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_ (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_20170801 (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_20170801.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_ELTE_2023 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_ELTE_2023.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_ELTE_2024 (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/alapito_okirat_ELTE_2024.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/borhy221010 (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/cimpeldany darazs 2021 (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/cimpeldany karacsony (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/cimpeldany karacsony.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/cimpeldanyok_eptk_2021 (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/cimpeldanyokeptk_2_ (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/darazscimpmeghat (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/darazscimpmeghat.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/dékáni fejléces_angol (levélpapírok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/dékáni fejléces_angol.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/dékáni fejléces_magyar_sablon (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/dékáni fejléces_magyar_sablon.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_arcualti_kezikonyv_monitornezet (ELTE_kozponti_arculat).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_arcualti_kezikonyv_monitornezet.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_1_sorban_fekete (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_1_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_1_sorban_szines (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_1_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_2_sorban_fekte (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_2_sorban_fekte.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_2_sorban_szines (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_1_adat_2_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_2_sorban_fekete (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_2_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_2_sorban_szines (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_2_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_4_sorban_fekete (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_4_sorban_fekete.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_4_sorban_szines (IK_levelpapir_2023.05).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/elte_ik_levelpapir_2_adat_4_sorban_szines.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/eptkcimpeldanyok240618.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/erdody (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/erdody.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/erdodymeghat (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/erdodymeghat.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fejléces dékáni angol üres (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fejléces dékáni angol üres.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fejléces papír GH (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fejléces papír GH.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fk_2014_37 (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fk_2014_37.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fk_2014_38 (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/fk_2014_38.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/gacser j meghatalmazasa (intézményi dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/gacser j meghatalmazasa.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/gacser_jozsef_meghatalmazasa.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/ik_email_alairas.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/kancellarcimpeldany (lejárt_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/kancellarcimpeldany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/közérdekű info - rektori aláírás (intézményi dokumentumok).msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/közérdekű info - rektori aláírás.msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/meghatalmazás_elszámolás (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/meghatalmazás_elszámolás.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/orosz eva cimp (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/orosz eva cimp.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/orosz eva meghat (lejárt papírok_dokumentumok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/orosz eva meghat.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/rektori magyar (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/rektori magyar.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/rozgonyigacser221010 (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/scheuer221010 (old).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Új angol rektor1 (levélpapírok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Intézményi adatok/Új angol rektor1.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/EUfunded_logo_en.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/HEI Initiative - Pilot Call for Proposals - Info Session Webinar - 14 April 2021  13 30 – 14 45 CET - Powe.msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/Thank you for participating in the How much does it COST to bring researchers and innovators together webi.msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_allo_rovid_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_cmyk_logo_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_cmyk_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_cmyk_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_cmyk_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_rgb_logo_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_rgb_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_rgb_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_budapest_rgb_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_allo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_budapest_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_arany (jav).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_feher (jav).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_fekete (jav).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_kek (jav).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_angol_hosszukas_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_hosszukas_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_hosszu_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_cmyk_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_cmyk_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_cmyk_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_cmyk_logo_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_allo_rovid_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_cmyk_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_cmyk_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_cmyk_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_cmyk_logo_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_rgb_logo_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_rgb_logo_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_rgb_logo_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_allo_rgb_logo_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_feher (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_angol_fekvo_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_kek (2024_Bizottsag_sablon_dok).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_hosszu_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_cmyk_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_ik_fekvo_rovid_logo_rgb_turkiz.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_kozponti_logok (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_kozponti_logok.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_arany (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_feher (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_fekete (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_kek (elte_magyar roviditett_fekvo_logo_cmyk).pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_cmyk_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_rgb_arany.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_rgb_feher.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_rgb_fekete.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/elte_rovid_fekvo_logo_rgb_kek.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Logók/logok.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2022_Bizottsag_sablon_dok.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2023_timesheet_EIT.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2024_timesheet_EIT.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2024_timesheet_template_DigitalEDIH.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2025_timesheet_EIT.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/2025_timesheet_template_DigitalEDIH.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/4-2022 (X.24) RK együttes utasítás_3_csatolm_mod_zba.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/4-2022 (X.24) RK együttes utasítás_melleklet_mod_20230701_v2_zba.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2022 BEREK_2024.09.11-től hatályos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2022 BEREK_2025.11.19.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2024_BEREK_2024.09.11-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2024_BEREK_2025.11.19-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2024_BEREK_2026.02.09-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2026_BEREK_2026.08.01-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ADATLAP_2026_ÓRABEREK_2026.08.01-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/BB_jkv_ELTE_2021_134 Szerver beszerzés az IK részére kari forrás.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek (2022_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek (HATÁLYOS_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek (IK_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Biralando_szemely_kotelezo_tartalmi_elemek_regi.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo (2022_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo (HATÁLYOS_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo (IK_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_egy_alairo_regi.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Bizottsag_letrehozasa_sablon_tobb_alairo.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Doc_sablon_uj (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Doc_sablon_uj.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Előirányzat módosítás sablon.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/FKR_05 Rendszeres tobblet_teljesitesig_sablon_projekt.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/FYI adatvédelmi sablonok.msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Giro_kérés_kozalkalmazott_sablon.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/IK arculati elemek_ sablonok_ Teams tájékoztatás.msg
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Indito_adatlap_2021_134 IK.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/KoltsegvetesTervezes_Sablon.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Koztes BB jkv[Kelt_nyomda_2019].docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Koztes Döntés[Kelt_nyomda_2019].docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Könyvelési utalvány sablon 2022 IK_220714085557 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Könyvelési utalvány sablon 2022 IK_220714085557.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Könyvelési utalvány sablon 2022 IK_220801 (Nyomtatványok, meghatalmazások, tudnivalók).xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Könyvelési utalvány sablon 2022 IK_220801.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/MUNKAIDO_NAPTAR_2024_officina_hu.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Munkacsoport létrehozása.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Munkaido-naptar2025.pdf
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Munkakori_leiras_kieg_sablon_2024.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Munkakori_leiras_kutato_sablon_angol.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon (2022_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon (HATÁLYOS_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon (IK_SABLONOK).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Osszeferhetetlensegi_sablon_regi.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektalapu_berszab_csokkentes (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektalapu_berszab_csokkentes.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektalapu_berszab_csokkentes_regi.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektalapu_berszabalyozas_eljarasrend_regi.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben fogl_adatlap_ORABER.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben fogl_adatlap_ORABER_2024 BEREK_2024.09.11-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos (HATÁLYOS_SABLONOK).xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben fogl_adatlap_ORABER_2024 BEREK_2025.11.19-től hatalyos.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_2024_sablon_nemzarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_2024_sablon_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_JELSZO (2024_Bizottsag_sablon_dok).docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_JELSZO.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_egy_alairo.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_FTE_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_egy_alairo_indoklas_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_egy_alairo_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_tobb_alairo.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_tobb_alairo_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_zarolt.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Projektben_fogl_adatlapja_sablon_zarolt_20231017ig.xlsx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/_OLVASD_EL.txt
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/dékáni fejléces_magyar_sablon (formanyomtatványok).doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/dékáni fejléces_magyar_sablon.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/elte_kozponti_prezentacio_sablon (ELTE_kozponti_arculat).zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/elte_kozponti_prezentacio_sablon.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/socail_media_template.zip
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Összeférhetetlenségi_Mihucz Bernadett.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/Összeférhetetlenségi_SA.docx
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ösztöndíj_Jegyzőköny.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Sablonok/ösztöndíj_Értékelési és bírálati adatlap.doc
+08_INTEZMENYI_ADATOK_ES_ARCULAT/Általános/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/!!!!_HowToWriteAMiny_segédlet projektben résztvevőknek.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/00_6. Kutatásmenedzsment szakmai nap_NKFIH.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/20240522 Az európai kutatásértékelés reformfolyamatáról.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Critical technology areas.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/EECARO Factsheet_September 2024.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/EECARO_Membership_Application Form_2025.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Fw_ Research Security - EECARO_ who we are and what we do for the Hungarian research community.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Fw_ kutatásbiztonsági útmutató EU-n kívüli utazásokhoz .msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/IK Szervezeti kódok_210323150715.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/JankaSaraMolnar_Mecenatura_2024.05.09.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Jogi monitoring_ Napjainkban még mindig a klasszikus kötött munkarend a legáltalánosabban elterjedt a munka.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/KUTATÁSMENEDZSMENT OPERATÍV CSOPORT 3. ülés - összefoglaló.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/KissLaszlo_Mecenatura_2024.05.09.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/KutMen_operativ_csoport_elerhetosegek.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatasi beszamolo SZH_1merf.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatasi_adatok_ELTE_teljes_2024_0606.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatásbiztonság - együttműködés kínai partnerekkel .msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatási adatkezelés.url
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatásmenedzsment Operatív Csoport 2.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Kutatásmenedzsment Operatív Csoport 3.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/MATE_20241004_Ai-C.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/MEMO_MTU_20231128.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Mecenatura_2024.05.09.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Prezentáció Kocsis-Kiss Mónika _Kutatásmenedzsment nap október 1.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/SZJA tv adómentes juttatás 2024.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/Szervezetkód szerinti szétbontás_2025.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/TéT előadás 2026. 05. 20..pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/___Szervezetkód szerinti szétbontás_2025.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/doc03167720231025144454.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/document (46).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/eu-recommendations-on-tackling-foreign-interference-in-research-and-innovation-implications-for-european-re.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/futasi_eredmeny_minta_1_neuronhalok.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/futasi_eredmeny_minta_2_klaszter.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/futasi_eredmeny_minta_3_klaszter_pontok.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/gazdalkodasi_es_letszamadatok_2022-2023.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/infó.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/kutatasi terv (uniós állampolgár felvétele).docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/kutatasi terv.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/megbizas_kutatas (1).doc
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/memo_kutatásmenedzsment szakmai nap.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/oktatoi szintek__220927114253.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/ru_2017_05.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/tervező tábla.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/tudományos-szakmai komplexitás meghatározásához objektív kritériumrendszer.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/~$MO_MTU_20231128.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/ösztöndíj-protokoll (hallgatói ösztöndíj).docx
+09_KUTATAS_ES_OPEN_SCIENCE/Kutatások/ösztöndíj-protokoll.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/1.2023-CHARM-EU-Open-Science-Day_Balazs-Aczel.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/12 RMA_integrity_ethics.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/2. Kutatásmenedzsment szakmai nap - előadások és további információk.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/2023128_MTUkutmenkonferencia_eloadoi_ppt_NKFIH_SchenkB.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/2_10.50-11.20_Sabine Avellaneda_UMontpellier.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/2_10.50-11.20_Sabine-Avellaneda_UMontpellier.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/2_Kutatasmenedzsment_szakmai_nap_PPT_20240320_final.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/4.CHARM-EU-OS-Day-Next-Gen-OS-Metrics-090623_Niamh-Brennan-min_compressed.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/5_How to choose licenses.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/7.-FAIR-Data-Management_Tamas-Nagy.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Annex-II-level-A-Glossary-REVISION.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/BorzaBeatrix_Widening_destination1_2021.03.18.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/BorzaBeatrix_Widening_destination3_2021.03.18.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/COST tajekoztato_2023.06.27.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Consensus Document_ Hungary_v2_20231219_GyZ.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Consensus Document_ Hungary_v2_20231219_GyZ_HZs_TV.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Consensus Document_ Hungary_v2_20231219_GyZ_HZs_TV_KZs.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/EARMA_2025_UC3M.pptx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/EDF tematika kivonat.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/From academic influence to societal impact HUN Sep 2026.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/HUN-REN_CoARA_OpenMic2_20241001.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/IGLO végrehajtási munkacsoport1119.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/KUTATÁSMENEDZSMENT OPERATÍV CSOPORT  szept. 17-i ülés összefoglaló FRISS INFORMÁCIÓK .msg
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/MohacsiJanos_KIFU_overview_openscience2023.03.23.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Prezentáció_OSIRIS_projekt_VM.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Stakeholder_engagement.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Tamas_Nagy_Open-data-and-version-control_OS-training-20-May-2025.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/email.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/national project references_technician.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/ÖSSZEFOGLALÓ  Kutatásmenedzsment Operatív Csoport 2. ülés.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Nemzetközi kutatások/Összefoglaló_KutMen_OpCsop_2023_10_25.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/10_RMA VISIT_Open Access at KU Leuven.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/1_Kenneth Massaug_2023-10-26_TORCH_OS-Training.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/20220915 Open Science Laura Mesotten.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/2_10.50-11.20_Sabine Avellaneda_UMontpellier.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/3_CHARM_Intro to Open Science 26 Oct 2023 (2nd CHARM-EU Open Science Day).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/3_CHARM_Intro to Open Science 26 Oct 2023.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/4_Niamh Brennan_TORCH OS Training Budapest 261023 1.2.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/5. nem ezt adta elő_Open access and data management.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/5. újabb Open access and data management.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/5_How to choose licenses.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/FW_ Presentation materials and short survey about the 2nd CHARM-EU Open Science Day.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/Kutatási adatok kezelése kutatási adatkezelési terv (DMP) március 25..msg
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/NKKP_24_Research_Data_Management_Plan_LI_v01.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/Open Science - CHARM-EU.url
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/Open science slides.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Open science/open science memo_zba.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/3_2025_sz_dékáni utasítás_publikációs költségek.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Adatto-tanulmany.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Bencsik Gergely (Informatika) (MTMT).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK (2024 ter.doc
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK.doc
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Hegyi Barbara (közgazdaságtudomány, regionális tudomány) (MTMT).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Hitek és tévhitek a videókonferenciák körül.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Istenes Zoltán (Informatika) (MTMT).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Jogosultsághoz IK (lejárt papírok_dokumentumok).xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Jogosultsághoz IK.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Konferencia szervezés ÁFA (__TUDÁSTÁR).docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Konferencia szervezés ÁFA.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Publikáció vagy szabadalom 2.előadás SZERDA.msg
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/T06_tanulmanyi szerzodeshez_adatkezelesi tajekoztato_2024 02 27_11 04.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT).pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/_ELTE_ROO_I_Annex3.C.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/_OLVASD_EL.txt
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/excel5_gyakorlas.xlsx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/folyoiratcikk-minta.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/folyóiratcikk-kiindulás.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/folyóiratcikk-vázlat.pdf
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/publikációs támogatásigénylő lap_doktori iskola (UTAZAS).docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/publikációs támogatásigénylő lap_doktori iskola (egyéb - eszköz, szolgáltatás, ... - beszerzés).docx
+09_KUTATAS_ES_OPEN_SCIENCE/Publikációk/publikációs támogatásigénylő lap_doktori iskola.docx
+09_KUTATAS_ES_OPEN_SCIENCE/Általános/Függelék_TELJESÍTMÉNYÉRTÉKELÉS ÉS A TUDOMÁNYOS MUNKAKÖRÖKBEN ALKALMAZOTT KÖVETELMÉNY IRÁNYELVEK.doc
+09_KUTATAS_ES_OPEN_SCIENCE/Általános/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Belső kommunikáció/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/FW_ HR Hírlevél (2023_05_11_) (SZEMÉLYI segédletek).msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/FW_ HR Hírlevél (2023_05_11_).msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/HR Hírlevél (2023.05.11.).msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/PÁK_nemzetközi hírlevél 6 (202407).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/PÁK_nemzetközi hírlevél 6.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Hírlevelek/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/0 Welcome at KU Leuven_SarahDeBaets (1).pptx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/07.11_Digital Europe Programme info nap_OK.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/14_HORIZON-HORIZONTAL-2026-2027_11_10_2025.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/1_Kenneth Massaug_2023-10-26_TORCH_OS-Training.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2021-annual-work-programme-pilot-projects-preparatory-actions-c2021-1658.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2021-erasmusplus-programme-guide_v2_hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/20220916 PhD programmes.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023 Erasmus+Programme Guide_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_09_08_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_09_13_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_10_08_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_10_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_10_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_10_10_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_10_13_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_11_08_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_11_10_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_05_11_13_45_KDKMT_Jász-Nagykun-Szolnok_online_01_Meghivo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_Erasmus+Programme Guide_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2023_Erasmus+Programme Guide_hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2024-Erasmus+Programme-Guide_EN (Erasmus+).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2024-Erasmus+Programme-Guide_EN (Riga_Day3_).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2024-Erasmus+Programme-Guide_EN.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2025_erasmus-programme-guide_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2026_programme-guide-2026_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2026_programme-guide-2026_hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2027 annual work programme.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2_EITDigital_eBIZ.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/2nd Call for Proposals – Interreg Programme Slovenia–Hungary 2021–2027.zip
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/3_CHARM_Intro to Open Science 26 Oct 2023.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/3_m kk_bérleti díj_rendezvényhasználati díj.xlsx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/4_Niamh Brennan_TORCH OS Training Budapest 261023 1.2.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/8_m_Rendezvény engedélyezése_igenybejelento.xlsx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/9_m_szminta_ideig_terulethasz_rendezvények.doc
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/AT01_RENDEZVENY_KEPZES_ADATKEZELESI TAJEKOZTATO MINTA 20230525_11 04.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Adatto-tanulmany.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Adattudomany_alapjai_I.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Adattudomany_alapjai_II.pdf.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Adatvédelmi tájékoztató  Ösztöndíj Programhoz kapcsolódó adatkezelésekről.doc
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Belepo_kartyak_2025_tavasz_RMG.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/CBDC_China.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/DigitalTech_EDIH_HU_intro-3.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Digitális Európa Program - Információs Nap - 2023  július 25  - előadás anyagok.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Digitális Európa Program Információs Nap - előadások és felvétel.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Diploma tezis jobb kamrai szegmentacio BenceJ.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/EDF Work Programme 2024 Part I.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/EDF Work Programme 2024 Part II.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/ELTE_KK_2021-posterAAK.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/ERC rendezvény (2025. október 22.) - Prezentáció.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/EUSurvey - Survey_privacy.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Erasmus+Programme Guide2023_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW  Jelentkezés elfogadása - Horizont Európa projektmenedzsment - 2021 november 15-16  - program és.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW_ APOLLO2028 - Invitation to the 3rd in person meeting in Milan.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW_ ELTE Lágymányosi Campus _belsős_ rendezvények.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW_ INVITATION TO TWO EDITIONS OF OUR ONE HOUR WITH EUROPE WEBINAR｜Magda De Carli and Eszter Lakos.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW_ Invitation to the Master School Communication & Dissemination meeting - Jan 31st.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FW_ Invitation to the event _Readiness.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/FeherDavid-szakdolgozat.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Friss HE munkaprogram tervezet.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Funding programmes in research.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Fw_ összefoglaló anyagok az MSCA programok változásairól .msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Gamma sugár szimuláció.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-CL2-2025_10_29_2024.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-EIE-2026-2027_11_10_2025.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-INFRA-2026-2027 (1).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-MISS-2026-2027_11_10_2025_0.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-MSCA-2026-2027_final.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-NEB-2026-2027_11_10_2025.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-WIDERA-2026-2027_11_07_2025.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/HORIZON-WIDERA-2026-2027_11_07_2025.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Horizont Európa program_workshop az értékelési újdonságokról_20210907.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Hírek a Horizont Európa programmal kapcsolatban.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Interreg Programme Slovenia–Hungary 2021–2027 2nd Call for Proposals - Concep Note.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Link to your draft contribution.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/MFOI_Digitális Európa Program_Információs Nap_március 27_.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Magasszintű hazai nyitóesemény a Horizont Európa keretprogramról -online webinárium.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/MedisoReport.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Meghívó feladat és minta (05.27.alkalom).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Meghívó feladat és minta (1_3 feladat).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Meghívó feladat és minta.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Meghívó forrásszöveg (05.27.alkalom).txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Meghívó.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/NKFIH _ Személyi költségek elszámolása a Horizont Európa programban – milyen változások jönnek_.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Note_EIT and KICs transition to the Horizon Europe framework programme.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Nyisztor Tamás - MK - programbizottsági tag - előadás anyaga -20230725.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Official Horizon Europe work programmes now due in May _ Science_Business.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/PalTamas-MACS.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Part-1-ABOUT-THE-PROGRAMME_for-2nd-Call.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/PisoniMolnarTarcsi.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Program - MSCA webinar - NKFIH - 2021.07.13.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Programme RSW2022 for participants.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Programme of Events.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Proposed method for Schema Mapping.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Rendezvény Adatlap 300 fő felett.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Rendezvény adatlap 300 fő alatt.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Right Ventricle Segmentation with Machine Learning.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Security_in_federated_learning.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Spect kepalkotas.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/SzakmaiOFRovid_Kieg 0217 .pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/TORCH Second OS training_programme.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Widening participation_Program_2021.07.22_NKFIH.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/Widening program_memo.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/_RMG_MEMO_EGYBEN_2026_04_01ig.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/anyagok itt.msg
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/earma-conference-prague-2023_d6176cbcc938f38ce80dfe184ab62bf7.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/elte_kozponti_altalanos_fejlecek_meghivok (ELTE_kozponti_arculat).zip
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/elte_kozponti_altalanos_fejlecek_meghivok.zip
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/h2020-indicativ audit programme_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/meghívó forrásszöveg (1_3 feladat).txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/meghívó forrásszöveg.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/memo1_2_59.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/memo6_2_129.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/programme-guide-erasmus-27_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/programme-guide_horizon_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/programme-guide_horizon_v1.5_en (archiv).pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/programme-guide_horizon_v1.5_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/tervezett program_24_01_19.pptx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-1-general-introduction_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-10-european-innovation-ecosystems_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-11-widening-participation-and-strengthening-the-european-research-area_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-12-missions_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-13-new-european-bauhaus-facility_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-14-horizontal-activities_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-2-marie-sklodowska-curie-actions_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-3-research-infrastructures_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-4-health_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-6-civil-security-for-society_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-7-digital-industry-and-space_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-9-food-bioeconomy-natural-resources-agriculture-and-environment_horizon-2026-2027_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Rendezvények/wp-horizontal-expenditure_horizon-euratom-2025-2026_en.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/1,2 milliárdos fejlesztés indulhat az ELTE-n - ProfitLine.hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/ELTE - Pannon Novum.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/ELTE 1200 millió forintos fejlesztés – Infovilág.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/ELTE arccal a jövő felé (x) - Portfolio.hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/ELTE arccal a jövő felé - Pannon Novum.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/EPTK_szakmai_reszbeszamolo_KK_HP alairt vegl.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/FRISSS.hu ...minden Szombathelyről és környékéről  1,2 miliárdos fejlesztés indulhat az ELTE-n.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Innovatív fejlesztések az ELTE-n – Interjú Horváth Zoltánnal a Szoftver- és Adatintenzív Szolgáltatások Ko.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Kompetenciaközpont az ELTE-n.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/LencsesMate-szakdolgozat.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Milliárdos összeg kompetenciaközpontra  [-] mínuszos.hu.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Sajtómegjelenések KK ELTE.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Sajtómegjelenések KK ELTE.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Sajtó/Állami támogatással indíthat informatikai fejlesztéseket az ELTE  Világgazdaság.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/09_Kommunikáciokutato_TIG.doc
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/1_EITDigital_SkinCare.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/2_10.50-11.20_Sabine Avellaneda_UMontpellier.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/3_EITDigital_DLUB.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/4_EITDigital_OFION.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/5_How to choose licenses.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/EFOP_3.6.3_autonóm.zip
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/ELTE_KK_2021_poster.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/ELTE_KK_2021_posterMed.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/GNSS_rendszerek_biztonsaga.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/Infokommunikációs Technológiák Holnap.docx
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/KK projekt szinergiák bemutatása.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/Kutatasi beszamolo SZH_1merf.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/OSE-AI-DBS-090222-1312-4.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/Post_Quantum_Candidates.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/_OLVASD_EL.txt
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/futasi_eredmeny_minta_1_neuronhalok.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/futasi_eredmeny_minta_2_klaszter.pdf
+10_KOMMUNIKACIO_ES_RENDEZVENYEK/Általános/futasi_eredmeny_minta_3_klaszter_pontok.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/_OLVASD_EL.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/1-2025 (I.29.) kancellári utasítás_eszkozok_es_forrasok_ertekelesi_szabalyzata.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/2022 Q1 - IT eszköz igénylés (egyéb - eszköz, szolgáltatás, ... - beszerzés).msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/2022 Q1 - IT eszköz igénylés.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/Anyagszámok használata megrendelés és eszközfoglalások esetében_20180111....xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/Megrendelési igény bejelentő_eszköz-szolg. beszerzés (egyéb - eszköz, szolgáltatás, ... - beszerzés.doc
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/Megrendelési igény bejelentő_eszköz-szolg. beszerzés.doc
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_6-2019 (IX.23) Purchasing procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_6-2019 (IX.23) Purchasing procedure.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_Applicable national law on procurement (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_Applicable national law on procurement.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_Internal procedures on purchasing (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_Internal procedures on purchasing.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/_OLVASD_EL.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/jogi monitoring Tilos lesz a munkahelyi számítógépek és mobileszközök magáncélú használata - Job co.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/ku_2019_06_beszerzes_rendje (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/ku_2019_06_beszerzes_rendje.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/publikációs támogatásigénylő lap_doktori iskola (egyéb - eszköz, szolgáltatás, ... - beszerzés).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Eszközök/publikációs támogatásigénylő lap_doktori iskola.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/1_EITDigital_SkinCare.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/2_lepcsos_azonositas.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/2_lepcsos_azonositas.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Adatto-tanulmany.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/BB_jkv_ELTE_2021_134 Szerver beszerzés az IK részére kari forrás.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Bencsik Gergely (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Bencsik Gergely (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/BorzaBeatrix_MSCA_DN2022.05.26.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Burcsi Péter (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Burcsi Péter (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Critical technology areas.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/CsaszarAttila_PHYMOL_MSCA_DN2022.05.26.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/EECARO Factsheet_September 2024.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/EECARO_Membership_Application Form_2025.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/ELME_munkaszám_törzsek_2025_11_04.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/ELTE Informatikai Kar Pályázat kezelési szabályzat.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/ELTE_KK_2021_posterMed.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Faragó Kinga Bettina (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Faragó Kinga Bettina (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/FeherDavid-szakdolgozat.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Fw_ Research Security - EECARO_ who we are and what we do for the Hungarian research community.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Fw_ kutatásbiztonsági útmutató EU-n kívüli utazásokhoz .msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Horváth Zoltán (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Horváth Zoltán (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Innovatív fejlesztések az ELTE-n – Interjú Horváth Zoltánnal a Szoftver- és Adatintenzív Szolgál.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Istenes Zoltán (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Istenes Zoltán (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/JeneyNora_MSCA_DN2022.05.26.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Jogi monitoring_ Január 1-jén hatályba lépett az új kiberbiztonsági törvény! – Mely szervezetek.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Ki,Mit, Hogyan.pptx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Kutatásbiztonság - együttműködés kínai partnerekkel .msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Laki Sándor (informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Laki Sándor (informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/LencsesMate-szakdolgozat.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Molnár Bálint (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Molnár Bálint (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Nextcloud_kézikönyv (NextCloud).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Nextcloud_kézikönyv.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/OSE-AI-DBS-090222-1312-4.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/OTDK_Dolgozatok_2025_10_17.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Projektben_fogl_adatlapja_JELSZO (2024_Bizottsag_sablon_dok).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Projektben_fogl_adatlapja_JELSZO.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Somfai Ellák (fizika és informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Somfai Ellák (fizika és informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/SzakmaiOFRovid_Kieg 0217 .pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Szűcs Ádám István (Informatika-matematika, orvosi képfeldolgozás) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Szűcs Ádám István (Informatika-matematika, orvosi képfeldolgozás) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/TéT előadás 2026. 05. 20..pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Tóth Melinda (Informatika) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Tóth Melinda (Informatika) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Verziokovetes_alapjai.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/_OLVASD_EL.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/eu-recommendations-on-tackling-foreign-interference-in-research-and-innovation-implications-for-.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/felhasznaloi azonosito igenylo (SZEMÉLYI segédletek).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/felhasznaloi azonosito igenylo.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/stadat-mun0059-20.1.1.59-hu.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/user-22.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/~$TE Informatikai Kar Pályázat kezelési szabályzat.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Informatika/Állami támogatással indíthat informatikai fejlesztéseket az ELTE  Világgazdaság.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Licencek/Kovács Attila (Számelmélet, Szoftverminőség) (MTMT) statisztika.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Licencek/Kovács Attila (Számelmélet, Szoftverminőség) (MTMT).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Licencek/_OLVASD_EL.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Licencek/jogi monitoring Szoftver licenc és Software as a service (SaaS) szerződések IP  IT védjegy - domain.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Licencek/magánszemélyek adómentesen szoftvert_ szabadalmat.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20220114.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 20221107.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/08 A gépjárm_vek üzemeltetésével kapcsolatos költségek elszámolása 2024.01.22.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/1-2023_(VII.5.)_kancellari_utasitas_az elektronikus utalványozási folyamat működtetéséről_1mell_.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás (19_2019 kancellári utasítás).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK (19_2019 kancellári utasítás).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/2. teljesítésigazolás_rendszeres_kutató_bérbeszámítás_IK.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl (2022.01.22_tervezet).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl (2022.01.22_tervezet).xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/3. sz. mell_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer (2023.07-.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4-2022 (X.24) rektori-kancellári együttes utasítás_3_csatolm_Szakmai kriteriumrendszer.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (_2025.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer (munka.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4-2024_(IX.10.)_rektori_kancellari_utasitas_melleklet_3_csatolm_szakmai_kriteriumrendszer.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4.teljesítésigazolás_rendszeres ker.kieg (19_2019 kancellári utasítás).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4.teljesítésigazolás_rendszeres ker.kieg.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4.teljesítésigazolás_rendszeres ker.kieg_IK (19_2019 kancellári utasítás).docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/4.teljesítésigazolás_rendszeres ker.kieg_IK.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/6-2021_(XII.20.)_elektr_utalvanyozasi_folyamat_2mell_iktatorendszer_targylista.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/DAP-UGYFELKAPU+.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/ELTE_KK_2021-posterAAK.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/ELTE_KK_2021_poster.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/FKR_05 Rendszeres tobblet_teljesitesig_sablon_projekt.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/GNSS_rendszerek_biztonsaga.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszer tabla.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod 20221018_jav.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/PÁK 9 melléklet - 3_csatolm_Szakmai kriteriumrendszert tart kalk tabl_mod.xlsx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/Re  Digitális dokumentumkezelés - adminisztratív folyamatok MEMO.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/Re  Digitális dokumentumkezelés - adminisztratív folyamatok MEMO2.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/TIG.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/_5-2019 (IX.23)_Procurement procedure (egyéb - eszköz, szolgáltatás, ... - beszerzés).pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/_5-2019 (IX.23)_Procurement procedure.pdf
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/_OLVASD_EL.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/_Üzemeltetés_Parkolás_ Hibabejelentési email címek.msg
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/jogosultságok.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/kritériumrendszer.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/metro_forras.txt
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Rendszerek/tudományos-szakmai komplexitás meghatározásához objektív kritériumrendszer.docx
+11_RENDSZEREK_ES_DIGITALIS_ESZKOZOK/Általános/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/0 - Checklist for applicants 2023 .xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/1 - Concept note.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/1. Welcome and written guideance.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/10_Application Form_ANNOTATED Template 2023.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/1_hemga_en.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/1_prezentaciom_VK.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2 - Policy papers_context.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2. Financial Statement_Blank.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2. Kutatásmenedzsment szakmai nap - előadások és további információk.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2022-E-Guide-for-experts-on-quality-assessment.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2022-KA2-FAQ lump sums.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/20220914 impact@FEBworkshop.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/20220915 podcast workshop.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2023 Erasmus+Programme Guide_en.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2023-eplus-call-template-KA220-HED.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/20230510_Szakmai_megvalósítóknak.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/2_spa_en.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/3 - Partner profile.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/3_exploitation-ipr-open_science_en.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/4 - Contact details and task distribution template.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/5 - Gantt chart.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/6 - Budget_template_2023.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/7_letter of support_template.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/9_ blank template (2023).docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/A munkába járás és a kiküldetés költségtérítése előadás október 3.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Agenda stakelholder meeting 09.10.2020.doc
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Agrár EDIH - Varga Péter - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/All other direct costs (other than travel).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Bajdor Gyöngy Katalin - ME TFM - NCP koordinátor - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Bekezdések prezentáció.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Berzsián Tudományegyetem Költészeti Kar.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/CANVA prezentacio link (1).docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/CANVA prezentacio link.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/DEP - Információs Nap - előadás.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/DEP_Infoday_PREZENTÁCIÓ_2025_április 29..pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/DESCA.doc
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/DataEDIH - Tarcsi Ádám - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/DigitalTech - EDIH - Gál Krisztián - előadás anyaga_20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Digitális Európa Program - Információs Nap - 2023  július 25  - előadás anyagok.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Digitális Európa Program Információs Nap - előadások és felvétel.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Dászkál János - MFOI - NCP - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/ELTE Workshop3_kviz.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/ELTE tajekoztato nap 20231212 prezentáció FULL 02.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/ELTE tajekoztato nap 20231212 prezentáció FULL 02.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/ELTE_IK_prezentacio_brusszeli_kepviselo.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/EM_H2020 Financial Reporting Workshop (1).zip
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/EM_H2020 Financial Reporting Workshop_corrected.zip
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/ERC rendezvény (2025. október 22.) - Prezentáció.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Előadás anyaga_20221004.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Előadások linkje.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/FW_ Stakeholder Workshop on Novelties in the Horizon Europe Model Grant Agreement - 9 October.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/FW_ reprezentáció változása éttermi szolgáltatásokra (Beszerzés).msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/FW_ reprezentáció változása éttermi szolgáltatásokra.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Financial Workshop - Personnel costs handouts_online.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/GVH_ELTE IK_0326 workshop_együttműködési megállapodás egyedi megrendelővel egyben_végl.doc
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/HP10_MSCA COFUND 2025_prezentáció.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/HP10_MSCA SE_260123_prezentáció.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/HPC EDIH - Minorics Mielinda - KIFÜ - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Handbook on KA2 lump sum 2023 for publication final_3.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Handbook on KA2 lump sums 04022022.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Horizont Európa program_workshop az értékelési újdonságokról_20210907.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Körlevél prezentáció.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/LO_Sheard_Slides for ERC Workshop Brussels Nov 2019.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/List of participants_M18 conference.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Lump Sum Training - breakout rooms guidance.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/MI EDIH - Markovics Krisztina - KIFÜ - előadás anyaga - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Main differences with H2020MGA.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Master of Finance - Workshop solutions.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Master of Finance - Workshop_FINAL_version to share.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Meghívó feladat és minta (05.27.alkalom).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Meghívó feladat és minta (1_3 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Meghívó feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Meghívó forrásszöveg (05.27.alkalom).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Nemzetközi projektfejlesztési workshop_memo_sara.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Nyisztor Tamás - MK - programbizottsági tag - előadás anyaga -20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Ott Károly - BDTIK - előadás anyag - 20230725.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/PM Online Workshop _25092020.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/PM session_project design.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Payrolls-RB(MI6)_final.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Per-Diem_Brussels.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Per-Diem_Budapest.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Per-Diem_Paris.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Prezentáció Csonka Arnold.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Prezentáció Kocsis-Kiss Mónika _Kutatásmenedzsment nap október 1.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Prezentáció_OSIRIS_projekt_VM.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Projfejl Workshop 01 prezentacio 20240119.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Publikáció vagy szabadalom 2.előadás SZERDA.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/RE MSCA kérdés a 2024. május 31.-ei előadás kapcsán.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/RE_ szept_ 19 - DESCA modell és IP okosítás.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/RE_ szept_ 19 - DESCA modell és IP okosítás2.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Reprezentáció táblázat 2022.01.01-től (Nyomtatványok, meghatalmazások, tudnivalók 2).xls
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Reprezentáció táblázat 2022.01.01-től (Nyomtatványok, meghatalmazások, tudnivalók).xls
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Reprezentáció táblázat 2022.01.01-től.xls
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Reprezentáció_számoló_segédlet_2019_07hótól.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Second_IGLO_in_Action_Workshop_on_Lump_Sum_Funding_-_Summary_Report.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Sheard_Slides for ERC Workshop Brussels Nov 2019.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Stakeholder Workshop on Novelties in the Horizon Europe Model Grant Agreement - 9 October.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Timesheets-JB.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Trip1_Brussels.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Trip2_Paris.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Trip3_Budapest.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/TéT előadás 2026. 05. 20..pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/agenda_en.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/contract-JB-mod.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/contract-JB.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/contract-RB-mod.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/contract-RB.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/declaration_RB.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/eloadasok_felvetelei.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/elte_kozponti_prezentacio_sablon (ELTE_kozponti_arculat).zip
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/elte_kozponti_prezentacio_sablon.zip
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/előadás link.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/feladat1_3.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/feladat1_3.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/jegyzet_zba.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/kfi támogatások előadás Lugmayer Orsolya (RMA).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/kfi támogatások előadás Lugmayer Orsolya (UniLion).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/kfi támogatások előadás Lugmayer Orsolya (_nemzetkozi penzugyes tanulokor).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/kfi támogatások előadás Lugmayer Orsolya.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/meghívó forrásszöveg (1_3 feladat).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/meghívó forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/memo - PÁK workshop 3_.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/msca_dn_2025_prezentacio.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/payrolls_JB.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/sample - Gantt chart (session material).xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Előadások/szinhaz.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/01 - Megbízási (keret)szerződés oktatás kitöltött IK.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_ExcelKurzusKezdo_Gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_ExcelKurzusKezdo_GyakorlasMegoldas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_ExcelKurzusKezdo_Gyakorlas_zba.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_ExcelKurzusKezdo_Segedanyag.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_WordKurzusKezdo_Segedanyag (word).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/1.alkalom_WordKurzusKezdo_Segedanyag.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2.alkalom_WordKurzusKezdo_Segedanyag (word).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2.alkalom_WordKurzusKezdo_Segedanyag.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2022_05_27_08_45_Uniós pályázatokról.._.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2022_06_02_08_45_Egyedi.._.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/20230509_Osszeferhetetlenseg.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_09_08_45_Fontos változások az összeférhetetlenség vizsgálatánál.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_09_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_09_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_10_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_10_08_45_Szakmai beszámoló.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_10_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_10_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_11_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_11_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_11_13_45_Helyszíni ellenőrzések tapasztalatai.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2023_05_11_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/2024-PM²-Presentation-V4-Marc.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AI Research Management Lesson 2 (lesson_2).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AI Research Management Lesson 2.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AI tools in research management.7z
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AI_kodolo_agensek_es_chat_platformok_osszehasonlitasa.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AT01_RENDEZVENY_KEPZES_ADATKEZELESI TAJEKOZTATO MINTA 20230525_11 04.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/AT08_Felnőttképzési Adatkezelési Tájékoztató_2024 04 16_11 04.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Aga_Wiki_Presentation_Upgrade (lesson_3).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Aga_Wiki_Presentation_Upgrade.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/D1.1_Tomasz Poprawka_V4 Training_update.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/D1.2_Kamil Novak_EU RDI Landscape.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/D1.3_Izabela Maciejowska_Intro to pitching session.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/D1.4_Joep Roet_ A Journey to Horizon.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/D1.5_Massimo Busuoli_How to be visible in Brussels.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ELTE_workshop_jelentkezes 02 20231213_IK.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ELTE_workshop_jelentkezes 02 20231213_IK.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ERA Action_V4_training-1, David.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Excel_modul_Windows_telepitesi_utmutato.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Exercise PM².docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Final_Lesson_Skills_MCP_Budget_Planner_OpenCode.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Grants Europe Consulting - képzésindító workshop memo - 2023_12_12.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/H2020 Pénzügy képzés - Szeptember 14-15..msg
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Infokommunikációs Technológiák Holnap.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Jelentkezési lap forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Koltsegvetes_tervezo_felhasznaloi_kezikonyv_HU.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/LumpSum_V4Training_Andreia_Chicos.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/OpenScience_V4 training_VictoriaTsoukala.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Plakát 1 feladat és minta (1_1 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Plakát 1 feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Plakát 2 feladat és minta (1_2 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Plakát 2 feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/RM in Europe_1106, Zsár.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ULB_Good_Practices_DraganaPetrovic.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/V4 Training 05 11 2024 WideningEvaluation, Mester.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/V4 training COST_Ursula_Castro.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/V4_Training_5-11-24, Anna Seip.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/Verziokovetes_alapjai.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/aga_wiki (lesson_3).zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/aga_wiki.zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/aga_wiki_ops (lesson_3).zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/aga_wiki_ops.zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ai_rm_lesson_1 (lesson_1).pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/ai_rm_lesson_1.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/course_glossary.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/e-mail (1_1 feladat).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/e-mail.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/evaluators view on horizon Europe Frauke Christ.pptx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/feladat1_1.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/feladat1_1.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/feladat1_2.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/képzési óradíjak 2020.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/lesson2_assgiment_prompt_patterns (lesson_2).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/lesson2_assgiment_prompt_patterns.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/master_prompt (lesson_3).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/master_prompt.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/notebooklm (lesson_2).zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/notebooklm.zip
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/pm²-project-management-methodology-NO0523520ENN.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_1 (notebooklm).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_1.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_2 (notebooklm).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_2.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_3 (notebooklm).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_3.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_4 (notebooklm).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Képzések/vid_4.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/AGA_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Cost információs nap jegyzet.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/ErasmusDay_jegyzet_v0.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Fogyókúra feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Haladó szövegszerkesztés tematika.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Jegyzet HA.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Jegyzetek_HA.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Jegyzetek_HA.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/Versenyszabályzat feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet (2021.07.13_MSCA Actions_NKFIH webinar).docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet_2024.05.16.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet_2025.04.29.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet_apr24.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet_apr25.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/jegyzet_zba.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tananyagok/~$A_2024.05.01-tol hatalyos valtozat_jegyzet_zba.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2022_06_02_10_45_Szerz.mód.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2022_06_02_13_45_Szerz.mód. GINOP.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2023_05_10_10_45_Szakmai megvalósítóknak - adminisztrációról.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2023_05_11_08_45_Szerződésmódosítás.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2023_Erasmus+ - új pályázati útmutató + beadási határidők.msg
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/2024_erasmusplusz_palyazati_utmutato_angol.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/3. fel_zba.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/AltalanosPalyazatiUtmutato2020.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Ambuláns lap (gyakorlófeladat) feladat és minta (2_3 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Ambuláns lap (gyakorlófeladat) feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Ambuláns lap (gyakorlófeladat) forrásszöveg (2_3 feladat).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Ambuláns lap (gyakorlófeladat) forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Általános Útmutató a Felhívásokhoz_2127_4_20220930-1.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/EPTK_regisztracio_utmutato_2022.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Elszámolási Útmutató_1.1_ 2021.07.26.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Elszámolási Útmutató_2_0_2022_12_08.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Fogyókúra forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Franciaország feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Franciaország.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Fw_ kutatásbiztonsági útmutató EU-n kívüli utazásokhoz .msg
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Helyszini_ellenorzes_infonap_GYIK_2021.11.04 (1).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Kamisado feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Kamisado forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Kamisado játékszabályok_kész.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Logika feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/NKFIA_altalanos_palyazati_utmutato2019.07.01 (Nyomtatványok, meghatalmazások, tudnivalók 2).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/NKFIA_altalanos_palyazati_utmutato2019.07.01 (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/NKFIA_altalanos_palyazati_utmutato2019.07.01.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Nemzeti parkok feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Oktatási megbízási mell.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Oktatási megbízási mell_covid.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/SVN-utmutato.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Utmutato_egyszeri_mobilitas_2024 (202407).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Utmutato_egyszeri_mobilitas_2024.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/ado2025-utmutato.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/elszamolasi_utmutato.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/excel5_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/excel7_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/excel8_feladatok.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/folyoiratcikk-minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/folyóiratcikk-kiindulás.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/kerdes.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/kozbeszerzesek tanacsanak utmutatoja (Nyomtatványok, meghatalmazások, tudnivalók).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/kozbeszerzesek tanacsanak utmutatoja (__TUDÁSTÁR).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/kozbeszerzesek tanacsanak utmutatoja.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/utazasi útmutató_2019.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/utazasi útmutató_travel giude.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Tudásbázis/Értesítés feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/20230510_Szakmai_beszamolo.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/20230511_Szerzodesmodositas.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Európa országai.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Franciaország gazdasági adatai.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Honlaprészlet (1_2 feladat).html
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Honlaprészlet.html
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Megbízási szerződés feladat és minta (2_1 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Megbízási szerződés feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Megbízási szerződés forrásszöveg (2_1 feladat).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Megbízási szerződés forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Stílusok.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Szakaszok.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Színház feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Tanév rendje 2021_22.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Teljesítésigazolás feladat és minta (2_2 feladat).pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Teljesítésigazolás feladat és minta.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Teljesítésigazolás forrásszöveg (2_2 feladat).txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Teljesítésigazolás forrásszöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Turcsányi-Szabó Márta (Oktatás-Informatika) (MTMT) statisztika.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/Törzsdokumentum_kész.docx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/VINERITC.TTF
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/_OLVASD_EL.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/atlétika.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel1_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel1_orai_mintapelda - Copy.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel1_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel2_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel2_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel3_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel3_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel4_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel4_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel5_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel6_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel6_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel7_gyakorlas.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó1_gyakorlás.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó1_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó2_gyakorlás.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó2_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó3_gyakorlás.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/excel_haladó3_orai_mintapelda.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/folyóiratcikk-vázlat.pdf
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/ismerteto.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/kuldemenyek.xlsx
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/megoldás videón.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/metro_forras.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/nyomforras.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/szöveg.txt
+12_KEPZESEK_ES_TUDASANYAGOK/Általános/óra videó link.docx
+13_MEDIA/_OLVASD_EL.txt
+13_MEDIA/Arculat/3. HRB_PDESA_and_PDESB.pptx
+13_MEDIA/Arculat/8.Practices-to-improve-and-guard-research-integrity_Zoltan-Kekecs.pdf
+13_MEDIA/Arculat/CELEX 31977L0388 EN TXT (__TUDÁSTÁR).pdf
+13_MEDIA/Arculat/CELEX 31977L0388 EN TXT.pdf
+13_MEDIA/Arculat/CELEX 32006L0112 EN TXT.pdf
+13_MEDIA/Arculat/COST-101-21-Submission-Evaluation-Selection-and-Approval-SESA-Level-B_version2.0.pdf
+13_MEDIA/Arculat/Communication_CoordinatorsDay_DN 2022.pdf
+13_MEDIA/Arculat/ELTE_Logo.jpg
+13_MEDIA/Arculat/Part-6-COMMUNICATION-AND-VISIBILITY_for-2nd-Call.pdf
+13_MEDIA/Arculat/_OLVASD_EL.txt
+13_MEDIA/Arculat/ec_rtd_he-cluster-5-d2-batteries-test-bed-for-hydrogen.pdf
+13_MEDIA/Arculat/elte-outro.mp4
+13_MEDIA/Arculat/elte_allo_logo_cmyk_arany (elte_magyar_allo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_feher (elte_magyar_allo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_fekete (elte_magyar_allo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_kek (elte_magyar_allo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_allo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany (elte_magyar_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher (elte_magyar_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete (elte_magyar_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek (elte_magyar_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_allo_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_allo_rovid_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_allo_rovid_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_angol_allo_budapest_cmyk_logo_arany.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_cmyk_logo_feher.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_cmyk_logo_fekete.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_cmyk_logo_kek.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_arany.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_arany.png
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_feher.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_feher.png
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_fekete.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_fekete.png
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_kek.ai
+13_MEDIA/Arculat/elte_angol_allo_budapest_rgb_logo_kek.png
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_arany (elte_angol_allo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_feher (elte_angol_allo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_fekete (elte_angol_allo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_kek (elte_angol_allo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany (elte_angol_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany-01 (elte_angol_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany-01 (elte_angol_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany-01.png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher (elte_angol_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher-01 (elte_angol_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher-01 (elte_angol_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete (elte_angol_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete-01 (elte_angol_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete-01 (elte_angol_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek (elte_angol_allo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek-01 (elte_angol_allo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek-01 (elte_angol_allo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_angol_allo_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_angol_fekvo_budapest_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_arany (elte_angol fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_feher (elte_angol fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_fekete (elte_angol fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_kek (elte_angol fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany (elte_angol fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany-01 (elte_angol fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany-01 (elte_angol fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany-01.png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher (elte_angol fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher-01 (elte_angol fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher-01 (elte_angol fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete (elte_angol fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete-01 (elte_angol fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete-01 (elte_angol fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek (elte_angol fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek-01 (elte_angol fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek-01 (elte_angol fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_angol_fekvo_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_arany (elte_angol_hosszukas_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_feher (elte_angol_hosszukas_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_fekete (elte_angol_hosszukas_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_kek (elte_angol_hosszukas_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany (elte_angol_hosszukas_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany (elte_angol_hosszukas_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany (jav).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany (jav).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher (elte_angol_hosszukas_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher (elte_angol_hosszukas_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher (jav).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher (jav).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete (elte_angol_hosszukas_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete (elte_angol_hosszukas_rgb_logo).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete (jav).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete (jav).png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_kek (elte_angol_hosszukas_rgb_logo).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_kek (jav).ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_angol_hosszukas_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_fekvo_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_fekvo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_fekvo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_fekvo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_arany (elte_magyar_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_arany (elte_magyar_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_feher (elte_magyar_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_feher (elte_magyar_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_fekete (elte_magyar_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_fekete (elte_magyar_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_kek (elte_magyar_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_kek (elte_magyar_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_fekvo_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_hosszukas_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_arany.png
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_hosszukas_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz (ik_allo_rovid_egyvonalban_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_cmyk_turkiz.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher (ik_allo_rovid_egyvonalban_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher-01 (ik_allo_rovid_egyvonalban_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher-01 (ik_allo_rovid_egyvonalban_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher-01 (ik_allo_rovid_egyvonalban_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete (ik_allo_rovid_egyvonalban_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete-01 (ik_allo_rovid_egyvonalban_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete-01 (ik_allo_rovid_egyvonalban_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete-01 (ik_allo_rovid_egyvonalban_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek (ik_allo_rovid_egyvonalban_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek-01 (ik_allo_rovid_egyvonalban_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek-01 (ik_allo_rovid_egyvonalban_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek-01 (ik_allo_rovid_egyvonalban_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz (ik_allo_rovid_egyvonalban_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz-01 (ik_allo_rovid_egyvonalban_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz-01 (ik_allo_rovid_egyvonalban_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz-01 (ik_allo_rovid_egyvonalban_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_egyvonalban_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_feher (ik_allo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_fekete (ik_allo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_kek (ik_allo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_turkiz (ik_allo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_cmyk_turkiz.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher (ik_allo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher-01 (ik_allo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher-01 (ik_allo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher-01 (ik_allo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete (ik_allo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete-01 (ik_allo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete-01 (ik_allo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete-01 (ik_allo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek (ik_allo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek-01 (ik_allo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek-01 (ik_allo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek-01 (ik_allo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz (ik_allo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz-01 (ik_allo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz-01 (ik_allo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz-01 (ik_allo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_allo_hosszu_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher (ik_allo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher másolata.eps
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher másolata.svg
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher.eps
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_feher.svg
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete (ik_allo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete másolata.eps
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete másolata.svg
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete.eps
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_fekete.svg
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_kek (ik_allo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_turkiz (ik_allo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_cmyk_logo_turkiz.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher (ik_allo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher-01 (ik_allo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher-01 (ik_allo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher-01 (ik_allo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete (ik_allo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete-01 (ik_allo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete-01 (ik_allo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete-01 (ik_allo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek (ik_allo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek-01 (ik_allo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek-01 (ik_allo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek-01 (ik_allo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz (ik_allo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz-01 (ik_allo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz-01 (ik_allo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz-01 (ik_allo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz-01 másolata.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_allo_rovid_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_cmyk_logo_feher.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_cmyk_logo_fekete.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_cmyk_logo_kek.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_cmyk_logo_turkiz.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_feher.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_feher.png
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_fekete.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_fekete.png
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_kek.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_kek.png
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_turkiz.ai
+13_MEDIA/Arculat/elte_ik_angol_allo_rgb_logo_turkiz.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_feher (ik_angol_fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_fekete (ik_angol_fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_kek (ik_angol_fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_turkiz (ik_angol_fekvo_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_cmyk_turkiz.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_feher (ik_angol_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_feher.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo 4).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete (ik_angol_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete-01 (ik_angol_fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete-01 (ik_angol_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete-01 másolata.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo 4).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek (ik_angol_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek-01 (ik_angol_fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek-01 (ik_angol_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek-01 másolata.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_kek.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo 4).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz (ik_angol_fekvo_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz-01 (ik_angol_fekvo_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz-01 (ik_angol_fekvo_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz-01 másolata.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_angol_fekvo_logo_rgb_turkiz.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_feher (ik_fekvo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_fekete (ik_fekvo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_kek (ik_fekvo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_turkiz (ik_fekvo_hosszu_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_cmyk_turkiz.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher (ik_fekvo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher-01 (ik_fekvo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher-01 (ik_fekvo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher-01 (ik_fekvo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete (ik_fekvo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete-01 (ik_fekvo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete-01 (ik_fekvo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete-01 (ik_fekvo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek (ik_fekvo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 (2024_Bizottsag_sablon_dok).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 (ik_fekvo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 (ik_fekvo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 (ik_fekvo_hosszu_rgb_logo 4).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 (ik_fekvo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz (ik_fekvo_hosszu_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz-01 (ik_fekvo_hosszu_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz-01 (ik_fekvo_hosszu_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz-01 (ik_fekvo_hosszu_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_hosszu_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_feher (ik_fekvo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_fekete (ik_fekvo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_kek (ik_fekvo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_turkiz (ik_fekvo_rovid_cmyk_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_cmyk_turkiz.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher (ik_fekvo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher-01 (ik_fekvo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher-01 (ik_fekvo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher-01 (ik_fekvo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete (ik_fekvo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete-01 (ik_fekvo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete-01 (ik_fekvo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete-01 (ik_fekvo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek (ik_fekvo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek-01 (ik_fekvo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek-01 (ik_fekvo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek-01 (ik_fekvo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_kek.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo 2).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo 3).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz (ik_fekvo_rovid_rgb_logo).ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz másolata.ai
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz-01 (ik_fekvo_rovid_rgb_logo 2).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz-01 (ik_fekvo_rovid_rgb_logo 3).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz-01 (ik_fekvo_rovid_rgb_logo).png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz-01 másolata.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz-01.png
+13_MEDIA/Arculat/elte_ik_fekvo_rovid_logo_rgb_turkiz.ai
+13_MEDIA/Arculat/elte_ik_teams_hatter_01.png
+13_MEDIA/Arculat/elte_ik_teams_hatter_02.png
+13_MEDIA/Arculat/elte_ik_teams_hatter_03.png
+13_MEDIA/Arculat/elte_ik_teams_hatter_angol_01.png
+13_MEDIA/Arculat/elte_ik_teams_hatter_angol_02.png
+13_MEDIA/Arculat/elte_ik_teams_hatter_angol_03.png
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_arany (elte_magyar roviditett_fekvo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_arany.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_feher (elte_magyar roviditett_fekvo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_feher.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_fekete (elte_magyar roviditett_fekvo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_fekete.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_kek (elte_magyar roviditett_fekvo_logo_cmyk).ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_cmyk_kek.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_arany-01.png
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_arany.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_feher-01.png
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_feher.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_fekete.ai
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_fekete.png
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_kek-01.png
+13_MEDIA/Arculat/elte_rovid_fekvo_logo_rgb_kek.ai
+13_MEDIA/Arculat/eu_login_tutorial.pdf
+13_MEDIA/Arculat/logo.jpg
+13_MEDIA/Arculat/logo.png
+13_MEDIA/Arculat/socail_media_template.zip
+13_MEDIA/Egyéb/01_WSH1_Eszter_questions.jpg
+13_MEDIA/Egyéb/02_WSH1_Eszter_matrix.jpg
+13_MEDIA/Egyéb/03_WSH1_Moni_matrix.jpg
+13_MEDIA/Egyéb/04_WSH1_Moni_questions.jpg
+13_MEDIA/Egyéb/05_WSH1_Lori_matrix.jpg
+13_MEDIA/Egyéb/06_WSH2_Lori_Brains.jpg
+13_MEDIA/Egyéb/07_WSH2_Moni_Roma.jpg
+13_MEDIA/Egyéb/08_WSH2_Eszter_Greencity.jpg
+13_MEDIA/Egyéb/2.Open-Scholarship_challenges-and-cultural-change_Immo-Wrantjes.pdf
+13_MEDIA/Egyéb/20220913 Research Communications Lise Detobel.pdf
+13_MEDIA/Egyéb/20220914 SciComm & Outreach Bregt Vanhoeyveld.pdf
+13_MEDIA/Egyéb/5-Writing-with-AI-tools.pdf
+13_MEDIA/Egyéb/Central gyakorlat 01.jpg
+13_MEDIA/Egyéb/Central gyakorlat 02.jpg
+13_MEDIA/Egyéb/Coordinators Day Amendments and Reports 12 May - WebEx details.msg
+13_MEDIA/Egyéb/Fwd_ Follow-up to our info-session on EIT NCPs_ 29 April.msg
+13_MEDIA/Egyéb/GoToWebinar 000.png
+13_MEDIA/Egyéb/GoToWebinar 001.png
+13_MEDIA/Egyéb/HU-SK CBC gyakorlat 01.jpg
+13_MEDIA/Egyéb/HU-SK CBC gyakorlat 02.jpg
+13_MEDIA/Egyéb/How to use Zoom - Participants quick guideline.pdf
+13_MEDIA/Egyéb/IMG_20190731_131327.jpg
+13_MEDIA/Egyéb/IMG_20190731_131442.jpg
+13_MEDIA/Egyéb/IMG_20190731_131526.jpg
+13_MEDIA/Egyéb/IMG_20190731_131737.jpg
+13_MEDIA/Egyéb/IMG_20190731_131809.jpg
+13_MEDIA/Egyéb/IMG_20190731_131958.jpg
+13_MEDIA/Egyéb/IMG_20190731_132042.jpg
+13_MEDIA/Egyéb/IMG_20190731_132211.jpg
+13_MEDIA/Egyéb/IMG_20230425_120654.jpg
+13_MEDIA/Egyéb/IMG_20230425_152004.jpg
+13_MEDIA/Egyéb/IMG_20230425_152451.jpg
+13_MEDIA/Egyéb/IMG_20230426_111954.jpg
+13_MEDIA/Egyéb/IMG_20230426_112138.jpg
+13_MEDIA/Egyéb/IMG_20230426_112413.jpg
+13_MEDIA/Egyéb/IMG_20230426_112701.jpg
+13_MEDIA/Egyéb/IMG_20230426_112848.jpg
+13_MEDIA/Egyéb/IMG_20230426_113013.jpg
+13_MEDIA/Egyéb/IMG_20230426_113302.jpg
+13_MEDIA/Egyéb/IMG_20230426_113432.jpg
+13_MEDIA/Egyéb/IMG_20230426_113803.jpg
+13_MEDIA/Egyéb/IMG_20230426_114034.jpg
+13_MEDIA/Egyéb/IMG_20230426_114212.jpg
+13_MEDIA/Egyéb/IMG_20230426_121300.jpg
+13_MEDIA/Egyéb/IMG_20230426_145802.jpg
+13_MEDIA/Egyéb/IMG_20230426_150421.jpg
+13_MEDIA/Egyéb/IMG_20230426_150535.jpg
+13_MEDIA/Egyéb/IMG_20230426_151302.jpg
+13_MEDIA/Egyéb/IMG_20230426_152950 (HEU_Missions).jpg
+13_MEDIA/Egyéb/IMG_20230426_152950.jpg
+13_MEDIA/Egyéb/IMG_20230426_153926.jpg
+13_MEDIA/Egyéb/IMG_20230426_154620.jpg
+13_MEDIA/Egyéb/IMG_20230426_154657.jpg
+13_MEDIA/Egyéb/IMG_20230426_154716.jpg
+13_MEDIA/Egyéb/IMG_20250505_125441.jpg
+13_MEDIA/Egyéb/IMG_20250505_142141.jpg
+13_MEDIA/Egyéb/IMG_20250505_155734.jpg
+13_MEDIA/Egyéb/IMG_20250505_180732.jpg
+13_MEDIA/Egyéb/IMG_20250505_200123.jpg
+13_MEDIA/Egyéb/IMG_20250505_214418.jpg
+13_MEDIA/Egyéb/IMG_20250505_214725.jpg
+13_MEDIA/Egyéb/IMG_20250505_225455.jpg
+13_MEDIA/Egyéb/IMG_20250506_101103.jpg
+13_MEDIA/Egyéb/IMG_20250506_115652.jpg
+13_MEDIA/Egyéb/IMG_20250506_115726.jpg
+13_MEDIA/Egyéb/IMG_20250506_115729.jpg
+13_MEDIA/Egyéb/IMG_20250506_115914.jpg
+13_MEDIA/Egyéb/IMG_20250506_123436.jpg
+13_MEDIA/Egyéb/IMG_20250506_123815.jpg
+13_MEDIA/Egyéb/IMG_20250506_123853.jpg
+13_MEDIA/Egyéb/IMG_20250506_124017.jpg
+13_MEDIA/Egyéb/IMG_20250506_124030.jpg
+13_MEDIA/Egyéb/IMG_20250506_124039.jpg
+13_MEDIA/Egyéb/IMG_20250506_124121.jpg
+13_MEDIA/Egyéb/IMG_20250506_124208.jpg
+13_MEDIA/Egyéb/IMG_20250506_124259.jpg
+13_MEDIA/Egyéb/IMG_20250506_124300.jpg
+13_MEDIA/Egyéb/IMG_20250506_124359.jpg
+13_MEDIA/Egyéb/IMG_20250506_124435.jpg
+13_MEDIA/Egyéb/IMG_20250506_124455.jpg
+13_MEDIA/Egyéb/IMG_20250506_124523.jpg
+13_MEDIA/Egyéb/IMG_20250506_124831.jpg
+13_MEDIA/Egyéb/IMG_20250506_125200.jpg
+13_MEDIA/Egyéb/IMG_20250506_130241.jpg
+13_MEDIA/Egyéb/IMG_20250506_130245.jpg
+13_MEDIA/Egyéb/IMG_20250506_130357.jpg
+13_MEDIA/Egyéb/IMG_20250506_130531.jpg
+13_MEDIA/Egyéb/IMG_20250506_131915.jpg
+13_MEDIA/Egyéb/IMG_20250506_132005.jpg
+13_MEDIA/Egyéb/IMG_20250506_132101.jpg
+13_MEDIA/Egyéb/IMG_20250506_132647.jpg
+13_MEDIA/Egyéb/IMG_20250506_134349.jpg
+13_MEDIA/Egyéb/IMG_20250506_140956.jpg
+13_MEDIA/Egyéb/IMG_20250506_143229.jpg
+13_MEDIA/Egyéb/IMG_20250506_152226.jpg
+13_MEDIA/Egyéb/IMG_20250506_165511.jpg
+13_MEDIA/Egyéb/IMG_20250506_165720.jpg
+13_MEDIA/Egyéb/IMG_20250506_165753.jpg
+13_MEDIA/Egyéb/IMG_20250506_170503.jpg
+13_MEDIA/Egyéb/IMG_20250506_170851.jpg
+13_MEDIA/Egyéb/IMG_20250506_175813.jpg
+13_MEDIA/Egyéb/IMG_20250506_180427_edit_399435298902069.jpg
+13_MEDIA/Egyéb/IMG_20250506_180501.jpg
+13_MEDIA/Egyéb/IMG_20250506_180937.jpg
+13_MEDIA/Egyéb/IMG_20250506_184100.jpg
+13_MEDIA/Egyéb/IMG_20250506_184124.jpg
+13_MEDIA/Egyéb/IMG_20250506_195405.jpg
+13_MEDIA/Egyéb/IMG_20250506_195638.jpg
+13_MEDIA/Egyéb/IMG_20250506_200549.jpg
+13_MEDIA/Egyéb/IMG_20250506_202551.jpg
+13_MEDIA/Egyéb/IMG_20250506_210124.jpg
+13_MEDIA/Egyéb/IMG_20250506_210750.jpg
+13_MEDIA/Egyéb/IMG_20250507_094825.jpg
+13_MEDIA/Egyéb/IMG_20250507_094831.jpg
+13_MEDIA/Egyéb/IMG_20250507_095048.jpg
+13_MEDIA/Egyéb/IMG_20250507_095831.jpg
+13_MEDIA/Egyéb/IMG_20250507_100702.jpg
+13_MEDIA/Egyéb/IMG_20250507_104808.jpg
+13_MEDIA/Egyéb/IMG_20250507_112420.jpg
+13_MEDIA/Egyéb/IMG_20250507_124718.jpg
+13_MEDIA/Egyéb/IMG_20250507_124949.jpg
+13_MEDIA/Egyéb/IMG_20250507_125159.jpg
+13_MEDIA/Egyéb/IMG_20250507_125316.jpg
+13_MEDIA/Egyéb/IMG_20250507_125536.jpg
+13_MEDIA/Egyéb/IMG_20250507_151933.jpg
+13_MEDIA/Egyéb/IMG_20250507_151953.jpg
+13_MEDIA/Egyéb/IMG_20250507_153539.jpg
+13_MEDIA/Egyéb/IMG_20250507_155630.jpg
+13_MEDIA/Egyéb/IMG_20250507_155654.jpg
+13_MEDIA/Egyéb/IMG_20250507_155749.jpg
+13_MEDIA/Egyéb/IMG_20250507_155820.jpg
+13_MEDIA/Egyéb/IMG_20250507_155954.jpg
+13_MEDIA/Egyéb/IMG_20250507_160120.jpg
+13_MEDIA/Egyéb/IMG_20250507_160141.jpg
+13_MEDIA/Egyéb/IMG_20250507_160200.jpg
+13_MEDIA/Egyéb/IMG_20250507_160221.jpg
+13_MEDIA/Egyéb/IMG_20250507_160234.jpg
+13_MEDIA/Egyéb/IMG_20250507_160248.jpg
+13_MEDIA/Egyéb/IMG_20250507_160313.jpg
+13_MEDIA/Egyéb/IMG_20250507_160339.jpg
+13_MEDIA/Egyéb/IMG_20250507_160351.jpg
+13_MEDIA/Egyéb/IMG_20250507_160448.jpg
+13_MEDIA/Egyéb/IMG_20250507_160621.jpg
+13_MEDIA/Egyéb/IMG_20250507_160710.jpg
+13_MEDIA/Egyéb/IMG_20250507_160728.jpg
+13_MEDIA/Egyéb/IMG_20250507_160756.jpg
+13_MEDIA/Egyéb/IMG_20250507_160808.jpg
+13_MEDIA/Egyéb/IMG_20250507_160922.jpg
+13_MEDIA/Egyéb/IMG_20250507_161525.jpg
+13_MEDIA/Egyéb/IMG_20250507_162022_erc1.jpg
+13_MEDIA/Egyéb/IMG_20250507_162212_roadmap.jpg
+13_MEDIA/Egyéb/IMG_20250507_162357_GEn_AI.jpg
+13_MEDIA/Egyéb/IMG_20250507_162431_AI_tools.jpg
+13_MEDIA/Egyéb/IMG_20250507_162453.jpg
+13_MEDIA/Egyéb/IMG_20250507_162555.jpg
+13_MEDIA/Egyéb/IMG_20250507_163704.jpg
+13_MEDIA/Egyéb/IMG_20250507_171304.jpg
+13_MEDIA/Egyéb/IMG_20250507_172434.jpg
+13_MEDIA/Egyéb/IMG_20250507_192909.jpg
+13_MEDIA/Egyéb/IMG_20250507_193052.jpg
+13_MEDIA/Egyéb/IMG_20250507_193350.jpg
+13_MEDIA/Egyéb/IMG_20250507_194143.jpg
+13_MEDIA/Egyéb/IMG_20250507_194240.jpg
+13_MEDIA/Egyéb/IMG_20250507_195849~2.jpg
+13_MEDIA/Egyéb/IMG_20250507_195855~3.jpg
+13_MEDIA/Egyéb/IMG_20250507_200740.jpg
+13_MEDIA/Egyéb/IMG_20250507_201335.jpg
+13_MEDIA/Egyéb/IMG_20250507_201444.jpg
+13_MEDIA/Egyéb/IMG_20250507_203317.jpg
+13_MEDIA/Egyéb/IMG_20250507_211633.jpg
+13_MEDIA/Egyéb/IMG_20250507_211819.jpg
+13_MEDIA/Egyéb/IMG_20250507_211909.jpg
+13_MEDIA/Egyéb/IMG_20250507_212235.jpg
+13_MEDIA/Egyéb/IMG_20250507_212427.jpg
+13_MEDIA/Egyéb/IMG_20250507_212651.jpg
+13_MEDIA/Egyéb/IMG_20250507_214237.jpg
+13_MEDIA/Egyéb/IMG_20250507_224110.jpg
+13_MEDIA/Egyéb/IMG_20250507_224424.jpg
+13_MEDIA/Egyéb/IMG_20250508_110215.jpg
+13_MEDIA/Egyéb/IMG_20250508_110648.jpg
+13_MEDIA/Egyéb/IMG_20250508_110717.jpg
+13_MEDIA/Egyéb/IMG_20250508_110748.jpg
+13_MEDIA/Egyéb/IMG_20250508_111043.jpg
+13_MEDIA/Egyéb/IMG_20250508_111129.jpg
+13_MEDIA/Egyéb/IMG_20250508_111806.jpg
+13_MEDIA/Egyéb/IMG_20250508_111840.jpg
+13_MEDIA/Egyéb/IMG_20250508_113859.jpg
+13_MEDIA/Egyéb/IMG_20250508_114225.jpg
+13_MEDIA/Egyéb/IMG_20250508_114410.jpg
+13_MEDIA/Egyéb/IMG_20250508_115244.jpg
+13_MEDIA/Egyéb/IMG_20250508_121442.jpg
+13_MEDIA/Egyéb/IMG_20250508_121835.jpg
+13_MEDIA/Egyéb/IMG_20250508_122204.jpg
+13_MEDIA/Egyéb/IMG_20250508_162510.jpg
+13_MEDIA/Egyéb/IMG_20250508_165329.jpg
+13_MEDIA/Egyéb/IMG_20250508_165500.jpg
+13_MEDIA/Egyéb/IMG_20250508_171145.jpg
+13_MEDIA/Egyéb/IMG_20250508_175057.jpg
+13_MEDIA/Egyéb/IMG_20250508_175414.jpg
+13_MEDIA/Egyéb/IMG_20250508_180544.jpg
+13_MEDIA/Egyéb/IMG_20250508_180919.jpg
+13_MEDIA/Egyéb/IMG_20250509_091116.jpg
+13_MEDIA/Egyéb/IMG_20250509_092315.jpg
+13_MEDIA/Egyéb/IMG_20250509_092424.jpg
+13_MEDIA/Egyéb/IMG_20250509_092428.jpg
+13_MEDIA/Egyéb/IMG_20250509_092439.jpg
+13_MEDIA/Egyéb/IMG_20250509_093024.jpg
+13_MEDIA/Egyéb/IMG_20250509_093234.jpg
+13_MEDIA/Egyéb/IMG_20250509_093420.jpg
+13_MEDIA/Egyéb/IMG_20250509_101401.jpg
+13_MEDIA/Egyéb/IMG_20250509_104150 (slide_fotok).jpg
+13_MEDIA/Egyéb/IMG_20250509_104150.jpg
+13_MEDIA/Egyéb/IMG_20250509_120958.jpg
+13_MEDIA/Egyéb/IMG_20250509_121006.jpg
+13_MEDIA/Egyéb/IMG_20250509_142422.jpg
+13_MEDIA/Egyéb/IMG_20250509_143756.jpg
+13_MEDIA/Egyéb/IMG_20250509_145919.jpg
+13_MEDIA/Egyéb/IMG_20250509_211925.jpg
+13_MEDIA/Egyéb/IMG_2553.jpg
+13_MEDIA/Egyéb/IMG_2555.jpg
+13_MEDIA/Egyéb/IMG_2556.jpeg
+13_MEDIA/Egyéb/IMG_2557.jpeg
+13_MEDIA/Egyéb/IMG_2558.jpeg
+13_MEDIA/Egyéb/IMG_2559.jpeg
+13_MEDIA/Egyéb/IMG_2559.jpg
+13_MEDIA/Egyéb/IMG_2560.jpeg
+13_MEDIA/Egyéb/IMG_2561.jpeg
+13_MEDIA/Egyéb/IMG_2561.jpg
+13_MEDIA/Egyéb/IMG_2562.jpg
+13_MEDIA/Egyéb/IMG_2565.jpeg
+13_MEDIA/Egyéb/IMG_2566.jpeg
+13_MEDIA/Egyéb/IMG_2567.jpeg
+13_MEDIA/Egyéb/IMG_2567.jpg
+13_MEDIA/Egyéb/IMG_2568.jpeg
+13_MEDIA/Egyéb/IMG_2568.jpg
+13_MEDIA/Egyéb/IMG_2570.jpg
+13_MEDIA/Egyéb/IMG_2573.jpg
+13_MEDIA/Egyéb/IMG_2574.jpg
+13_MEDIA/Egyéb/Képernyőfotó 2020-12-10 - 10.18.16.png
+13_MEDIA/Egyéb/KutMenOpCsop3.jpg
+13_MEDIA/Egyéb/LIFE gyakorlat 01.jpg
+13_MEDIA/Egyéb/LIFE gyakorlat 02.jpg
+13_MEDIA/Egyéb/Minutes draft.docx
+13_MEDIA/Egyéb/Re  MILAB HP Bérösszesítő - SÜRGŐS!!!!!!!!!!!!!!!!!!!!!!.msg
+13_MEDIA/Egyéb/Re Árfolyamosítás kérdés- H2020.msg
+13_MEDIA/Egyéb/_OLVASD_EL.txt
+13_MEDIA/Egyéb/deli-2-emelet.jpg
+13_MEDIA/Egyéb/horizon-europe-coordinators-day-grant-agreement-preparation.mp4
+13_MEDIA/Egyéb/memo1_3_73.pdf
+13_MEDIA/Egyéb/memo8_4_107.pdf
+13_MEDIA/Egyéb/munkaidő naptár 2021.jpg
+13_MEDIA/Egyéb/munkaugyi_naptar_2022.png
+13_MEDIA/Intézmény/_OLVASD_EL.txt
+13_MEDIA/Kutatás/1. ábra.png
+13_MEDIA/Kutatás/2. ábra.png
+13_MEDIA/Kutatás/3. ábra.png
+13_MEDIA/Kutatás/4. ábra.png
+13_MEDIA/Kutatás/5. ábra.png
+13_MEDIA/Kutatás/A publikációktól a gyakorlati hasznosulásig A kutatás hatásának bemutatása az idézettségi mutatókon túl-20260922 1259-1.mp4
+13_MEDIA/Kutatás/Kutatásmenedzsment csoport - heti megbeszélés-20241113_100046-Értekezletről készült felvétel.mp4
+13_MEDIA/Kutatás/_OLVASD_EL.txt
+13_MEDIA/Oktatás/1 alkalom videóhívás-20210430.mp4
+13_MEDIA/Oktatás/1. alkalom_Meeting in General-20210428 (word).mp4
+13_MEDIA/Oktatás/1. alkalom_Meeting in General-20210428.mp4
+13_MEDIA/Oktatás/1. alkalom_Meeting in General-20210429.mp4
+13_MEDIA/Oktatás/2. alkalom_Meeting in General-20210505 (word).mp4
+13_MEDIA/Oktatás/2. alkalom_Meeting in General-20210505.mp4
+13_MEDIA/Oktatás/20230509-Meeting_Recording_Horizontalis.mp4
+13_MEDIA/Oktatás/20230509-Meeting_Recording_Osszeferhetetlenseg.mp4
+13_MEDIA/Oktatás/20230510_Meeting_Recording_Penzugyi_problemak_megelozese (1).mp4
+13_MEDIA/Oktatás/20230510_SZAKMAI BESZAMOLO ELOADAS SZPI.mp4
+13_MEDIA/Oktatás/20230510_SZAKMAI MEGVALOSITOK adminisztracio ELOADAS SZPI.mp4
+13_MEDIA/Oktatás/20230511_Meeting_Recording_Helyszini_ellenorzesek_tapasztalatai.mp4
+13_MEDIA/Oktatás/20230511_Meeting_Recording_Szerzodesmodositas.mp4
+13_MEDIA/Oktatás/Autó.png
+13_MEDIA/Oktatás/Context Engineering for Coding Agents.png
+13_MEDIA/Oktatás/DESCA konzorciumi szerződés-20240919_090339-Értekezletről készült felvétel.mp4
+13_MEDIA/Oktatás/Hajó.png
+13_MEDIA/Oktatás/Haladó Word 20210603-20210603_130225-Meeting Recording.mp4
+13_MEDIA/Oktatás/Kamisado.jpg
+13_MEDIA/Oktatás/MATE 10.04. Sulyok Ádám.pdf
+13_MEDIA/Oktatás/Meeting in General-20210611_131521-Meeting Recording.mp4
+13_MEDIA/Oktatás/Meeting in General-20210618_130802-Meeting Recording.mp4
+13_MEDIA/Oktatás/Nemzetközi tanulókör-20260907_140734-Értekezletről készült felvétel.mp4
+13_MEDIA/Oktatás/Repülő.png
+13_MEDIA/Oktatás/Szövegszerkesztés haladó 1 alkalom kezdés 1500-20210625_130435-Meeting Recording.mp4
+13_MEDIA/Oktatás/Szövegszerkesztés haladó 2 alkalom-20210702_130745-Meeting Recording.mp4
+13_MEDIA/Oktatás/Szövegszerkesztés haladó 3 alkalom-20210709_130337-Meeting Recording.mp4
+13_MEDIA/Oktatás/TGV.jpg
+13_MEDIA/Oktatás/The Anatomy of a Prompt.png
+13_MEDIA/Oktatás/Video-20220602_080705-Meeting Recording.mp4
+13_MEDIA/Oktatás/Video-20220602_101442-Meeting Recording.mp4
+13_MEDIA/Oktatás/Video-20220602_130753-Meeting Recording.mp4
+13_MEDIA/Oktatás/Vonat.png
+13_MEDIA/Oktatás/_OLVASD_EL.txt
+13_MEDIA/Oktatás/course_glossary.pdf
+13_MEDIA/Oktatás/diszlet.jpg
+13_MEDIA/Oktatás/fejlec.jpg
+13_MEDIA/Oktatás/futok.png
+13_MEDIA/Oktatás/gyaloglas.jpg
+13_MEDIA/Oktatás/jel.png
+13_MEDIA/Oktatás/m1.png
+13_MEDIA/Oktatás/m1_hosoktere.jpg
+13_MEDIA/Oktatás/m2_blaha.jpg
+13_MEDIA/Oktatás/m3_nagyvaradter.jpg
+13_MEDIA/Oktatás/m4_furopajzs.jpg
+13_MEDIA/Oktatás/maraton.jpg
+13_MEDIA/Oktatás/metro.png
+13_MEDIA/Oktatás/mezei.jpg
+13_MEDIA/Oktatás/np-terkep.jpg
+13_MEDIA/Oktatás/zsivoczky_attila.jpg
+13_MEDIA/Oktatás/Értekezlet az 1 alkalom csatornán-20210430.mp4
+13_MEDIA/Oktatás/Értekezlet az 2 alkalom csatornán-20210507_130524-Meeting Recording (1).mp4
+13_MEDIA/Oktatás/Értekezlet az 3 alkalom csatornán-20210514_130524-Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az 4 alkalom csatornán-20210528_130624-Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az 5 alkalom csatornán-20210604_130943-Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az 6 alkalom csatornán-20210611_Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az 7 alkalom csatornán-20210618_Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az General csatornán-20210610_130139-Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az General csatornán-20210617_130301-Meeting Recording.mp4
+13_MEDIA/Oktatás/Értekezlet az Értekezlet az Értekezlet az General csatornán  csatornán  csatornán-20210527_130504-Meeting Recording (1).mp4
+13_MEDIA/Oktatás/óra videó link.docx
+13_MEDIA/Rendezvények/02 ELTE_IK_ERC_STG_2024_Evaluation.docx
+13_MEDIA/Rendezvények/02 ELTE_IK_ERC_STG_2024_Evaluation.pdf
+13_MEDIA/Rendezvények/2.-Promotion-Staff-Exchanges-PPT-NCP-IE-26102023-REA.pdf
+13_MEDIA/Rendezvények/20210323_msca_staff_exchanges.pdf
+13_MEDIA/Rendezvények/20220913 PhD job placement Andras Avonts.pdf
+13_MEDIA/Rendezvények/2022_03_24_NC_megbeszeles (NextCloud).mp4
+13_MEDIA/Rendezvények/2022_03_24_NC_megbeszeles (RMG_memo).mp4
+13_MEDIA/Rendezvények/2022_03_24_NC_megbeszeles.mp4
+13_MEDIA/Rendezvények/2023_05_09_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+13_MEDIA/Rendezvények/2023_05_09_08_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+13_MEDIA/Rendezvények/2023_05_10_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+13_MEDIA/Rendezvények/2023_05_10_10_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+13_MEDIA/Rendezvények/2023_05_11_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap (munka).pdf
+13_MEDIA/Rendezvények/2023_05_11_13_45_KDKMT_Jász-Nagykun-Szolnok_online_04_RegisztraciosLap.pdf
+13_MEDIA/Rendezvények/2024-majus-9.mp3
+13_MEDIA/Rendezvények/2026_10_06_HORIZON_Implementation_Day_GAP_es_mas.mp4
+13_MEDIA/Rendezvények/3-Responsible-Use-of-AI-tools.pdf
+13_MEDIA/Rendezvények/4_Niamh Brennan_TORCH OS Training Budapest 261023 1.2.pdf
+13_MEDIA/Rendezvények/4_Niamh-Brennan_TORCH-OS-Training-Budapest-261023-1.2.pdf
+13_MEDIA/Rendezvények/Best_practices_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/COST-104-21-V4-COST-Open-Call-Proposers-Guidelines-oc-2025-1.pdf
+13_MEDIA/Rendezvények/Changes_to_ERC_evaluation_procedures_background_rationale.pdf
+13_MEDIA/Rendezvények/Communication_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/DESCA konzorciumi szerződés-20240919_090339-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/DeepTech Definitions_6March.pdf
+13_MEDIA/Rendezvények/ELTE_IK_ERC_STG_2024_Evaluation.pdf
+13_MEDIA/Rendezvények/EPRS_STU(2026)774721_EN.pdf
+13_MEDIA/Rendezvények/ERC presentation Roundtable Discussion HUN-REN NCP Janka Matrai.pdf
+13_MEDIA/Rendezvények/ERC_Panel_structure_2021_2022.pdf
+13_MEDIA/Rendezvények/ERC_panel_structure_2024_calls.pdf
+13_MEDIA/Rendezvények/EU financials-20241017_090142-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241024_090418-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241031_090413-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241114_090255-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241121_090054-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241128_090229-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EU financials-20241205_090648-Értekezletről készült felvétel.mp4
+13_MEDIA/Rendezvények/EUGAIN_Booklet_Policy_Recommendations.pdf
+13_MEDIA/Rendezvények/Finance_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/GA Obligations_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/Generative AI in Higher Education - Ithaka S+R.pdf
+13_MEDIA/Rendezvények/How to prepare a successful proposal in HE Morning session_2021.03.24.mp4
+13_MEDIA/Rendezvények/How to prepare a successful proposal in HE afternoon session.mp4
+13_MEDIA/Rendezvények/ID_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/InfoSession on EIT NCPs April 2021.pdf
+13_MEDIA/Rendezvények/Information Session_ EIT NCPs as information multipliers for EIT Community opportunities-20210429_150745-Meeting Recording.mp4
+13_MEDIA/Rendezvények/JD_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/MSCA-IF An Jansen KU Leuven.pdf
+13_MEDIA/Rendezvények/NKFIH - Horizont Európa keretprogram_2021.03.29.mp4
+13_MEDIA/Rendezvények/Online Training for EIC Pathfinder Open 2027 - Part 1.mp4
+13_MEDIA/Rendezvények/Online Training for EIC Pathfinder Open 2027 - Part 2.mp4
+13_MEDIA/Rendezvények/Online Training for MSCA Staff Exchanges 2027 - Part 1.mp4
+13_MEDIA/Rendezvények/Online Training for MSCA Staff Exchanges 2027 - Part 2.mp4
+13_MEDIA/Rendezvények/Open_Science_CoordinatorsDay_DN_2022.mp4
+13_MEDIA/Rendezvények/Recruitment_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/Reporting_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/Stakeholder workshop- Novelties in Horizon Europe MGA.mp4
+13_MEDIA/Rendezvények/VID_20250506_185626.mp4
+13_MEDIA/Rendezvények/VID_20250506_203728.mp4
+13_MEDIA/Rendezvények/VolkerBeckmann_NTEHungary_EOSC_MS_Vision2023.03.23.pdf
+13_MEDIA/Rendezvények/Webinar on the reduction of the error rate_2021.03.30.mp4
+13_MEDIA/Rendezvények/Webinar_2020.12.14.mp4
+13_MEDIA/Rendezvények/Webinar_2021.01.20.mp4
+13_MEDIA/Rendezvények/Webinar_2021.02.24.mp4
+13_MEDIA/Rendezvények/What Is ChatGPT Doing … and Why Does It Work_—Stephen Wolfram Writings.pdf
+13_MEDIA/Rendezvények/What's NEW_CoordinatorsDay_DN 2022.mp4
+13_MEDIA/Rendezvények/_OLVASD_EL.txt
+13_MEDIA/Rendezvények/avoiding-errors-in-declaring-personnel-costs-in-horizon-2020-grants.mp4
+13_MEDIA/Rendezvények/ec_rtd_he-cluster-5-d4-buildings.pdf
+13_MEDIA/Rendezvények/financial regulation applicable to the general budget-KV0921392ENN.pdf
+13_MEDIA/Rendezvények/lump-sum-funding-in-horizon-europe-how-does-it-work-how-to-write-a-proposal.mp4
+13_MEDIA/Rendezvények/marie-sklodowska-curie-program-2022-es-felhivasok-msca-posztdoktori-osztondijpalyazat-2022.mp4
+13_MEDIA/Rendezvények/marie-sklodowska-curie-program-doktori-halozatok-2022.mp4
+13_MEDIA/Rendezvények/memo4_1_81.pdf
+13_MEDIA/Rendezvények/ncpercek-ii-konzorciumok-osszetetele-es-harmadik-felek-2022-03-22.mp4
+13_MEDIA/Rendezvények/ncpercek-iii-funding-and-tenders-portal.mp4
+13_MEDIA/Rendezvények/ncpercek-iv-koltsegekrol-altalaban.mp4
+13_MEDIA/Rendezvények/ncpercek-v-szemelyi-koltsegek-elszamolasa-1.mp4
+13_MEDIA/Rendezvények/ncpercek-vi-szemelyi-koltsegek-elszamolasa-2.mp4
+13_MEDIA/Rendezvények/ncpercek-vii-dologi-es-alvallalkozoi-koltsegek-elszamolasa.mp4
+13_MEDIA/Rendezvények/nkfih-he-2022-03-08.mp4
+13_MEDIA/Rendezvények/szept 04 - NKFUH tajekoztato MSCA staff exchange.docx
+13_MEDIA/Rendezvények/tudomanyos-mecenatura-informacios-nap-2024-majus-9.mp4
+```
+
+## OLD_TUDASTAR (`__TUDÁSTÁR`) — 40 fájl
+
+```text
+.DS_Store
+Thumbs.db
+Egyetemi szabályzatok/Thumbs.db
+GH/Nyomtatványok, meghatalmazások, tudnivalók/.DS_Store
+IK_arculati_elemek_2023/Thumbs.db
+Nyomtatványok, meghatalmazások, tudnivalók/.DS_Store
+SZEMÉLYI segédletek/00_szemelyi anyagok MTMT_ODT_Scholar_2025.10.ho/Hegyi Barbara/Thumbs.db
+SZEMÉLYI segédletek/00_szemelyi anyagok MTMT_ODT_Scholar_2025.10.ho/Kaposi Ambrus/Thumbs.db
+SZEMÉLYI segédletek/00_szemelyi anyagok MTMT_ODT_Scholar_2025.10.ho/Kutas Péter/Thumbs.db
+SZEMÉLYI segédletek/00_szemelyi anyagok MTMT_ODT_Scholar_2025.10.ho/Ligeti Péter/Thumbs.db
+Tudománykommunikáció/.DS_Store
+Tudománykommunikáció/Thumbs.db
+Tudománykommunikáció/EIT Digital 2018-2021/Thumbs.db
+Tudománykommunikáció/Kompetencia Központ/.DS_Store
+Tudománykommunikáció/Kompetencia Központ/KK szakmai beszamolo anyagok/.DS_Store
+Tudománykommunikáció/Kompetencia Központ/Kompetencia Kozpont sajto kozl/Thumbs.db
+UTAZAS/Utazasszervezes_kozbeszerzes/Thumbs.db
+_Hazai/.DS_Store
+_Hazai/20240529_NKKP/Thumbs.db
+_Hazai/MECENATÚRA_2024/Thumbs.db
+__NEMZETKÖZI/2020/2020.12.16_EIT KIC transition to HE_EIT/Thumbs.db
+__NEMZETKÖZI/2022/vegyes/Thumbs.db
+__NEMZETKÖZI/2023/2023_03_06_Deepening_competencies_in_the_EU/Thumbs.db
+__NEMZETKÖZI/2023/2023_07_25_MFOI_DEP tájékoztató nap/Thumbs.db
+__NEMZETKÖZI/2024/20240711_DEP_info nap/Thumbs.db
+__NEMZETKÖZI/2024/20240925_NKFIH_HE_Infoday/Thumbs.db
+__NEMZETKÖZI/2024/20241001_MATE_Innovacios_het/Thumbs.db
+__NEMZETKÖZI/2024/20241003_HorizontPentek10_HE_CL3/Thumbs.db
+__NEMZETKÖZI/2024/V4 képzés/Day 3/Thumbs.db
+__NEMZETKÖZI/2026/20260101_NKFIH_webinarok/Thumbs.db
+__NEMZETKÖZI/AI tools in research management/Riga_Day2_AI Projects modules/Thumbs.db
+__NEMZETKÖZI/AI tools in research management/_KissJózsi képzés/20260914/Thumbs.db
+__NEMZETKÖZI/AI tools in research management/_KissJózsi képzés/AI tools in research management/Thumbs.db
+__NEMZETKÖZI/DESCA/old/Thumbs.db
+__NEMZETKÖZI/GAP/Thumbs.db
+__NEMZETKÖZI/Grants Europe Consulting/Thumbs.db
+__NEMZETKÖZI/__nemzetközi pénzügyek/_feldolgozando/Thumbs.db
+__NEMZETKÖZI/__nemzetközi pénzügyek/_nemzetkozi penzugyes tanulokor/Thumbs.db
+_egyetemi adatok_alairasi_cimpeldany/Thumbs.db
+_ÚJ ANYAGOK 2026.10.12-től/20261106_NKFIH_Kutmen/Thumbs.db
+```
